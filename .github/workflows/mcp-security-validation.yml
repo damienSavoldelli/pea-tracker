@@ -24,12 +24,12 @@
           "uses": "actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38",
           "with": { "node-version": "22.14.0" }
         },
-        { "name": "Workflow security contract", "run": "node --experimental-strip-types --test tests/mcp-security-ci.test.ts" },
+        { "name": "Workflow security contract", "run": "node --test tests/mcp-security-ci.test.mjs" },
         { "name": "Frozen dependencies without lifecycle scripts or automatic audit", "run": "npm ci --ignore-scripts --no-audit --no-fund" },
         { "run": "npm run typecheck" },
         {
           "name": "Synthetic in-memory MCP composition only",
-          "run": "node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.ts tests/v2-integration.test.ts"
+          "run": "node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/v2-integration.test.ts"
         }
       ]
     }

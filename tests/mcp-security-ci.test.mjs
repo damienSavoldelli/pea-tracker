@@ -28,7 +28,7 @@ it('grants only source read access with no job or step permission override', () 
 });
 
 it('pins the two existing Actions to immutable revisions and discards checkout credentials', () => {
-  const actions = workflow.jobs.synthetic.steps.filter((step: { uses?: string }) => step.uses);
+  const actions = workflow.jobs.synthetic.steps.filter(step => step.uses);
   assert.deepEqual(actions, [
     { uses: 'actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803', with: { 'persist-credentials': false } },
     { uses: 'actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38', with: { 'node-version': '22.14.0' } },
@@ -36,13 +36,13 @@ it('pins the two existing Actions to immutable revisions and discards checkout c
 });
 
 it('uses only reviewed installation, compilation and in-memory validation commands', () => {
-  const commands = workflow.jobs.synthetic.steps.filter((step: { run?: string }) => step.run)
-    .map((step: { run: string }) => step.run);
+  const commands = workflow.jobs.synthetic.steps.filter(step => step.run)
+    .map(step => step.run);
   assert.deepEqual(commands, [
-    'node --experimental-strip-types --test tests/mcp-security-ci.test.ts',
+    'node --test tests/mcp-security-ci.test.mjs',
     'npm ci --ignore-scripts --no-audit --no-fund',
     'npm run typecheck',
-    'node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.ts tests/v2-integration.test.ts',
+    'node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/v2-integration.test.ts',
   ]);
   assert.deepEqual(workflow.jobs.synthetic.env, { CI: 'true', WRANGLER_SEND_METRICS: 'false' });
   assert.doesNotMatch(source, /secrets\s*\.|vars\s*\.|https?:\/\/|pull_request_target|workflow_run/);

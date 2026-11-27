@@ -34,3 +34,12 @@ versions/déploiements via Wrangler installé ou dashboard officiel, corresponda
 source/manifeste/exposition, politiques Access documentées sans secrets ; décision
 propriétaire avant tout retrait. Ne pas déduire une absence de serveur fantôme
 d'un simple inventaire Git. Aucun retrait ni changement distant réalisé ici.
+
+## Reprise — inventaire distant partiel
+
+Le 27 novembre, Wrangler officiel a confirmé que le Worker financier nominal
+utilise à 100 % la version V2.0 déjà documentée. Cette seule lecture de déploiement,
+complétée par versions view, ne constitue pas un inventaire exhaustif des serveurs
+exposés, des routes, des réglages de logs ou des compositions du client ChatGPT.
+Aucun scan, appel métier ou tail. Les inconnues précédentes subsistent pour les
+autres déploiements ; aucune liste distante complète n'est revendiquée.

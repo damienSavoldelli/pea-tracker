@@ -85,3 +85,62 @@ sans export financier ; outils déjà installés ou installation expressément
 autorisée ; inspection des signatures SDK avant instrumentation. Aucun second
 parsing du corps MCP à introduire. Les tests redaction/succès/refus/erreur/logger
 cassé restent non développés et non exécutés, aucune garantie LLM revendiquée.
+
+## Reprise opérationnelle et relevés indispensables — 27 novembre 2026
+
+Les mentions d'outillage absent ci-dessus décrivent le premier checkpoint.
+Les dépendances verrouillées sont maintenant installées. Authentification,
+déploiement nominal et détails de version ont été lus avec Wrangler officiel ;
+ces sorties ne renseignent ni abonnement/usage agrégé ni observability effective.
+Aucun accès aux credentials, tail, API personnalisée ou configuration distante.
+
+L'accès au dashboard a été tenté mais est indisponible dans cette session :
+hôte navigateur absent et permission de contrôle natif non accordée.
+Le manque de preuve de forfait/usage/réglages est le **seul prérequis externe
+bloquant F1** ; les tests et l'installation ne le remplacent pas.
+
+### Trois relevés à fournir, sans activer ni modifier de réglage
+
+1. **Offre Workers réelle** : Cloudflare → compte concerné → Workers & Pages →
+   Overview / Usage : relever l'intitulé Workers Free ou Workers Paid. Si absent,
+   Manage Account → Billing → Subscriptions : relever uniquement l'offre Workers
+   applicable. Un forfait de domaine Pro/Business ne suffit pas.
+2. **Réglages effectifs du Worker financier** : Workers & Pages →
+   pea-tracker-financial-read → Settings → Observability : relever enabled,
+   taux de sampling logs, invocation logs et traces avec leur taux ; relever la
+   rétention affichée si présente. Si la carte n'affiche pas certains champs,
+   les laisser « non visibles », sans ouvrir de secret ni changer les valeurs.
+3. **Consommation et limites** : dans ce même Worker → Observability, relever
+   uniquement bandeau d'offre/quota, période, compteur et rétention affichés.
+   Pour le compte agrégé : Manage Account → Billing → Billable Usage, sélectionner
+   la période et les lignes Workers Logs / Observability si disponibles.
+   Relever usage, inclus/restant et frais affichés, sans données de facturation
+   personnelles. Cette page est réservée aux comptes Pay-as-you-go : son absence
+   sur Free n'est pas une erreur ni une preuve de quota disponible. Dans ce cas,
+   fournir le bandeau Free et les compteurs disponibles dans Workers & Pages.
+
+Ne pas fournir de lignes de logs, URLs privées, en-têtes, corps de requêtes,
+identifiants de compte, moyens de paiement ou exports. Un relevé textuel de ces
+champs suffit. Si un champ reste invisible, le signaler : aucun zéro implicite.
+La consommation d'un seul Worker n'établit pas l'usage partagé du compte.
+
+Chemin Observability confirmé par la [documentation Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/).
+Accès Billing et restriction Pay-as-you-go confirmés dans
+[Monitor billable usage](https://developers.cloudflare.com/billing/manage/billable-usage/).
+La position exacte des cartes Settings peut varier selon l'interface ; aucun
+bouton de dashboard n'a été prétendu observé dans cette session.
+
+### Budget retenu et décision
+
+Dimensionnement synthétique inchangé : 1 000 callbacks/jour, 512 octets applicatifs
+par événement ; environ 0,512 Mo/jour hors enrichissement, ou 2,56 Mo/jour avec
+l'hypothèse non mesurée de 2 048 octets d'enrichissement. Coût marginal réel
+**non établi**, même si ce volume semble inférieur aux inclusions publiées.
+Il faut additionner les autres logs et traces du compte. Le changement tarifaire
+au 1er décembre impose de vérifier la nouvelle enveloppe également avant livraison.
+Pas de souscription, activation, destination d'export ou infrastructure ajoutée.
+
+**NO-GO F1 à ce stade** : pas de code émetteur ajouté, zéro nouvel événement.
+D reste partiel ; le propriétaire ne peut pas être remplacé par une estimation
+de gratuité. Une fois ces relevés reçus, reprendre le contrat minimal existant,
+ses tests redaction/résultat/logger défaillant, sans recommencer l'audit A.

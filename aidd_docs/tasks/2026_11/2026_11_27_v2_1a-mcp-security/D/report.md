@@ -1,83 +1,62 @@
-# Compte rendu — D
+# Compte rendu — D, reprise du 27 novembre 2026
 
 ## Identité
 
-- Mission / statut : **partiel** ; F2 préparé et contrôlé statiquement,
-  inventaire et qualifications livrés ; F1 bloqué par ses prérequis.
+- Statut : **partiel, F1 bloqué par une preuve opérationnelle manquante**.
 - Branche : `feat/v2.1d-mcp-observability`.
 - Worktree : `/Users/damiensavodelli/Documents/www-dev/pea-tracker-v2.1d`.
-- SHA initial commun : `07963e4aec66dea170563f7278e93068112b7468` ; confirmé
-  par le propriétaire et vérifié avant modification.
-- SHA final : commit contenant ce rapport, communiqué après commit dans la restitution.
+- SHA initial commun : `07963e4aec66dea170563f7278e93068112b7468`.
+- SHA de reprise : `46b29fdd20124b08fbdc24629e6cbcd2e8e4f5c6`.
+- SHA final : celui du commit contenant ce rapport, restitué après commit.
 - Temps actif : non mesuré.
 
-## Périmètre et résultat
+## Livré et testé
 
-- Qualification préalable : [logging-budget.md](logging-budget.md). Sources
-  officielles consultées le 27 novembre 2026 ; offre générique et configuration
-  publique distinguées de l'état effectif inconnu. Transition tarifaire annoncée
-  au 1er décembre ; aucune mesure réelle ni garantie de gratuité. Estimation
-  synthétique à 1 000 événements/jour ; plafond de livraison retenu **zéro**.
-- F1 non développé/testé : forfait, paramètres, enrichissements et usage partagé
-  non attestés, SDK/Wrangler absents. Les critères redaction, succès/refus/erreur,
-  logger cassé restent non satisfaits ; aucun test factice pour leur attribuer
-  une couverture. Aucun adaptateur applicatif modifié.
-- F2 : `.github/workflows/mcp-security-validation.yml`, workflow V2.1 synthétique,
-  Actions épinglées, `contents: read`, sans secret, fournisseur, déploiement ou D1.
-  Installation figée prévue en runner futur, pas réalisée localement.
-- `tests/mcp-security-ci.test.ts` : cinq contrôles statiques, exécutables avec
-  Node disponible sans installation et enregistrables aussi sous Vitest.
-- [native-security-options.md](native-security-options.md) : comparaison GitHub
-  et gestionnaires présents, décision de ne pas ajouter de scanner. API GitHub :
-  dépôt public ; secret scanning/push protection activés, security updates
-  Dependabot désactivées ; autres réglages non déduits de ces états.
-- [inventory.md](inventory.md) : compositions locales et frontières ;
-  inventaire des déploiements exposés explicitement non vérifié.
-- [evidence.md](evidence.md) : méthode, commandes, résultats et limites.
+Installation autorisée de 168 paquets par `npm ci --ignore-scripts --no-audit --no-fund`.
+Manifestes et lockfile inchangés. Correction de l'échec TS2591 : le test de
+politique CI passe de .ts à .mjs, sans ajouter de dépendance ou modifier tsconfig.
+Le workflow référence le nouveau chemin et `node --test`.
 
-Développé/testé localement : préparation workflow et ses contrôles statiques.
-Vérifié sur service externe : sous-ensemble des métadonnées GitHub, documentation
-officielle des offres. Non vérifiés : compilation, exécution Vitest/Linux du job,
-forfait/compteurs/rétention effectifs Cloudflare, déploiements et clients.
-Aucun test serveur ou comportemental LLM nouveau exécuté ; les contrôles CI
-ne prouvent ni protections métier, ni immunité LLM, ni couverture OWASP complète.
+- `npm run typecheck` : sortie 0 après correction.
+- `node --test tests/mcp-security-ci.test.mjs` : **5/5**.
+- `node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/v2-integration.test.ts` :
+  **6/6**, mêmes cinq contrôles et un scénario SDK/mémoire existant.
+- Les cinq acquis statiques sont conservés ; leur reprise est justifiée par le
+  changement de format et la première qualification du job avec dépendances.
+- Aucun test B relancé ; aucun adaptateur applicatif ou wrapper modifié.
+- Linux préparé, **non exécuté**. Aucun push/dispatch ; la prochaine publication
+  de cette branche pourra déclencher le workflow automatiquement.
 
-## Vérifications
+## Qualification externe et blocage
 
-| Commande exacte | Pourquoi nécessaire | Résultat / nombre de cas | Limites |
-| --- | --- | --- | --- |
-| `node --experimental-strip-types --test tests/mcp-security-ci.test.ts` | Contrat du nouveau workflow | **5 passés**, zéro échec | Statique ; Node v22.14.0, sans dépendances |
-| `gh api repos/damienSavoldelli/pea-tracker --jq '{visibility, archived, security_and_analysis}'` | Distinguer offre et réglages natifs | Lecture officielle réussie après reprise réseau autorisée | Aucun état d'alerte, graphe ou règle de branche déduit |
-| `git diff --check` | Whitespace des changements suivis | Passé avant staging | Nouveaux fichiers contrôlés dans le snapshot indexé final |
+Wrangler officiel authentifié ; déploiement financier actuel et version V2.0
+cohérents avec les preuves acquises. Ces commandes ne donnent ni l'offre/usage
+du compte ni les réglages observability effectifs. Pas de secret extrait,
+requête financière, tail ou modification distante.
 
-Contrôle documentaire exécuté avec Python standard : cinq documents, zéro lien
-local cassé. Recherche de motifs de clés privées, tokens GitHub et JWT limitée
-aux sept candidats : aucune correspondance ; ce résultat ne certifie pas
-l'historique Git ni les services externes. Revue de contenu des sept fichiers,
-périmètre exclusif D et contrôle final du diff indexé avant commit.
-Les résultats finaux du contrôle et le SHA sont restitués après commit ; aucune
-auto-référence de hash inscrite ici. Le diff est le patch du commit contenant ce
-rapport, consultable avec `git show --format=fuller HEAD` après ce commit.
+Le dashboard est inaccessible : hôte navigateur indisponible et contrôle natif
+non autorisé. Il faut les trois relevés du [budget](logging-budget.md) :
+offre Workers, réglages logs/traces effectifs, consommation/limites/rétention.
+L'installation n'est plus bloquante. Les tarifs publics ne prouvent pas la gratuité.
+F1 reste non développé et non testé ; coût réel non établi, plafond nouvel
+événement zéro. Reprendre F1 seulement après validation des relevés.
 
-Preuves acquises réutilisées sans relance : audit A, borne SDK, autorisation,
-journal, intégration Linux V2 ; références exactes dans [evidence.md](evidence.md).
-Pas de régression applicative locale justifiée : aucun code applicatif modifié.
+## Fichiers et intégration
 
-## Intégration pilote
+Depuis le checkpoint : workflow corrigé ; test CI renommé ; preuves, budget,
+inventaire et rapport D actualisés ; revue ciblée dans D/review.md. Les documents
+GitHub natif acquis ne sont pas réaudités. Aucun changement des fichiers communs
+du pilote, de B/C, d'auth, des calculs, migrations, collector ou bindings.
+Voir [preuves](evidence.md) pour commandes, incidents et limites précises.
 
-- Recommandation : **intégrable comme livraison partielle**, sans fermer F1 ni
-  déclarer la CI validée sous Linux. F2 n'est pas une nouvelle gate distante
-  obligatoire tant que le pilote n'en a pas vérifié l'exécution et les règles.
-- Dépendances : requalification officielle Cloudflare et outillage disponible
-  avant F1 ; installation CI et lancement futurs à distinguer de cette validation.
-- C : adaptateurs inchangés ; aucune évolution de signature ou de contrat issue
-  de D à intégrer. Ne pas présenter l'événement minimal comme implémenté.
-- Conflits : aucun observé dans ce worktree ; aucun fichier B/C/commun modifié.
-  Sept nouveaux fichiers exclusivement D ; intégration future à arbitrer par le pilote.
-- Surfaces inchangées : auth/Access/OAuth, calculs, migrations, collector,
-  scheduler/bindings, lockfiles/dépendances, README/roadmap/mémoire/matrice/prompts.
-- Risques résiduels : absence de télémétrie par outil, visibilité des logs natifs,
-  déploiements/clients externes, état des alertes et compatibilité du job non
-  vérifiés. Aucun secret ou donnée financière utilisé dans les contrôles.
-- Commit local autorisé uniquement ; aucun push, merge, amend, rebase, tag,
-  release, installation, écriture D1 ou changement distant réalisé.
+Recommandation : F2 **intégrable localement**, sous réserve de l'exécution Linux
+ultérieure autorisée ; D **non clôturable tant que F1 reste requis et bloqué**.
+C doit recevoir cette limite, pas une promesse de télémétrie déjà implémentée.
+Aucun conflit de fichiers observé dans le diff D ; pas de preuve d'intégration
+des autres branches. Risques résiduels : télémétrie absente, contexte enrichi
+Cloudflare non qualifié, inventaire distant seulement partiel, Linux non exécuté,
+options GitHub détaillées et comportement LLM non vérifiés.
+
+Aucun push, merge, amend, rebase, tag, release, déploiement, écriture D1 ou
+changement Access/OAuth. Le commit local conserve le travail indépendant validé ;
+il ne signifie pas acceptation ni clôture de F1.
