@@ -1,5 +1,89 @@
 # Preuves et limites V2.1A
 
+## Reprise du pilotage — 29 novembre 2026
+
+Lecture seule depuis le worktree d'intégration V2.1 : branche `integration/v2.1`,
+HEAD `07963e4`, arbre initial propre. Branches locales B et D aux commits
+`73853dd` et `e1398bf`, base commune `07963e4` ; aucun lot intégré.
+Les références distantes locales sont des données en cache, sans fetch.
+
+Rapports lus dans les objets Git, sans accès aux autres worktrees :
+B terminé (trois cas synthétiques et typecheck consignés) ; D partiel
+(typecheck, cinq contrôles Node, six tests Vitest consignés, dont les mêmes
+cinq contrôles et un scénario SDK/mémoire). Aucun de ces tests n'est relancé.
+Linux reste non exécuté pour V2.1.
+
+Relevés du dashboard transmis par le propriétaire le 29 novembre :
+
+- Offre Workers Free, statut Active.
+- Réglages présentés pour le Worker financier en production : logs activés,
+  persistés, sampling 100 %, invocation logs désactivés ; traces activées,
+  persistées, sampling 10 % ; aucune destination d'export disponible affichée.
+- Rétention non affichée sur cette capture. Consommation agrégée non établie :
+  la capture Billing montre uniquement Spectrum « No data », sans preuve sur
+  l'usage Workers Logs. Aucun zéro implicite.
+
+Documentation officielle relue le 29 novembre, distincte d'une mesure du compte :
+[Workers Logs](https://developers.cloudflare.com/workers/observability/logs/workers-logs/)
+annonce pour Free 200 000 événements/jour et trois jours de rétention jusqu'au
+30 novembre. [Observability pricing](https://developers.cloudflare.com/observability/pricing/)
+annonce dès le 1er décembre 0,5 Go/jour partagés au niveau du compte et sept
+jours de rétention ; sur Free, l'ingestion s'arrête au plafond jusqu'au reset
+quotidien à 00:00 UTC, sans dépassement facturé. Cela ne démontre ni la marge
+disponible ni l'exhaustivité des journaux. Les enrichissements automatiques
+Cloudflare restent à qualifier avant toute reprise de F1.
+
+Décision explicite du propriétaire : F1 différé et non bloquant pour avancer
+et finaliser V2.1. Absence d'événements par outil conservée comme limite connue,
+sans prétendre corriger F1/MCP08. Aucun code émetteur ajouté ; aucun nouveau
+relevé demandé. Les rapports historiques B/D et leurs limites restent préservés.
+Cette reprise documentaire ne constitue ni une livraison ni une autorisation
+de merge, commit, push, déploiement ou deuxième session.
+
+### Intégration B/D autorisée ensuite le 29 novembre
+
+Le propriétaire autorise explicitement les merges locaux B puis D et les pushs.
+B est intégré par fast-forward vers `73853dd`, puis D sans conflit par merge
+`c8016d482cc1aa80f264295a272e802c82e0c5ec` (parents B et D).
+Le snapshot D indexé est identique au livrable `e1398bf` ; contrôle whitespace
+indexé réussi, aucun adaptateur applicatif ni contrat financier modifié.
+Aucun test acquis relancé localement. Le push de `integration/v2.1` vers la même
+branche origin est confirmé réussi, sans force. Main et les branches de mission
+ne sont pas modifiées ; aucun déploiement ni deuxième session lancé.
+
+Les trois documents du pilote (plan, missions, présentes preuves) restent des
+modifications locales non indexées et non poussées, faute d'autorisation explicite
+de commit documentaire séparé.
+
+La CI déclenchée automatiquement par ce push est **réussie** :
+[run 46243918946](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46243918946),
+SHA `c8016d482cc1aa80f264295a272e802c82e0c5ec`, job `synthetic`, Ubuntu 24.04,
+Node 22.14.0. Installation figée sans scripts/audit, typecheck, cinq contrôles
+Node et six cas Vitest réussis (les mêmes cinq contrôles plus le scénario
+SDK/mémoire). Statut et étapes lus via `gh run view`, résultats confirmés dans
+le log officiel ; aucun rerun/dispatch ajouté. Première preuve Linux du job D
+sur la base B/D intégrée, pas une validation de toute V2.1 : les trois tests B
+ne sont pas exécutés par ce workflow et C reste à réaliser.
+
+### C réalisé ensuite dans le worktree pilote
+
+Le propriétaire autorise la poursuite C ici, puis l'installation locale depuis
+le lockfile. `npm ci --ignore-scripts --no-audit --no-fund` réussit (168 paquets),
+manifestes inchangés. Aucun nouveau worktree, branche ou agent.
+Descriptions de trois adaptateurs MCP complétées sans changement des schémas,
+callbacks ou enveloppes ; inventaire de finalité et six nouveaux tests en mémoire.
+`node node_modules/vitest/vitest.mjs run tests/mcp-context-contracts.test.ts` :
+6/6, 507 ms ; `npm run typecheck` : sortie 0. Aucun test acquis relancé localement.
+[Contrat et inventaire](C/field-purpose.md), [rapport C](C/report.md).
+C validé localement uniquement à ce checkpoint, sans commit/push/déploiement. Le job Linux D
+acquis ne sélectionne pas les tests C. E et une éventuelle qualification Linux C
+restent distincts ; les descriptions ne prouvent pas le comportement d'un LLM.
+
+Le propriétaire autorise ensuite explicitement le commit et le push de C avec
+les documents de pilotage associés. Validations locales acquises réutilisées,
+sans relance des tests ; contrôles de diff et de snapshot indexé avant commit.
+SHA final et résultat du push sont restitués après exécution. Aucun déploiement.
+
 ## Référence et worktree
 
 - V2.0.0 livrée : `c7cf0c53a1088431d0a5b43da29b3480f5f21806`.

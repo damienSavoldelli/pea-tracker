@@ -1,5 +1,22 @@
 # Orchestration manuelle supervisée
 
+## Arbitrage applicable — 29 novembre 2026
+
+Le propriétaire décide de poursuivre et finaliser V2.1 avec les preuves acquises,
+sans faire de F1 un blocage. F1 est différé, non développé et non testé ; son
+constat reste ouvert. Les exigences de qualification avant toute émission
+future restent applicables. Le rapport D conserve son statut historique partiel ;
+sa condition « non clôturable tant que F1 reste requis » est levée par le retrait
+de F1 du périmètre requis pour cette finalisation.
+
+La dépendance de C envers D porte désormais sur le travail livré F2/inventaire
+et les contrats existants, sans attendre une instrumentation des wrappers.
+L'ordre B puis D puis C/E est conservé. Aucun merge, commit, push, test acquis,
+déploiement ou lancement de session n'est autorisé par cette mise à jour.
+Voir evidence.md, section « Reprise du pilotage », pour les relevés et inconnues.
+
+## Cadrage initial — 27 novembre 2026
+
 Le propriétaire a validé A et autorisé le pilote à committer/pousser le cadrage et préparer B/D depuis le même commit. Les worktrees de mission sont siblings. Il lance lui-même les sessions ; chaque agent est autorisé à terminer son périmètre, documenter et committer localement après critères satisfaits. Push et intégration restent au pilote. Main et production restent hors scope.
 
 ```mermaid

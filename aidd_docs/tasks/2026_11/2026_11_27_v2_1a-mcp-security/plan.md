@@ -1,9 +1,28 @@
 ---
 objective: "Préparer les corrections MCP V2.1 justifiées par les preuves sans modifier le produit pendant V2.1A."
-status: pending
+status: in-progress
 ---
 
 # Plan: V2.1 MCP Security & Hardening
+
+## Arbitrage du propriétaire — 29 novembre 2026
+
+F1 (événements techniques par outil MCP) est différé et non bloquant pour
+la poursuite et la finalisation du périmètre V2.1 retenu. Il reste non développé
+et non testé ; le constat de télémétrie insuffisante reste ouvert. Aucun nouvel
+événement n'est autorisé par cet arbitrage. La qualification préalable reste
+requise pour une éventuelle reprise F1.
+
+B est livré au commit `73853dd`. D est livré partiellement au commit
+`e1398bf` (F2/CI et inventaire). Après autorisation distincte du propriétaire,
+B puis D sont intégrés et poussés sur `integration/v2.1` au commit `c8016d4`.
+C est réalisé et validé localement (six nouveaux tests et typecheck), voir
+[rapport C](C/report.md). E reste à réaliser. Le propriétaire autorise ensuite
+le commit de C et du pilotage associé, puis le push sur `integration/v2.1`.
+Le job synthétique Linux de D
+est réussi sur le merge B/D ; il n'exécute pas les trois tests B ni les futurs C.
+Voir les preuves consolidées dans evidence.md, section « Reprise du pilotage ».
+Cet arbitrage ne vaut pas autorisation de merge, commit, push ou déploiement.
 
 Source: cadrage et découpage validés par le propriétaire le 27 novembre 2026 ; [audit](security.md), [matrice](owasp-matrix.md), [références figées](references.md).
 

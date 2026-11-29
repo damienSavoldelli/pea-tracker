@@ -1,8 +1,14 @@
 ---
-status: pending
+status: done
 ---
 
 # Instruction: C — contexte non fiable et contrats
+
+Exécuté localement le 29 novembre 2026 dans le worktree pilote autorisé,
+sur `integration/v2.1` depuis B/D intégrés (`c8016d4`). Six nouveaux tests C
+et typecheck réussis ; [rapport et limites](C/report.md), [contrat](C/field-purpose.md).
+Commit et push ensuite explicitement autorisés ; SHA et résultat restitués
+après exécution. Non déployé ; Linux C reste non exécuté.
 
 ## Architecture projection
 
