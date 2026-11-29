@@ -26,6 +26,37 @@ PEA Tracker is an API-first portfolio backend for a single French PEA owner. It 
 
 The source repository is public; tracked fixtures are synthetic. Production portfolio data, credentials and journals remain private and outside Git. The diagnostic Worker and historical PoCs remain separate from the financial reader.
 
+## Technical guide: API-first, MCP and AI Engineering
+
+*Building an API-First Application Connected to ChatGPT* is a practical engineering
+guide drawn from the development and real-world operation of PEA Tracker. Its
+purpose is to explain how an application can expose reliable capabilities to AI
+clients while keeping business rules, data ownership and authorization within the
+application. It connects architectural concepts to implementation decisions,
+feasibility experiments and operational lessons.
+
+Written for developers, software architects and AI Engineering professionals, the
+guide uses a financial backend as a concrete case study. Its lessons extend beyond
+finance to applications that combine APIs, conversational interfaces, sensitive
+data and human-approved actions. Readers can use it to reason about service
+boundaries, integration risks and the evidence needed before trusting an AI-enabled
+system in production.
+
+Across ten chapters, it covers API-first design, hexagonal architecture, the Model
+Context Protocol (MCP), OAuth and authorization, security, production validation,
+cloud operations and AI-assisted software development. Concrete examples, code
+excerpts, diagrams and technical references connect these topics to the choices
+made in PEA Tracker, including shared REST/MCP services, Cloudflare Workers and D1,
+and an independent data collector.
+
+The historical scope runs from **V1.0 through V1.1.5**, as of late November 2026.
+The guide distinguishes implementation and local tests from production evidence,
+records limitations and uncertainties, and places later developments in their
+historical roadmap context. It offers a learning resource grounded in an operated
+application, with reusable reasoning for other engineering projects.
+
+**[Read the API-first / MCP / AI Engineering guide](API-FIRST-MCP-AI-GUIDE.md).**
+
 ## Project status
 
 Current production acceptance: [V2.0.0](aidd_docs/releases/v2.0.0.md), 25 November
