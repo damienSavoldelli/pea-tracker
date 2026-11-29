@@ -1,0 +1,37 @@
+{
+  "name": "V2.1 synthetic MCP security validation",
+  "on": {
+    "push": { "branches": ["integration/v2.1", "feat/v2.1d-mcp-observability"] },
+    "pull_request": { "branches": ["integration/v2.1"] }
+  },
+  "permissions": { "contents": "read" },
+  "concurrency": {
+    "group": "mcp-security-${{ github.workflow }}-${{ github.ref }}",
+    "cancel-in-progress": true
+  },
+  "jobs": {
+    "synthetic": {
+      "if": "github.repository == 'damienSavoldelli/pea-tracker'",
+      "runs-on": "ubuntu-24.04",
+      "timeout-minutes": 10,
+      "env": { "CI": "true", "WRANGLER_SEND_METRICS": "false" },
+      "steps": [
+        {
+          "uses": "actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803",
+          "with": { "persist-credentials": false }
+        },
+        {
+          "uses": "actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38",
+          "with": { "node-version": "22.14.0" }
+        },
+        { "name": "Workflow security contract", "run": "node --test tests/mcp-security-ci.test.mjs" },
+        { "name": "Frozen dependencies without lifecycle scripts or automatic audit", "run": "npm ci --ignore-scripts --no-audit --no-fund" },
+        { "run": "npm run typecheck" },
+        {
+          "name": "Synthetic in-memory MCP composition only",
+          "run": "node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/v2-integration.test.ts"
+        }
+      ]
+    }
+  }
+}
