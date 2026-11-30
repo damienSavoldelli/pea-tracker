@@ -1,5 +1,14 @@
 # Codebase Map
 
+## V2.0.1 local incremental registration — 30 November 2026
+
+The maintenance branch adds guarded offline catalogue additions and a metadata-only
+path, without a runtime admin surface, MCP change or migration. Populated-catalogue
+and approved synthetic V2 purchase checks use Memory/SQLite in memory; native D1
+qualification and real operations remain separately gated. See the
+[maintenance plan](../tasks/2026_11/2026_11_30_instrument-registration/plan.md) and
+[administrative procedure](../tasks/2026_11/2026_11_30_instrument-registration/administration.md).
+
 ## V2.0.0 delivery artifacts — 25 November 2026
 
 `LICENSE`, `LICENSING.md`, `THIRD_PARTY_NOTICES.md` and `licenses/` define the

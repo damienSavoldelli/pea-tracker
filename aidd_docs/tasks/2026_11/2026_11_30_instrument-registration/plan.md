@@ -1,0 +1,40 @@
+---
+status: in-progress
+---
+
+# V2.0.1 instrument registration
+
+Owner-authorized maintenance, 30 November 2026. Base: `v2.0.0`, commit
+`c7cf0c53a1088431d0a5b43da29b3480f5f21806`. Branch:
+`fix/v2.0.1-instrument-registration`; dedicated sibling worktree.
+The inline owner request and accepted investigation define the plan.
+
+## A — Incremental administration: done
+
+- Reuse InstrumentService, domain validation and the captured D1 repository batch.
+- Prepare guarded additive imports for populated catalogues; preserve original
+  rows/outcomes and reject changed-key intent, identity collisions and corrupt receipts.
+- Permit instrument registration without a supplier mapping or a first quotation.
+- Preserve separate administrative/financial permissions and the MCP catalogue.
+- Verify a newly registered synthetic instrument through the existing V2 real
+  prepare/browser-approve/confirm/replay journey and exact cost projection.
+- Document the supervised procedure in [administration](administration.md).
+
+## B — Bounded collector capacity: pending
+
+Compare 21 immediate instruments with the 50-instrument hypothesis. Reuse V2.0E
+measurements, retain 30-minute cadence and groups of at most 20 authorization IDs.
+Select a bounded technical ceiling from transport/runtime constraints, with a
+separate storage/provider admission gate. No dynamic discovery, session optimization,
+new provider, purge or hybrid storage implementation. The owner identifies
+`06_VEILLE_ARCHITECTURE_AI_ENGINEERING.md` as the V2.2 hybrid-storage direction:
+rolling intraday, long-lived daily closes and on-demand OHLCV. It was not located
+in the inspected worktrees; that direction is owner-supplied, not a loaded source.
+
+## Validation and delivery
+
+Only new tests and affected regressions; no D1 writes, even for tests. SQLite
+in-memory checks are explicitly not native D1 qualification. No remote admin,
+provider campaign, real transaction, deployment, secret change, push or main merge.
+Local commits are authorized. [Evidence](evidence.md) records actual checks;
+production delivery and V2.1 reintegration require separate authorization.
