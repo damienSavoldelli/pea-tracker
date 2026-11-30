@@ -8,7 +8,16 @@ This public repository is **source-available**, not OSI open source. Previously
 granted MIT rights remain valid, including published V2 branches. See
 [licensing scope](LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## V2.0.0 — delivered
+## V2.0.1 — administrative referencing accepted
+
+V2.0.1 adds supervised incremental instrument registration and a bounded collector
+ceiling of 24. BioMérieux was referenced on 30 November after verified backup;
+existing data was preserved. No Worker redeployment, purchase or added-instrument
+collection occurred. Collection above 20 remains conditional; cadence stays 30 minutes.
+See [release notes](aidd_docs/releases/v2.0.1.md) and
+[production evidence](aidd_docs/releases/v2.0.1-production-validation.md).
+
+## V2.0.0 — production accepted
 
 V2.0 integrates V1.1.5 and A–E: an owner-scoped portfolio registry, versioned REST
 reads, MCP discovery/state/valuation and separate real/simulated journal circuits.
@@ -22,7 +31,7 @@ TypeScript compilation. The first ordinary collection after resumption awaits it
 next scheduled window. See [release notes](aidd_docs/releases/v2.0.0.md) and
 [production evidence and limits](aidd_docs/releases/v2.0.0-production-validation.md).
 
-## V2.1 — awaiting delivery after V2.0.1, not deployed
+## V2.1.0 — source delivery; Worker deployment pending
 
 Security boundary evidence and MCP descriptions now distinguish untrusted names,
 provenance and correction text from instructions, permissions and approval.
@@ -38,22 +47,55 @@ network access; earlier green hosted runs did not execute B/C. No full historica
 campaign was repeated. See the [consolidated evidence](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md),
 [draft release notes](aidd_docs/releases/v2.1.0.md) and
 [delivery/rollback procedure](aidd_docs/releases/v2.1.0-delivery.md).
-The separate V2.0.1 instrument-registration fix is not included or managed here.
+The delivered V2.0.1 instrument-registration fix is inherited unchanged.
 E is committed and pushed as `407efad`. The corrected
 [hosted CI](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
 passed typechecking and all 15 cases, explicitly including B (3) and C (6).
-The technical GO is accepted. Delivery waits for V2.0.1 and its approved final
-reference; the [future integration handoff](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/integration-handoff.md)
-preserves main's guide/README additions from `9258556`. No production change.
+The technical GO is accepted. Delivered V2.0.1 `7dbb429` is integrated, preserving
+main's guide/README additions from `9258556`. See the
+[final source-delivery record](aidd_docs/releases/v2.1.0-validation.md).
+The financial Worker still needs a separately approved deployment to activate
+the new MCP descriptions. No production change was performed for V2.1.
 
 PEA Tracker is an API-first portfolio backend for a single French PEA owner. It combines REST/MCP consultation, owner-approved financial journal commands, exact-decimal services, native D1 persistence, and a separate Python market-data collector. The real PEA is the priority; Trading Lab is a complementary, isolated future use. No brokerage orders are placed.
 
 The source repository is public; tracked fixtures are synthetic. Production portfolio data, credentials and journals remain private and outside Git. The diagnostic Worker and historical PoCs remain separate from the financial reader.
 
+## Technical guide: API-first, MCP and AI Engineering
+
+*Building an API-First Application Connected to ChatGPT* is a practical engineering
+guide drawn from the development and real-world operation of PEA Tracker. Its
+purpose is to explain how an application can expose reliable capabilities to AI
+clients while keeping business rules, data ownership and authorization within the
+application. It connects architectural concepts to implementation decisions,
+feasibility experiments and operational lessons.
+
+Written for developers, software architects and AI Engineering professionals, the
+guide uses a financial backend as a concrete case study. Its lessons extend beyond
+finance to applications that combine APIs, conversational interfaces, sensitive
+data and human-approved actions. Readers can use it to reason about service
+boundaries, integration risks and the evidence needed before trusting an AI-enabled
+system in production.
+
+Across ten chapters, it covers API-first design, hexagonal architecture, the Model
+Context Protocol (MCP), OAuth and authorization, security, production validation,
+cloud operations and AI-assisted software development. Concrete examples, code
+excerpts, diagrams and technical references connect these topics to the choices
+made in PEA Tracker, including shared REST/MCP services, Cloudflare Workers and D1,
+and an independent data collector.
+
+The historical scope runs from **V1.0 through V1.1.5**, as of late November 2026.
+The guide distinguishes implementation and local tests from production evidence,
+records limitations and uncertainties, and places later developments in their
+historical roadmap context. It offers a learning resource grounded in an operated
+application, with reusable reasoning for other engineering projects.
+
+**[Read the API-first / MCP / AI Engineering guide](API-FIRST-MCP-AI-GUIDE.md).**
+
 ## Project status
 
-Current production acceptance: [V2.0.0](aidd_docs/releases/v2.0.0.md), 25 November
-2026. Earlier corrective release evidence remains historical below.
+Current administrative maintenance: [V2.0.1](aidd_docs/releases/v2.0.1.md), 30 November
+2026; the V2.0.0 financial runtime is unchanged. Earlier corrective release evidence remains historical below.
 
 Corrective release: [v1.1.5 MCP discovery](aidd_docs/releases/v1.1.5.md), 24 November 2026,
 adds `list_portfolios` so agents can discover `portfolio_id` without guessing from
@@ -174,7 +216,7 @@ The [roadmap](aidd_docs/roadmap.md) separates the delivered financial foundation
 - **V1.1.0 delivered:** journal, cash, fees/dividends, exact cost/PRU/gains, protected financial MCP, separate operational opening, broker market-value reference and Modified Dietz. Operational positions/PRU are distinct from the explicitly selected market valuation used for performance. No earlier trades or prices were reconstructed.
 - **V1.1 limits:** production replay, concurrency and failure recovery, individual continuous/fixing modes, ALXP and unestablished intraday phases remain open. Monitoring depends on GitHub; advanced/independent alerting is not delivered. Returns remain estimates with source/freshness caveats, not reconstructed pre-reference history or exact TWR.
 - **V2.0 — delivered:** owner-scoped portfolios, preserved financial data, shared quotations and multi-provider observation.
-- **V2.1 — awaiting delivery:** B/C/F2 and E pushed, corrected hosted CI passed, F1 deferred; V2.0.1 is prioritized before V2.1.0. [Evidence and limits](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md).
+- **V2.1.0 — source delivery:** V2.0.1 inherited, B/C/F2 and E qualified, F1 deferred; financial Worker deployment pending. [Delivery record](aidd_docs/releases/v2.1.0-validation.md).
 - **V2.2:** OHLCV, watchlists, deterministic indicators and data optimization.
 - **V2.3:** Trading Lab and commercial feasibility study.
 - **V2.4:** advanced analysis, optional interface and conditional Pro-edition decision; no commercial implementation or license change is authorized.

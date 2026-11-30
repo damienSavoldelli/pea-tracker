@@ -12,7 +12,28 @@
   [field inventory](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/C/field-purpose.md),
   [release draft](../releases/v2.1.0.md), [delivery](../releases/v2.1.0-delivery.md).
 - No `security-events.ts` or per-tool emitter was added: F1 is deferred.
-  Main's guide and independent V2.0.1 work remain outside this branch's delivery.
+  Final source delivery inherits V2.0.1 `7dbb429` and main's guide unchanged.
+
+## V2.0.1 production administration — 30 November 2026
+
+Identity-only instrument registration completed after fresh verified encrypted
+backup and owner-confirmed independent custody. Existing data/receipts preserved;
+no Worker deployment, secret/configuration change, purchase or new collection.
+[Evidence](../releases/v2.0.1-production-validation.md). Pilot V2.1 should integrate
+v2.0.1 tagged source while preserving its OWASP changes.
+
+## V2.0.1 local incremental registration — 30 November 2026
+
+The maintenance branch adds guarded offline catalogue additions and a metadata-only
+path, without a runtime admin surface, MCP change or migration. Populated-catalogue
+and approved synthetic V2 purchase checks use Memory/SQLite in memory. Final native
+isolated D1 SQL-file qualification also passed (nine new cases); real operations
+remain separately gated. See the [native proof](../tasks/2026_11/2026_11_30_instrument-registration/native-d1.md),
+[maintenance plan](../tasks/2026_11/2026_11_30_instrument-registration/plan.md) and
+[administrative procedure](../tasks/2026_11/2026_11_30_instrument-registration/administration.md).
+Python mapping/delivery now share a technical ceiling of 24; 21 admission requires
+real storage/provider/runtime qualification. No cadence/grant/backend change. See
+[capacity and exact headroom condition](../tasks/2026_11/2026_11_30_instrument-registration/capacity.md).
 
 ## V2.0.0 delivery artifacts — 25 November 2026
 

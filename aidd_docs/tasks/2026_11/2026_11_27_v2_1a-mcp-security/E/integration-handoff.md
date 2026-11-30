@@ -1,5 +1,8 @@
 # V2.1 — reprise après livraison V2.0.1
 
+Final authorization received: delivered V2.0.1 `7dbb429` is accepted for integration.
+The preparation below is historical; see the [final delivery record](../../../../releases/v2.1.0-validation.md).
+
 Décision du propriétaire après validation du GO technique E : livrer V2.0.1
 avant V2.1.0. Commit/push de E et observation de la CI corrigée autorisés ;
 aucune intégration V2.0.1 tant que sa référence finale n'est pas validée.

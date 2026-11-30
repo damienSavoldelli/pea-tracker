@@ -30,6 +30,24 @@ changed workflow contract. No Python/provider/D1/historical financial campaign.
 No LLM-immunity claim; F1 tests do not exist. Retain historical A/B/C/D results.
 [Commands, environment, exclusions and outcome](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md).
 
+## V2.0.1 administrative delivery — 30 November 2026
+
+Fresh encrypted backup and owner-confirmed independent custody preceded one
+identity-only catalogue import. Exact readback preserved all existing rows,
+financial data, schema and migrations; Worker/configuration/collection unchanged.
+No purchase or added-instrument collection. All 104 acquired tests and compilation
+were reused without execution. [Production evidence](../releases/v2.0.1-production-validation.md).
+
+## V2.0.1 final local qualification — 30 November 2026
+
+Nine new native isolated D1 cases passed through official local SQL-file imports:
+populated-catalogue/receipt and historical opening preservation, unchanged schema,
+replay across restarts, conflicts and complete rollback after late failure. The
+acquired 95 cases and compilation were not rerun; no application correction.
+No remote writes, production backup/import or real financial action. The native
+local gate is closed; actual collection admission above 20 remains conditional.
+[Evidence and limits](../tasks/2026_11/2026_11_30_instrument-registration/native-d1.md).
+
 ## V2 production accepted — 25 November 2026
 
 Remote 0008 then 0009 preserved all original rows and exact anchors. Owner confirmed

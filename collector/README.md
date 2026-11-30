@@ -97,7 +97,7 @@ and [operator-reviewed reference/capture recipes](../aidd_docs/tasks/2026_11/202
 ### Existing active Yahoo boundary
 
 - Explicit instrument UUID ↔ symbol, exchange, instrument type, currency/unit and
-  source time-zone mapping; maximum 20 unique mappings. The tracked mapping is
+  source time-zone mapping; maximum 24 unique mappings (technical ceiling; live admission remains gated by storage, provider coverage and runtime). The tracked mapping is
   entirely synthetic; real mappings must not become a list of personal holdings.
 - Only `regularMarketPrice` + `regularMarketTime` from `Ticker.get_info()` are used;
   no history/adjusted-close fallback. Mismatched/missing metadata is rejected.
@@ -280,3 +280,13 @@ ingestion Worker with empty grants. Do not rerun failed cycles blindly.
 
 See [AIDD plan and evidence](../aidd_docs/tasks/2026_11/2026_11_11_collector/plan.md)
 and [contract](../aidd_docs/tasks/2026_11/2026_11_11_collector/contract.md).
+
+## V2.0.1 capacity qualification (local, not activated)
+
+The shared Python mapping/delivery ceiling is 24, supporting the immediate 21-title
+case without changing cadence or discovery. Explicit ingestion authorization groups
+remain at most 20 IDs each. The 50-title hypothesis exceeds the conservative current
+runtime envelope and the projected permanent-intraday Free storage budget.
+See the [capacity study and exact 21-title headroom condition](../aidd_docs/tasks/2026_11/2026_11_30_instrument-registration/capacity.md)
+and [local evidence](../aidd_docs/tasks/2026_11/2026_11_30_instrument-registration/evidence.md).
+No live mapping, secret, Worker deployment or 30-minute scheduling change is implied.

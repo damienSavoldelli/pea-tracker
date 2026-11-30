@@ -36,7 +36,7 @@ class ProviderMapping(InstrumentMapping):
 def parse_provider_mappings(value: object) -> list[ProviderMapping]:
     """Allow N providers/streams per UUID, rejecting ambiguous local associations.
 
-    This internal parser does not change the live CLI's existing 20-mapping limit.
+    This internal parser does not change the live CLI's separately bounded mapping limit.
     No catalogue or authorization lookup is implied by a successful parse.
     """
     if not isinstance(value, list) or not value:
