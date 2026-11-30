@@ -42,7 +42,7 @@ it('uses only reviewed installation, compilation and in-memory validation comman
     'node --test tests/mcp-security-ci.test.mjs',
     'npm ci --ignore-scripts --no-audit --no-fund',
     'npm run typecheck',
-    'node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/v2-integration.test.ts',
+    'node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/mcp-context-contracts.test.ts tests/mcp-security-boundaries.test.ts tests/v2-integration.test.ts',
   ]);
   assert.deepEqual(workflow.jobs.synthetic.env, { CI: 'true', WRANGLER_SEND_METRICS: 'false' });
   assert.doesNotMatch(source, /secrets\s*\.|vars\s*\.|https?:\/\/|pull_request_target|workflow_run/);

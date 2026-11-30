@@ -1,8 +1,14 @@
 ---
-status: pending
+status: done
 ---
 
 # Instruction: D — télémétrie et CI minimales
+
+Clôture du périmètre réduit réconciliée dans E le 30 novembre : F2 et inventaire
+livrés à `e1398bf`, intégrés ; **F1 différé par le propriétaire**, non développé
+et non testé. Les critères télémétrie initiaux ci-dessous ne sont pas satisfaits
+et ne sont plus requis pour cette finalisation. Le rapport D reste historiquement
+partiel ; [arbitrage et bilan E](E/report.md) prévalent pour le périmètre retenu.
 
 ## Architecture projection
 

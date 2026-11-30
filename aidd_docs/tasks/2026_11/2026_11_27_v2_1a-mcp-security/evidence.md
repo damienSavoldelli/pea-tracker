@@ -1,5 +1,36 @@
 # Preuves et limites V2.1A
 
+## Consolidation E — 30 novembre 2026
+
+E reprend `fb58e66` propre sur `integration/v2.1`, sans autre worktree.
+[Rapport GO/NO-GO, environnement et commandes](E/report.md).
+Linux local arm64/Node 22.23.4 sans réseau : six C, trois B, un SDK et cinq
+contrôles CI Vitest réussis (15/15), cinq contrôles Node identiques et typecheck
+réussis. Aucun replay général ; B/SDK ciblés à cause des wrappers/descriptions
+modifiés par C, politique CI rejouée car la sélection du workflow change.
+
+La CI verte à `fb58e66` ne sélectionnait pas B/C. Le candidat E les référence
+explicitement ; son assertion de commande est corrigée. Aucun nouveau workflow
+hébergé exécuté : preuve Linux locale, pas promesse de CI déjà publiée.
+Docker démarré sous autorisation, image existante sans pull ni installation,
+sources publiques read-only, conteneur éphémère supprimé à la sortie.
+
+Main-only `9258556` examiné via objets Git : guide historique + section README,
+aucune interaction runtime. Préserver ces ajouts au futur merge ; aucun merge ici.
+Le correctif V2.0.1 reste indépendant : sa référence avance de `c7cf0c5` à
+`f39d49e` pendant E. Diff/preuves de ce dernier commit examinés via objets Git :
+préparation administrative offline et tests, aucun changement MCP/runtime ; seul
+codebase-map est commun à E. Aucun accès à son travail non committé ni replay
+de ses tests ; ce lot n'en prouve pas la qualification D1/production.
+L'état réel main/patch/runtime sera à réexaminer avant livraison.
+
+F1 explicitement différé, non développé/testé et non bloquant suivant la décision
+du 29 novembre. [Matrice actuelle](owasp-matrix.md),
+[notes anglaises](../../../releases/v2.1.0.md),
+[livraison et rollback préparés](../../../releases/v2.1.0-delivery.md).
+E ne commet/pousse/fusionne rien et ne publie/déploie rien ; statut local préparé.
+Les sections suivantes conservent les états datés des checkpoints antérieurs.
+
 ## Reprise du pilotage — 29 novembre 2026
 
 Lecture seule depuis le worktree d'intégration V2.1 : branche `integration/v2.1`,

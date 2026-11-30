@@ -1,5 +1,23 @@
 # Architecture
 
+## V2.1E prepared locally — 30 November 2026
+
+Integration base `fb58e66` contains B/C and D's F2/inventory. C changes static MCP
+descriptions only; tool names, schemas, values, digest and permissions remain
+unchanged. Text names/provenance/reasons are data, never authority. Field-purpose
+inventory retains the contract, including owner metadata, pending any separately
+approved versioned minimization. F1 per-tool telemetry is explicitly deferred,
+not developed/tested, and non-blocking for the retained release scope.
+
+E qualifies C and affected MCP regressions on local Linux and prepares release
+and rollback. No production change, migration, new service or dependency.
+Main-only `9258556` adds a historical guide/README section; preserve it on a future
+reviewed merge. Independent V2.0.1 commit `f39d49e` adds offline administrative
+preparation/tests only, no MCP/runtime change; only codebase-map overlaps E.
+It is inspected through Git objects, not integrated or tested here. Reassess the final main/runtime baseline before
+delivery and choose rollback against the then-current stable version.
+[Evidence and limits](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md).
+
 ## V2.1A security framing — 27 November 2026
 
 Dedicated integration/v2.1 starts from delivered v2.0.0 c7cf0c5. OWASP reference is

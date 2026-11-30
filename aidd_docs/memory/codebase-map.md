@@ -1,5 +1,19 @@
 # Codebase Map
 
+## V2.1 security artifacts — 30 November 2026
+
+- `src/adapters/mcp/{financial-tools,portfolio-reads,portfolio-financial}.ts`:
+  static descriptions distinguish untrusted text from authority; no schema/value change.
+- `tests/mcp-context-contracts.test.ts`: six synthetic SDK context/catalogue checks.
+- `tests/mcp-security-boundaries.test.ts`: B disclosure and permission boundaries.
+- `.github/workflows/mcp-security-validation.yml`, `tests/mcp-security-ci.test.mjs`:
+  bounded V2.1 workflow and exact policy; E candidate selects B/C/SDK explicitly.
+- [E report](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md),
+  [field inventory](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/C/field-purpose.md),
+  [release draft](../releases/v2.1.0.md), [delivery](../releases/v2.1.0-delivery.md).
+- No `security-events.ts` or per-tool emitter was added: F1 is deferred.
+  Main's guide and independent V2.0.1 work remain outside this branch's delivery.
+
 ## V2.0.0 delivery artifacts — 25 November 2026
 
 `LICENSE`, `LICENSING.md`, `THIRD_PARTY_NOTICES.md` and `licenses/` define the

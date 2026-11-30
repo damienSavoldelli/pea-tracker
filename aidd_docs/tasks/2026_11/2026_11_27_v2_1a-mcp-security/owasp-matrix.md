@@ -1,5 +1,34 @@
 # Matrice OWASP MCP — V2.1A
 
+## Consolidation V2.1E — 30 novembre 2026
+
+Pas de nouvel audit général. Cette synthèse réconcilie les preuves A/B/C/D et la
+validation Linux ciblée E ; la matrice A datée ci-dessous reste historique.
+« Couvert » porte sur les contrôles serveur identifiés dans ce périmètre,
+« Partiel » conserve des limites établies, « Non vérifié » manque de preuve
+sur la surface concernée. « Différé » est une décision de périmètre, jamais
+un résultat de test ou une correction implémentée.
+
+| Risque | État consolidé | Preuve acquise / résultat E | Limite ou suite |
+| --- | --- | --- | --- |
+| MCP01 — secrets | Partiel | B : deux erreurs synthétiques ne divulguent pas le faux secret dans réponses/logs ; cycle de vie cartographié ; refus fixes existants | Pas d'attestation de rotation/révocation réelle ni de tous les enrichissements plateforme ; rétention contractuelle distincte de l'usage mesuré |
+| MCP02 — élévation | Couvert, serveur local | B : claims financiers signés n'accordent pas les droits revendiqués ; C : texte hostile et faux approved ne changent pas owner/circuit/approbation | Politiques du compte et clients externes hors preuve locale ; pas de nouvelle permission |
+| MCP03 — empoisonnement d'outils | Partiel | C : catalogue exact 15/26, unicité, schémas de confirmation et descriptions de confiance ; identique avec textes hostiles ; six cas passés sous Linux | Pas d'évaluation LLM ni de couverture de connecteurs tiers ; catalogue déployé non actualisé |
+| MCP04 — supply chain | Partiel | F2 développé : CI synthétique à permissions minimales, Actions épinglées, lockfile, politique native GitHub ; E ajoute explicitement B/C à la sélection testée Linux | Aucun audit CVE exhaustif ou garantie d'absence de dépendance compromise ; nouveau workflow non publié pendant E |
+| MCP05 — exécution/injection | Couvert dans le périmètre étudié | A : SQL lié, pas de shell applicatif contrôlé par MCP ; SDK 1.32.2 borné à 4 Mio/batch 100, deux 413 historiques réutilisés | Pas de nouveau probe, d'audit de toutes les dépendances ou de garantie machine |
+| MCP06 — détournement d'intention | Partiel | C : textes hostiles restent données ; préparation exacte, refus réel sans navigateur, refus circuit simulé/owner étranger ; digest/services inchangés | Une intention humaine trompée n'est pas détectée par un digest ; consigne au modèle sans preuve d'immunité |
+| MCP07 — authn/authz | Partiel | B cartographie les invariants ; preuves locales JWT/AUD/owner/CSRF existantes ; C vérifie la non-autorisation par texte via SDK | Rotation/révocation et scénarios multi-identité hébergés restent non vérifiés ; aucun nouvel accès production |
+| MCP08 — audit/télémétrie | Différé : F1 ; protections existantes partielles | Journal financier, diagnostics d'auth et monitoring conservés ; offre Free et réglages logs/traces observés par le propriétaire | Aucun événement par outil développé/testé. F1 explicitement reporté le 29 novembre, non bloquant V2.1 ; usage agrégé/enrichissements restent inconnus |
+| MCP09 — serveurs cachés | Non vérifié pour l'inventaire distant exhaustif | D : inventaire local des compositions et lecture historique d'un déploiement nominal | Pas d'inventaire exhaustif des routes/Workers/clients, aucun serveur rogue démontré ni scan actif |
+| MCP10 — contexte/surpartage | Partiel | C : inventaire champ→finalité, owner isolation et données hostiles vérifiés ; décision de conserver les enveloppes financières | F4 qualifié, pas de suppression : owner_subject/dates/version restent candidats à une future projection versionnée ; conservation ChatGPT hors preuve |
+
+Références : [B](B/report.md), [C](C/report.md), [inventaire et limites D](D/inventory.md),
+[options GitHub](D/native-security-options.md), [preuves E](E/report.md).
+Les 15 cas Vitest E comprennent 6 C, 3 B, 1 SDK et 5 CI ; les cinq contrôles
+Node sont les mêmes que les cinq CI Vitest. Pas de score de conformité OWASP.
+
+## Matrice initiale A — 27 novembre 2026 (historique)
+
 [Révision et divergence MCP06](references.md). « Couvert » signifie contrôles locaux identifiés et preuves acquises dans ce périmètre, jamais garantie universelle. Aucune vulnérabilité critique démontrée. Les incertitudes de production ne deviennent pas des failles inventées.
 
 | Référence / risque | Applicabilité et surface | Protections existantes / preuves précises | Statut | Écart démontré et gravité | Correction minimale éventuelle | Validation nécessaire | Dépendances et risque résiduel |

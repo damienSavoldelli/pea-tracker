@@ -1,5 +1,10 @@
 # Compte rendu — lot C
 
+Complément E du 30 novembre : les six cas C passent désormais sous Linux local
+avec les seules régressions affectées ; workflow mis à jour localement pour les
+sélectionner. [Preuve E et limites d'environnement](../E/report.md).
+Les mentions Linux non exécuté ci-dessous décrivent le checkpoint C du 29 novembre.
+
 ## Identité et périmètre
 
 - Date : 29 novembre 2026 ; branche effective `integration/v2.1`.

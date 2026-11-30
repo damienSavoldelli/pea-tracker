@@ -1,5 +1,23 @@
 # Testing
 
+## V2.1E targeted Linux qualification — 30 November 2026
+
+Local Linux arm64, Node 22.23.4, Vitest 5.1.0, TypeScript 7.0.2, SDK 1.32.2:
+15/15 targeted Vitest cases passed (6 C + 3 B + 1 SDK composition + 5 CI policy),
+typecheck passed, five native Node CI checks passed. Those five overlap Vitest;
+they are not five extra distinct cases. Existing image reused without download
+or install, network disabled, only public worktree sources mounted read-only.
+Image dependency package records match the lockfile; root metadata differences
+are documented in E. This is not hosted Node 22.14.0/x64 acceptance.
+
+Hosted runs on `c8016d4` and `fb58e66` were green but selected only the five policy
+checks and one SDK scenario, not B/C. E updates the workflow and its policy test
+to select C/B explicitly; the updated workflow has not been pushed/run remotely.
+Only affected regressions were repeated: changed MCP descriptions/catalogue and
+changed workflow contract. No Python/provider/D1/historical financial campaign.
+No LLM-immunity claim; F1 tests do not exist. Retain historical A/B/C/D results.
+[Commands, environment, exclusions and outcome](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md).
+
 ## V2 production accepted — 25 November 2026
 
 Remote 0008 then 0009 preserved all original rows and exact anchors. Owner confirmed

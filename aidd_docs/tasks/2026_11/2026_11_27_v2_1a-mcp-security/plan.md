@@ -1,9 +1,30 @@
 ---
 objective: "Préparer les corrections MCP V2.1 justifiées par les preuves sans modifier le produit pendant V2.1A."
-status: in-progress
+status: implemented
 ---
 
 # Plan: V2.1 MCP Security & Hardening
+
+## GO technique validé ; ordre de livraison décidé
+
+Le propriétaire valide E et le report F1, autorise commit/push et vérification
+CI, puis demande l'attente de livraison V2.1 derrière V2.0.1. L'intégration
+du correctif reste interdite jusqu'à validation de sa référence finale.
+[Préparation de reprise](E/integration-handoff.md) ; aucun merge main ni livraison.
+
+## Clôture locale du périmètre retenu — 30 novembre 2026
+
+B/C/F2 intégrés à `fb58e66`, E finalisé localement : matrice consolidée,
+README/roadmap/mémoires/RETEX et livraison/rollback préparés. Linux ciblé réussi :
+6 C + 3 B + 1 SDK + 5 CI = 15 cas distincts, typecheck ; pas de campagne générale.
+Workflow E corrigé pour sélectionner B/C, non committé/poussé/exécuté à distance.
+F1 demeure différé et absent ; le statut implemented ne couvre que le périmètre
+retenu après arbitrage, ni F1 initial ni une livraison production.
+[Rapport E et limites](E/report.md). Source main/patch finale à réexaminer avant
+exécution ; V2.0.1 préservé. Aucun merge main, tag, release ou déploiement.
+
+La section suivante conserve les décisions du checkpoint précédent ; le présent
+bilan E est l'état local le plus récent.
 
 ## Arbitrage du propriétaire — 29 novembre 2026
 

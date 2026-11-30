@@ -28,8 +28,8 @@
         { "name": "Frozen dependencies without lifecycle scripts or automatic audit", "run": "npm ci --ignore-scripts --no-audit --no-fund" },
         { "run": "npm run typecheck" },
         {
-          "name": "Synthetic in-memory MCP composition only",
-          "run": "node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/v2-integration.test.ts"
+          "name": "V2.1 context contracts and affected in-memory MCP regressions",
+          "run": "node node_modules/vitest/vitest.mjs run tests/mcp-security-ci.test.mjs tests/mcp-context-contracts.test.ts tests/mcp-security-boundaries.test.ts tests/v2-integration.test.ts"
         }
       ]
     }

@@ -1,8 +1,11 @@
 ---
-status: pending
+status: done
 ---
 
 # Instruction: B — frontières et preuves sans refonte
+
+Clôture locale réconciliée dans E le 30 novembre : B livré à `73853dd`, intégré
+à `c8016d4` ; [rapport B](B/report.md), [régression Linux ciblée E](E/report.md).
 
 ## Architecture projection
 

@@ -1,8 +1,13 @@
 ---
-status: pending
+status: done
 ---
 
 # Instruction: E — intégration et décision de livraison
+
+Finalisé localement le 30 novembre 2026 depuis `fb58e66` sur `integration/v2.1`.
+Six C et seules régressions affectées validés sous Linux ; matrice, mémoire,
+notes anglaises et procédure préparées. [Rapport GO/NO-GO](E/report.md).
+Pas de commit/push/merge main, publication, déploiement ou nettoyage de worktree.
 
 ## Architecture projection
 

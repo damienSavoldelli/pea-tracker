@@ -5,7 +5,7 @@
 | Version | Périmètre | État |
 | --- | --- | --- |
 | V2.0 | Fondations multi-portefeuille / multi-provider | Livrée, tag v2.0.0 ; preuves historiques conservées |
-| V2.1 | MCP Security & Hardening — OWASP MCP Top 10 | A validé ; préparation B parallèle à D autorisée, sessions lancées par le propriétaire |
+| V2.1 | MCP Security & Hardening — OWASP MCP Top 10 | B/C/F2 intégrés ; E préparé localement, validation Linux ciblée réussie ; F1 différé, aucune livraison |
 | V2.2 | OHLCV, watchlists, indicateurs et optimisation des données | Prévue |
 | V2.3 | Trading Lab et faisabilité commerciale | Étude future ; aucune offre engagée |
 | V2.4 | Analyses avancées, interface éventuelle, décision conditionnelle édition Pro | Conditionnelle ; aucune édition Pro livrée |
@@ -317,12 +317,21 @@ fallback after a separate feasibility study. Those slices are not implemented he
 
 ## V2.1 — MCP Security & Hardening
 
-Référence OWASP figée, frontières et matrice des dix risques dans le
-[cadrage A](tasks/2026_11/2026_11_27_v2_1a-mcp-security/plan.md). Priorité aux écarts démontrés :
-télémétrie minimale et validation CI adaptée. Aucun changement des règles financières,
-de l'architecture ou d'OAuth ; deux sessions maximum lancées manuellement. B est
-qualification, D concentre les changements justifiés, C reste contrat/tests d'abord
-et E prépare la livraison après acceptation. Aucun agent lancé automatiquement.
+État au 30 novembre 2026 : A cadré, B terminé, D livré pour F2/CI et inventaire,
+C validé (contrats, textes non fiables, catalogue 15/26 et finalité des champs).
+E consolide la [matrice OWASP](tasks/2026_11/2026_11_27_v2_1a-mcp-security/owasp-matrix.md)
+et la livraison ; 15 cas ciblés et typecheck réussis sous Linux local sans réseau,
+dont les six nouveaux C. Les CI vertes antérieures ne sélectionnaient pas B/C.
+
+**F1 est différé et non bloquant par décision du propriétaire du 29 novembre** :
+aucune télémétrie par outil développée/testée ; sa limite reste visible. F4 est
+qualifié sans retrait de champs. Aucun changement des règles financières,
+schémas, OAuth, migrations ou collecte. Aucun agent lancé automatiquement.
+V2.0.1 (enregistrement d'instruments) reste un correctif indépendant ; aucune
+fusion de ce développement ni du guide documentaire présent sur main.
+[Rapport GO/NO-GO E](tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md),
+[notes anglaises préparées](releases/v2.1.0.md), [procédure](releases/v2.1.0-delivery.md).
+Pas de merge main, tag, release, déploiement ou nettoyage de worktree dans E.
 
 ## V2.2 — Données de marché avancées et optimisation (livraisons intermédiaires)
 
