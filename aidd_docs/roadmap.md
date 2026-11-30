@@ -1,5 +1,13 @@
 # PEA Tracker — Roadmap & vision
 
+## Livraison source V2.1.0 — 30 novembre 2026
+
+V2.0.1 livré (`7dbb429`) intégré ; guide et documentations des deux versions conservés.
+CI finale `46489185195` : 15/15 dont B 3/C 6 et typecheck. Livraison source V2.1.0,
+F1 différé non bloquant. Worker financier non déployé : activation des nouvelles
+descriptions MCP soumise à une autorisation distincte. Les états d'attente ci-dessous
+sont historiques. [Preuve finale](releases/v2.1.0-validation.md).
+
 ## Séquencement courant — décision du 27 novembre 2026
 
 | Version | Périmètre | État |

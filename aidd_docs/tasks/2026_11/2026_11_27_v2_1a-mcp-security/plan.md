@@ -5,6 +5,11 @@ status: implemented
 
 # Plan: V2.1 MCP Security & Hardening
 
+Livraison finale autorisée après V2.0.1 : intégration `1f111d1`, CI
+`46489185195` réussie (15/15, typecheck). Les états d'attente suivants sont
+historiques ; [preuve de livraison source](../../../releases/v2.1.0-validation.md).
+F1 reste différé ; aucun déploiement Worker exécuté.
+
 ## État courant — en attente de livraison
 
 E committé/poussé à `407efad` ; CI corrigée
