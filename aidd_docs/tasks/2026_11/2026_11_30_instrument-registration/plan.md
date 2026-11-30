@@ -1,5 +1,5 @@
 ---
-status: in-progress
+status: implemented
 ---
 
 # V2.0.1 instrument registration
@@ -40,3 +40,11 @@ provider campaign, real transaction, deployment, secret change, push or main mer
 [Delivery and reintegration](delivery.md) separate A from conditional B.
 Local commits are authorized. [Evidence](evidence.md) records actual checks;
 production delivery and V2.1 reintegration require separate authorization.
+
+## Local completion
+
+A: `f39d49e`; B: `c752e52`. Both technical lots are implemented locally and
+committed independently. 26 new cases and 69 affected regression cases passed;
+TypeScript compilation passed. Operational admission and native D1 qualification
+are explicitly outside this completed local phase and remain unperformed.
+No production readiness, financial acceptance or capacity measurement is inferred.

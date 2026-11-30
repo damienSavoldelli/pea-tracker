@@ -93,3 +93,16 @@ identified synthetic instruments, identities, credentials and financial values.
 Public issuer metadata in the administration procedure is separated from fixtures
 and any owner's holdings. All generated operation artifacts remain private and
 outside the commit candidates. The initial main worktree remains clean.
+
+## Local completion
+
+A commit: `f39d49e`. B commit: `c752e52`. **26 distinct new cases + 69 affected
+regressions = 95 passing cases**, with the native D1 preparation cases excluded
+and the two acquired Python runtime/dependency cases deselected as recorded above.
+No full suite was rerun for commit publication. TypeScript compilation, scoped
+links, staged whitespace and source review passed. Final documentation changes
+only record that local state; they are not production acceptance.
+
+Temporary dependency links used for validation were removed without deleting or
+changing their original environments. The worktree can be equipped again under
+the project's dependency policy; no dependency or private runtime state is committed.

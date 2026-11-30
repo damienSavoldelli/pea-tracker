@@ -2,7 +2,7 @@
 
 ## Current state
 
-Developed and checked locally only. Lot A is independently committed as `f39d49e`.
+Developed and checked locally only. Lot A is independently committed as `f39d49e`; lot B as `c752e52`.
 No main/OWASP modification, push, merge, tag/release, deployment, D1 write, secret
 change, provider campaign or real financial operation has occurred. No cost or
 storage architecture has been activated. [Evidence](evidence.md) distinguishes
