@@ -179,3 +179,13 @@ qualification remain unresolved. The 24 ceiling and unchanged 30-minute cadence
 stay accepted technical decisions. Hybrid storage stays deferred to early V2.2.
 Main integration/tag/release, any secret/config update and any destructive restore
 require their own future authorization; none is part of this final qualification.
+
+## Subsequent authorized production delivery — 30 November 2026
+
+The owner subsequently authorized and accepted fresh independent backup custody;
+identity-only administrative import and exact preservation readback completed.
+No Worker deployment, purchase or added-instrument collection occurred. This
+supersedes earlier pending production statements while retaining their historical
+limits. See [production evidence](../../../releases/v2.0.1-production-validation.md).
+Source main integration/tag/release are explicitly owner-authorized for this
+closure; the earlier no-merge/no-publication boundaries described prior phases.

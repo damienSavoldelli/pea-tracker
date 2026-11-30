@@ -57,3 +57,13 @@ correction or rerunning the 95 acquired checks. The local-native gate is closed;
 remote administrative/financial operations and collection admission remain separate.
 [English V2.0.1 release notes](../../../releases/v2.0.1.md) are prepared, not a
 published release. [Delivery](delivery.md) defines the backup and rollback scopes.
+
+## Subsequent authorized production delivery — 30 November 2026
+
+The owner subsequently authorized and accepted fresh independent backup custody;
+identity-only administrative import and exact preservation readback completed.
+No Worker deployment, purchase or added-instrument collection occurred. This
+supersedes earlier pending production statements while retaining their historical
+limits. See [production evidence](../../../releases/v2.0.1-production-validation.md).
+Source main integration/tag/release are explicitly owner-authorized for this
+closure; the earlier no-merge/no-publication boundaries described prior phases.

@@ -134,3 +134,13 @@ Pre-publication confidentiality review covered all 22 branch candidate files:
 regular-file/path scope, scoped secret/private-environment markers, synthetic fixture
 identity and local documentation links passed. All disposable native D1 directories
 and the temporary dependency link were removed. No private artifact is a candidate.
+
+## Subsequent authorized production delivery — 30 November 2026
+
+The owner subsequently authorized and accepted fresh independent backup custody;
+identity-only administrative import and exact preservation readback completed.
+No Worker deployment, purchase or added-instrument collection occurred. This
+supersedes earlier pending production statements while retaining their historical
+limits. See [production evidence](../../../releases/v2.0.1-production-validation.md).
+Source main integration/tag/release are explicitly owner-authorized for this
+closure; the earlier no-merge/no-publication boundaries described prior phases.

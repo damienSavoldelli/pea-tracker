@@ -1,5 +1,13 @@
 # Testing
 
+## V2.0.1 administrative delivery — 30 November 2026
+
+Fresh encrypted backup and owner-confirmed independent custody preceded one
+identity-only catalogue import. Exact readback preserved all existing rows,
+financial data, schema and migrations; Worker/configuration/collection unchanged.
+No purchase or added-instrument collection. All 104 acquired tests and compilation
+were reused without execution. [Production evidence](../releases/v2.0.1-production-validation.md).
+
 ## V2.0.1 final local qualification — 30 November 2026
 
 Nine new native isolated D1 cases passed through official local SQL-file imports:

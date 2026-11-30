@@ -179,3 +179,13 @@ an already executed purchase. That operation retains preparation, independent br
 approval and explicit confirmation, with the actual private amounts/date/provenance.
 Until collection is independently admitted, valuation must retain unavailable/partial
 status for this instrument. Do not add a synthetic price to make it look complete.
+
+## Subsequent authorized production delivery — 30 November 2026
+
+The owner subsequently authorized and accepted fresh independent backup custody;
+identity-only administrative import and exact preservation readback completed.
+No Worker deployment, purchase or added-instrument collection occurred. This
+supersedes earlier pending production statements while retaining their historical
+limits. See [production evidence](../../../releases/v2.0.1-production-validation.md).
+Source main integration/tag/release are explicitly owner-authorized for this
+closure; the earlier no-merge/no-publication boundaries described prior phases.

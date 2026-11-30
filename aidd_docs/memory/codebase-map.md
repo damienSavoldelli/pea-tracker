@@ -1,5 +1,13 @@
 # Codebase Map
 
+## V2.0.1 production administration — 30 November 2026
+
+Identity-only instrument registration completed after fresh verified encrypted
+backup and owner-confirmed independent custody. Existing data/receipts preserved;
+no Worker deployment, secret/configuration change, purchase or new collection.
+[Evidence](../releases/v2.0.1-production-validation.md). Pilot V2.1 should integrate
+v2.0.1 tagged source while preserving its OWASP changes.
+
 ## V2.0.1 local incremental registration — 30 November 2026
 
 The maintenance branch adds guarded offline catalogue additions and a metadata-only
