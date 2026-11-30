@@ -20,12 +20,13 @@ The inline owner request and accepted investigation define the plan.
   prepare/browser-approve/confirm/replay journey and exact cost projection.
 - Document the supervised procedure in [administration](administration.md).
 
-## B — Bounded collector capacity: pending
+## B — Bounded collector capacity: done (technical scope; activation gated)
 
 Compare 21 immediate instruments with the 50-instrument hypothesis. Reuse V2.0E
 measurements, retain 30-minute cadence and groups of at most 20 authorization IDs.
-Select a bounded technical ceiling from transport/runtime constraints, with a
-separate storage/provider admission gate. No dynamic discovery, session optimization,
+Retain a 24-instrument technical ceiling derived from the current runtime envelope,
+with 21 accepted and a separate storage/provider admission gate. 50 is not admitted.
+See the [capacity decision](capacity.md). No dynamic discovery, session optimization,
 new provider, purge or hybrid storage implementation. The owner identifies
 `06_VEILLE_ARCHITECTURE_AI_ENGINEERING.md` as the V2.2 hybrid-storage direction:
 rolling intraday, long-lived daily closes and on-demand OHLCV. It was not located
@@ -36,5 +37,6 @@ in the inspected worktrees; that direction is owner-supplied, not a loaded sourc
 Only new tests and affected regressions; no D1 writes, even for tests. SQLite
 in-memory checks are explicitly not native D1 qualification. No remote admin,
 provider campaign, real transaction, deployment, secret change, push or main merge.
+[Delivery and reintegration](delivery.md) separate A from conditional B.
 Local commits are authorized. [Evidence](evidence.md) records actual checks;
 production delivery and V2.1 reintegration require separate authorization.

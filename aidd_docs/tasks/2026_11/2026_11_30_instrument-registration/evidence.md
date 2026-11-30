@@ -13,7 +13,7 @@ links excluded from commits; no dependency installation or shared dependency mut
   collision/conflict cases, corrupt receipt and failed-receipt rollback covered.
   No D1 binding, local D1 file, workerd or remote service used.
 - `tests/catalogue.cli.test.mjs`: **3 passed** through the actual offline CLI:
-  private guarded generation, no unguarded incremental batch, overwrite refusal
+  private guarded generation, no unguarded incremental batch, overwrite refusal,
   wrong-root refusal, metadata-only generation and sanitized CLI failures. Private synthetic operation directories removed.
 - `tests/instrument-registration-buy.test.ts`: **1 passed**: Memory instrument
   registration/discovery, V2 real proposal, refusal before separate approval,
@@ -51,3 +51,45 @@ purchase journey remain unperformed and require separate authority. Preparation
 and local commits do not authorize import, deployment, secret changes or a financial
 operation. No real holdings, amounts, keys, credentials or private config paths
 are included in these artifacts.
+
+## Lot B
+
+- New `collector/tests/test_capacity.py`: **10 passed**, external sockets denied by
+  the existing conftest. Actual normalization/delivery/private journal and replay at
+  20/21/24; oversize counts 25/50 refused before transport; duplicate identities and
+  symbols refused; 21-title synthetic CLI counters; virtual-clock timeout comparison.
+  Synthetic request/response/journal byte measurements are in [capacity](capacity.md).
+- New `tests/collector-capacity.test.ts`: **3 passed** through the existing REST
+  adapter and Memory services at 21/24/50; exact replay, unauthorized provider and
+  duplicates refused. The existing active Worker configuration accepts split groups
+  of 20; an oversized single group is rejected. A fake binding throws if any D1
+  access is attempted. Backend 50 acceptance is not active Python 50 qualification.
+- Affected Python mapping/HTTP/runner regressions: **67 passed, 2 deselected**.
+  The acquired native process deadline and installed-provider API checks were not
+  rerun; no provider API request or D1 operation was performed. Existing loopback
+  HTTP tests are synthetic and do not contact Access/Yahoo.
+- TypeScript initially detected an unknown JSON result in the new test. Its local
+  DTO typing was corrected; `npm run typecheck` then passed. No dependency change.
+
+Commands:
+
+```sh
+PYTHONPATH=collector PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 collector/.venv/bin/python -m pytest collector/tests/test_capacity.py -o addopts='' -s -q
+node node_modules/vitest/vitest.mjs run tests/collector-capacity.test.ts
+PYTHONPATH=collector PYTHONDONTWRITEBYTECODE=1 PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 collector/.venv/bin/python -m pytest collector/tests/test_model.py collector/tests/test_http.py collector/tests/test_runner.py -o addopts='' -q -k 'not installed_yfinance_imports and not provider_has_real_process_deadline'
+npm run typecheck
+```
+
+New maximum 24 is a technical/planning ceiling, not a guarantee of all-timeout
+completion or 12-month storage. 21's actual admission is unresolved until current
+whole-database bytes and non-modelled growth are known. No arbitrary operational
+20 ceiling or production 50 claim replaces that qualification. Native D1, hosted
+CPU/metering, actual additional-title coverage and Linux execution of these new
+cases remain unperformed. No full V2 or OWASP campaign was repeated.
+
+Final scoped source/document review: local links, whitespace, publication markers
+and no known real secret/private-path markers checked. New tests contain only
+identified synthetic instruments, identities, credentials and financial values.
+Public issuer metadata in the administration procedure is separated from fixtures
+and any owner's holdings. All generated operation artifacts remain private and
+outside the commit candidates. The initial main worktree remains clean.

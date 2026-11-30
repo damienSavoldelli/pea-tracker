@@ -9,6 +9,7 @@ from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, HTTPSHandler, ProxyHandler, Request, build_opener
 
 from .model import CollectorError
+from .capacity import MAX_INSTRUMENTS
 
 USER_AGENT = "pea-tracker-collector/0.1.0"
 APPLICATION_ERROR_CODES = frozenset({
@@ -236,7 +237,7 @@ class IngestionClient:
         Authentication, authorization, conflicts and rate limits stop immediately.
         Successful responses must acknowledge the expected observation count.
         """
-        if len(body) > 128 * 1024 or not 1 <= expected <= 20:
+        if len(body) > 128 * 1024 or not 1 <= expected <= MAX_INSTRUMENTS:
             raise CollectorError("invalid_batch")
         # Prepare credentials after collection and preserve them with the payload
         # across delivery attempts. Access validates the service pair on each request.

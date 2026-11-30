@@ -8,6 +8,9 @@ and approved synthetic V2 purchase checks use Memory/SQLite in memory; native D1
 qualification and real operations remain separately gated. See the
 [maintenance plan](../tasks/2026_11/2026_11_30_instrument-registration/plan.md) and
 [administrative procedure](../tasks/2026_11/2026_11_30_instrument-registration/administration.md).
+Python mapping/delivery now share a technical ceiling of 24; 21 admission requires
+real storage/provider/runtime qualification. No cadence/grant/backend change. See
+[capacity and exact headroom condition](../tasks/2026_11/2026_11_30_instrument-registration/capacity.md).
 
 ## V2.0.0 delivery artifacts — 25 November 2026
 
