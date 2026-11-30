@@ -8,6 +8,15 @@ This public repository is **source-available**, not OSI open source. Previously
 granted MIT rights remain valid, including published V2 branches. See
 [licensing scope](LICENSING.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
+## V2.0.1 — administrative referencing accepted
+
+V2.0.1 adds supervised incremental instrument registration and a bounded collector
+ceiling of 24. BioMérieux was referenced on 30 November after verified backup;
+existing data was preserved. No Worker redeployment, purchase or added-instrument
+collection occurred. Collection above 20 remains conditional; cadence stays 30 minutes.
+See [release notes](aidd_docs/releases/v2.0.1.md) and
+[production evidence](aidd_docs/releases/v2.0.1-production-validation.md).
+
 ## V2.0.0 — production accepted
 
 V2.0 integrates V1.1.5 and A–E: an owner-scoped portfolio registry, versioned REST
@@ -59,8 +68,8 @@ application, with reusable reasoning for other engineering projects.
 
 ## Project status
 
-Current production acceptance: [V2.0.0](aidd_docs/releases/v2.0.0.md), 25 November
-2026. Earlier corrective release evidence remains historical below.
+Current administrative maintenance: [V2.0.1](aidd_docs/releases/v2.0.1.md), 30 November
+2026; the V2.0.0 financial runtime is unchanged. Earlier corrective release evidence remains historical below.
 
 Corrective release: [v1.1.5 MCP discovery](aidd_docs/releases/v1.1.5.md), 24 November 2026,
 adds `list_portfolios` so agents can discover `portfolio_id` without guessing from

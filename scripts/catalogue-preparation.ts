@@ -33,7 +33,15 @@ export interface CatalogueStatement { sql: string; values: (string | number | nu
  * Provider rights, live metadata qualification and remote execution require separate approval.
  */
 export async function prepareCatalogue(input: unknown) {
-  const value = cataloguePreparationSchema.parse(input);
+  return captureCatalogue(cataloguePreparationSchema.parse(input));
+}
+
+const catalogueAdditionSchema = z.object({
+  instrument_id: instrumentIdSchema, instrument: createInstrumentSchema, mapping: mappingSchema.optional(),
+  created_at: z.string().datetime(), idempotency_key: z.string().regex(/^[A-Za-z0-9_-]{1,128}$/),
+}).strict();
+
+async function captureCatalogue(value: z.output<typeof catalogueAdditionSchema>) {
   const statements: CatalogueStatement[] = [];
   let captured = false;
   const pending = new WeakMap<D1PreparedStatement, CatalogueStatement>();
@@ -84,8 +92,44 @@ export async function prepareCatalogue(input: unknown) {
   }).join('\n');
   return {
     statements, sql,
-    mapping: [value.mapping],
-    grants: [{ provider: 'yahoo', instrument_ids: [value.instrument_id] }],
+    mapping: value.mapping ? [value.mapping] : [],
+    grants: value.mapping ? [{ provider: 'yahoo', instrument_ids: [value.instrument_id] }] : [],
     instrument_id: value.instrument_id,
+  };
+}
+
+/** Add to a populated catalogue without changing any existing row or granting a runtime capability.
+ * The guards run inside the same supervised SQL-file import as the captured batch.
+ * They fail before inserts on a reused key with different input or an inconsistent receipt.
+ */
+export async function prepareCatalogueAddition(input: unknown) {
+  const value = catalogueAdditionSchema.parse(input);
+  if (value.mapping) cataloguePreparationSchema.parse(value);
+  if (value.instrument.isin === null) throw new Error('An explicit verified ISIN is required for incremental registration');
+  const prepared = await captureCatalogue(value);
+  const literal = (text: string) => "'" + text.replace(/'/g, "''") + "'";
+  const first = prepared.statements[1]!;
+  const [subject, operation, key, canonical, id, original, recorded] = first.values;
+  if (![subject, operation, key, canonical, id, original, recorded].every(item => typeof item === 'string'))
+    throw new Error('Unsupported instrument receipt');
+  const predicate = `r.subject = ${literal(String(subject))} AND r.operation = ${literal(String(operation))} AND r.idempotency_key = ${literal(String(key))}`;
+  const identity = ['kind', 'isin', 'quote_currency', 'price_unit', 'exchange_mic', 'provider_symbol', 'created_at']
+    .map(column => `i.${column} IS json_extract(r.original_instrument_json, '$.${column}')`).join(' AND ');
+  const valid = `EXISTS (SELECT 1 FROM instrument_create_outcomes r JOIN instruments i ON i.id = r.instrument_id
+    WHERE ${predicate} AND r.canonical_version = 1 AND r.canonical_input = ${literal(String(canonical))}
+      AND r.instrument_id = ${literal(value.instrument_id)}
+      AND json_extract(r.original_instrument_json, '$.id') = r.instrument_id
+      AND json_extract(r.original_instrument_json, '$.version') = 1
+      AND json_extract(r.original_instrument_json, '$.created_at') = r.recorded_at
+      AND json_extract(r.original_instrument_json, '$.updated_at') = r.recorded_at
+      AND json_remove(r.original_instrument_json, '$.id', '$.version', '$.created_at', '$.updated_at') = r.canonical_input
+      AND ${identity})`;
+  // CASE is lazy in SQLite: malformed JSON is evaluated only when the assertion fails.
+  // No temporary table, trigger, UPDATE, DELETE or invented financial record is needed.
+  const assert = (condition: string) => `SELECT CASE WHEN (${condition}) THEN 1 ELSE json('catalogue_precondition_failed') END;`;
+  const preflight = assert(`NOT EXISTS (SELECT 1 FROM instrument_create_outcomes r WHERE ${predicate}) OR ${valid}`);
+  const verify = `SELECT i.id, i.version, r.canonical_version FROM instruments i JOIN instrument_create_outcomes r ON r.instrument_id = i.id WHERE ${predicate};`;
+  return { ...prepared,
+    sql: [preflight, prepared.sql, assert(valid), verify].join('\n'),
   };
 }

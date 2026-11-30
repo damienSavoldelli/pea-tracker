@@ -7,6 +7,8 @@ import re
 from uuid import UUID
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+from .capacity import MAX_INSTRUMENTS
+
 
 class CollectorError(Exception):
     """Only fixed, non-sensitive error codes may reach CLI output."""
@@ -64,7 +66,7 @@ class InstrumentMapping:
 
 def parse_mappings(value: object) -> list[InstrumentMapping]:
     """Validate a bounded unique mapping set and return stable instrument order."""
-    if not isinstance(value, list) or not 1 <= len(value) <= 20:
+    if not isinstance(value, list) or not 1 <= len(value) <= MAX_INSTRUMENTS:
         raise CollectorError("invalid_mapping")
     mappings = [InstrumentMapping.parse(item) for item in value]
     if len({m.instrument_id for m in mappings}) != len(mappings) or len({m.symbol for m in mappings}) != len(mappings):
