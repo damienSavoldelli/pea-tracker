@@ -1,5 +1,24 @@
 # V2.1E — finalisation et GO/NO-GO
 
+## État final — en attente de livraison après V2.0.1
+
+E committé et poussé sur `integration/v2.1` :
+`407efadcb19c819d34dad3423c4a8a77e2346943`.
+[CI corrigée 46483827507](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
+réussie sur ce SHA, Ubuntu 24.04 / Node 22.14.0. Étapes et journal officiel lus :
+typecheck réussi ; Vitest **15/15 dans quatre fichiers**, dont **C 6/6**, **B 3/3**,
+SDK 1/1 et politique CI 5/5. Les cinq contrôles Node passent aussi et recoupent
+ceux de Vitest. Sélection explicite B/C constatée dans la commande et leurs
+résultats, sans campagne générale ni relance locale.
+
+**V2.1 est placée en attente de livraison.** Priorité V2.0.1, aucune intégration
+avant validation de sa référence finale. Guide/README main `9258556` à préserver
+selon la [reprise préparée](integration-handoff.md). Aucun merge, tag/release,
+déploiement ou nettoyage. F1 reste différé/non bloquant ; GO technique conservé.
+Le suivi de preuve et d'attente est documentaire uniquement, avec `[skip ci]`
+pour ne pas répéter le run acquis ; application/tests/workflow restent ceux testés.
+Les sections suivantes conservent les checkpoints et autorisations précédents.
+
 ## Validation du propriétaire et publication de la branche
 
 Le propriétaire valide le GO technique E et le report non bloquant F1, puis

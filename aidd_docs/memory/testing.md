@@ -1,5 +1,17 @@
 # Testing
 
+## V2.1E corrected hosted CI — 30 November 2026
+
+E `407efad` pushed on integration/v2.1;
+[run 46483827507](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
+passed on Ubuntu 24.04 / Node 22.14.0. Official steps/log confirm typecheck and
+15/15 Vitest: C 6, B 3, SDK 1, CI policy 5. The same five policy cases pass in
+Node; no double counting. Both B/C paths occur in the explicit command and in
+per-file successful results. No general campaign or local test rerun.
+V2.1 now waits behind V2.0.1; follow-up documentation uses `[skip ci]` and preserves
+the tested application/test/workflow snapshot. Earlier local-only CI statements
+below describe their preparation checkpoints, not the current evidence.
+
 ## V2.1E targeted Linux qualification — 30 November 2026
 
 Local Linux arm64, Node 22.23.4, Vitest 5.1.0, TypeScript 7.0.2, SDK 1.32.2:

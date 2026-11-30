@@ -5,7 +5,7 @@
 | Version | Périmètre | État |
 | --- | --- | --- |
 | V2.0 | Fondations multi-portefeuille / multi-provider | Livrée, tag v2.0.0 ; preuves historiques conservées |
-| V2.1 | MCP Security & Hardening — OWASP MCP Top 10 | B/C/F2 intégrés ; E préparé localement, validation Linux ciblée réussie ; F1 différé, aucune livraison |
+| V2.1 | MCP Security & Hardening — OWASP MCP Top 10 | E committé/poussé, CI B/C corrigée réussie ; attente de livraison après V2.0.1 ; F1 différé |
 | V2.2 | OHLCV, watchlists, indicateurs et optimisation des données | Prévue |
 | V2.3 | Trading Lab et faisabilité commerciale | Étude future ; aucune offre engagée |
 | V2.4 | Analyses avancées, interface éventuelle, décision conditionnelle édition Pro | Conditionnelle ; aucune édition Pro livrée |
@@ -316,6 +316,13 @@ fallback after a separate feasibility study. Those slices are not implemented he
 **Go/no-go** : audit ciblé du schéma actuel et de l’isolation ; test réel d’un échantillon d’actions/ETF Euronext ; quotas, conditions contractuelles et coût acceptables.
 
 ## V2.1 — MCP Security & Hardening
+
+État courant : E poussé à `407efad`,
+[CI 46483827507](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
+réussie avec les six C et trois B explicitement exécutés. GO technique validé,
+V2.1 en attente de livraison derrière V2.0.1. Intégration du correctif uniquement
+après validation de sa référence finale ; ajouts main `9258556` à préserver.
+Le bilan de préparation ci-dessous conserve les limites des premiers checkpoints.
 
 État au 30 novembre 2026 : A cadré, B terminé, D livré pour F2/CI et inventaire,
 C validé (contrats, textes non fiables, catalogue 15/26 et finalité des champs).

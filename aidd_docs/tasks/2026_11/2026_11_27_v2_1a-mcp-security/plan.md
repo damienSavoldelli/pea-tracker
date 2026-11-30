@@ -5,6 +5,16 @@ status: implemented
 
 # Plan: V2.1 MCP Security & Hardening
 
+## État courant — en attente de livraison
+
+E committé/poussé à `407efad` ; CI corrigée
+[46483827507](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
+réussie : 15/15 Vitest dont six C et trois B, cinq contrôles Node et typecheck.
+GO technique validé ; livraison V2.0.1 prioritaire. Aucune intégration avant sa
+référence finale validée, aucun merge main/tag/release/déploiement/nettoyage.
+La préparation technique reste implemented ; l'attente concerne la livraison.
+Les sections suivantes conservent les checkpoints de préparation antérieurs.
+
 ## GO technique validé ; ordre de livraison décidé
 
 Le propriétaire valide E et le report F1, autorise commit/push et vérification

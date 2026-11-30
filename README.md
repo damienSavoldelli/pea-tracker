@@ -22,7 +22,7 @@ TypeScript compilation. The first ordinary collection after resumption awaits it
 next scheduled window. See [release notes](aidd_docs/releases/v2.0.0.md) and
 [production evidence and limits](aidd_docs/releases/v2.0.0-production-validation.md).
 
-## V2.1 — release preparation, not deployed
+## V2.1 — awaiting delivery after V2.0.1, not deployed
 
 Security boundary evidence and MCP descriptions now distinguish untrusted names,
 provenance and correction text from instructions, permissions and approval.
@@ -39,6 +39,12 @@ campaign was repeated. See the [consolidated evidence](aidd_docs/tasks/2026_11/2
 [draft release notes](aidd_docs/releases/v2.1.0.md) and
 [delivery/rollback procedure](aidd_docs/releases/v2.1.0-delivery.md).
 The separate V2.0.1 instrument-registration fix is not included or managed here.
+E is committed and pushed as `407efad`. The corrected
+[hosted CI](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
+passed typechecking and all 15 cases, explicitly including B (3) and C (6).
+The technical GO is accepted. Delivery waits for V2.0.1 and its approved final
+reference; the [future integration handoff](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/integration-handoff.md)
+preserves main's guide/README additions from `9258556`. No production change.
 
 PEA Tracker is an API-first portfolio backend for a single French PEA owner. It combines REST/MCP consultation, owner-approved financial journal commands, exact-decimal services, native D1 persistence, and a separate Python market-data collector. The real PEA is the priority; Trading Lab is a complementary, isolated future use. No brokerage orders are placed.
 
@@ -168,7 +174,7 @@ The [roadmap](aidd_docs/roadmap.md) separates the delivered financial foundation
 - **V1.1.0 delivered:** journal, cash, fees/dividends, exact cost/PRU/gains, protected financial MCP, separate operational opening, broker market-value reference and Modified Dietz. Operational positions/PRU are distinct from the explicitly selected market valuation used for performance. No earlier trades or prices were reconstructed.
 - **V1.1 limits:** production replay, concurrency and failure recovery, individual continuous/fixing modes, ALXP and unestablished intraday phases remain open. Monitoring depends on GitHub; advanced/independent alerting is not delivered. Returns remain estimates with source/freshness caveats, not reconstructed pre-reference history or exact TWR.
 - **V2.0 — delivered:** owner-scoped portfolios, preserved financial data, shared quotations and multi-provider observation.
-- **V2.1 — prepared locally:** MCP Security & Hardening; B/C/F2 integrated, F1 deferred, targeted Linux checks passed, delivery not authorized by this preparation. [Evidence and limits](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md).
+- **V2.1 — awaiting delivery:** B/C/F2 and E pushed, corrected hosted CI passed, F1 deferred; V2.0.1 is prioritized before V2.1.0. [Evidence and limits](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md).
 - **V2.2:** OHLCV, watchlists, deterministic indicators and data optimization.
 - **V2.3:** Trading Lab and commercial feasibility study.
 - **V2.4:** advanced analysis, optional interface and conditional Pro-edition decision; no commercial implementation or license change is authorized.

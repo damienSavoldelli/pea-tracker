@@ -1,5 +1,19 @@
 # Preuves et limites V2.1A
 
+## E publié sur la branche et CI validée — attente de livraison
+
+Commit E `407efadcb19c819d34dad3423c4a8a77e2346943` poussé sans force.
+[Run 46483827507](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
+réussi : Ubuntu 24.04, Node 22.14.0, typecheck, 15/15 Vitest (6 C, 3 B, 1 SDK,
+5 CI), cinq contrôles Node identiques. Noms des quatre fichiers, commande et
+résultats lus dans le journal ; aucune simple déduction depuis un statut vert.
+
+V2.1 attend la livraison préalable V2.0.1 et sa référence finale validée.
+[Reprise d'intégration préparée](E/integration-handoff.md), pas exécutée.
+Main `9258556` et les autres worktrees préservés ; aucun tag/release/déploiement.
+GO technique/report F1 acquis, aucune réouverture d'audit ou de télémétrie.
+Les mentions non committé/non exécuté ci-dessous sont les checkpoints historiques.
+
 ## Consolidation E — 30 novembre 2026
 
 E reprend `fb58e66` propre sur `integration/v2.1`, sans autre worktree.
