@@ -2,18 +2,19 @@
 
 ## Current state
 
-Developed and checked locally only. Lot A is independently committed as `f39d49e`; lot B as `c752e52`.
-No main/OWASP modification, push, merge, tag/release, deployment, D1 write, secret
-change, provider campaign or real financial operation has occurred. No cost or
-storage architecture has been activated. [Evidence](evidence.md) distinguishes
-Memory/SQLite projections from native D1 and production behavior.
+Final local qualification passed: A `f39d49e`, B `c752e52`, documentary closure
+`c1765bf`, followed by [nine new native D1 cases](native-d1.md). The owner authorizes
+final commit and maintenance-branch push only. No main/OWASP modification, merge,
+tag/release, deployment, remote D1 write, secret change, provider campaign or real
+financial operation has occurred. No cost or storage architecture is activated.
+The earlier 95 cases are reused without execution; [evidence](evidence.md) keeps
+the initial and final authorization/evidence levels separate.
 
 ## Independent A delivery
 
-1. Review the A commit and [administrative procedure](administration.md). Obtain
-   separate authority for native D1 qualification in an isolated synthetic database
-   before importing the newly guarded file into production. The current explicit
-   no-D1-write boundary prevented this check; it is not silently counted as passed.
+1. Review the A commit, [administrative procedure](administration.md) and passed
+   [native D1 qualification](native-d1.md). That local gate is closed; remote target,
+   backup and import gates below remain to be explicitly authorized.
 2. Under separately scoped operational authority, qualify the public instrument's
    exact metadata, preserve one private UUID/key, capture catalogue/outcome baseline
    and encrypted recovery point, then import the reviewed guarded SQL file using
@@ -81,5 +82,100 @@ README if those documents overlap. No rebase/cherry-pick/merge was performed her
 Run only new checks plus regressions affected by the actual integration diff;
 arrange Linux qualification for the new Node SQLite/CLI and Python capacity cases
 if separately authorized. Do not replay acquired V2/OWASP suites automatically.
-Any push, merge into main, release, deployment or operational change remains a
-separate approval. V2.2 hybrid storage is future work and is not backported here.
+For V2.1, any push, merge into main, release, deployment or operational change
+requires its separate approval. V2.2 hybrid storage is future work and is not backported here.
+
+## What actually needs deployment
+
+| Change/action | Delivery mechanism | Worker deployment? |
+| --- | --- | --- |
+| A preparation scripts, new tests and procedures | Reviewed offline source; maintenance branch can provide the preparation | No |
+| Reference one instrument and its create receipt | Explicitly approved additive D1 administrative import + readback | No; no migration or runtime code change |
+| Record an actual purchase | Existing financial MCP + independent browser approval | No; distinct financial authorization |
+| B Python ceiling 24 | Future approved source integration; next eligible standard Actions checkout uses that source | No financial/ingestion Worker code deployment; no workflow change |
+| Activate collection for the added instrument | Private complete mapping + explicit disjoint ingestion grants | Separate approval; Worker secret/config updates may create/deploy a version |
+| Release/tag/main integration | Separate source publication/integration decision | Never implicitly authorizes a Worker deployment or data operation |
+
+Pushing this maintenance branch does not activate the live collector: the current
+workflows are dispatch-only and live execution is main-gated. The old integration
+validation workflow targets integration/v2.0, not this maintenance branch. No new
+CI workflow or dispatch was added. Do not present a successful push as Linux tests,
+GitHub release publication, deployment or new collector acceptance.
+
+## Fresh backup and preservation gate — prepared, not executed
+
+Use the existing qualified V2 backup/recovery arrangement and generic placeholders.
+Do not inspect credential stores, copy secrets or invent another encryption script.
+Coordinate a short approved window, drain relevant writers where necessary, and
+record the exact pre-import target, schema/migration state and catalogue/outcome
+baseline. Export can block requests; do not silently interrupt normal financial
+operation or change a security flag without its scoped authorization.
+
+Under separately approved administrative access, these installed-CLI templates
+obtain a bookmark and a fresh full export (no command was executed remotely here):
+
+```sh
+node node_modules/wrangler/bin/wrangler.js d1 time-travel info <DATABASE_BINDING> --config <PRIVATE_CONFIG> --env <ENVIRONMENT> --json
+node node_modules/wrangler/bin/wrangler.js d1 export <DATABASE_BINDING> --config <PRIVATE_CONFIG> --env <ENVIRONMENT> --remote --output <NEW_PRIVATE_EXPORT_SQL>
+```
+
+Use owner-only directories/files and non-overwriting generations. Encrypt promptly
+with the already approved tool/key arrangement, verify authenticated recovery and
+byte checksum, and keep the full ciphertext/manifest plus matching recoverable key
+under independently confirmed custody. Remove temporary plaintext using the existing
+qualified cleanup process. No dump, key, fingerprint, portfolio data or private
+configuration belongs in source, shell arguments, public logs or GitHub assets.
+
+[V2 recovery qualification](../../../releases/v2.0.0-recovery-validation.md) and
+[V2 production custody evidence](../../../releases/v2.0.0-production-validation.md)
+are reused. They do not prove a fresh V2.0.1 generation exists. Use the already
+qualified restore DDL ordering; do not improvise a raw export import over populated
+production. No 0001–0009 migration is needed or replayed in production. Stop if
+backup, target identity, custody or exact baseline verification is missing.
+
+## Rollback boundaries
+
+- **Before import:** cancel the operation; no production state changed.
+- **Import rejected:** the native local CLI qualification proves full-file rollback
+  for the tested failures. Obtain actual remote readback before concluding that no
+  change occurred. Do not blindly retry under a different key or restore a database
+  merely because a constraint rejected the import.
+- **Valid additive import, no financial use:** retaining a correct catalogue entry
+  and immutable receipt is safe; stopping its use is not a financial reversal. Do
+  not delete/rewrite the receipt to undo an administrative action. Any name/active
+  correction remains a separately authorized version-checked administrative action.
+  active=false alone does not enforce a ban on financial writes in the current
+  engine, so it is not a security rollback or a substitute for operator control.
+- **Incorrect immutable identity or actual data corruption:** stop and reconcile;
+  no automatic UPDATE/DELETE, new key or opening rewrite. A whole-database restore
+  needs a new explicit destructive-restoration approval, all relevant writers frozen,
+  a capture of the damaged state and reconciliation of every intervening journal,
+  approval, receipt and quote. Time Travel/full restore affects the entire database,
+  not just the added instrument. Preserve later valid operations.
+- **After an actual financial write:** neither reverting this source patch nor
+  removing the catalogue row can undo it. Any correction uses the existing separately
+  approved financial counterposting path; no automatic transaction or deletion.
+- **B source rollback:** use the earlier mapping-within-20 constraint described
+  above. No new instrument is collected in the immediate A-only operation, so no
+  secret/config rollback or Worker version change is needed for it.
+
+The initial operation deliberately changes only instruments/create receipts. A
+Worker rollback has no useful effect on that administrative data and must not be
+presented as data restoration. Actual fresh backup, remote rollback and real
+financial correction remain unperformed.
+
+## Final GO/NO-GO and remaining authority
+
+**GO for source delivery readiness and the supervised A-only referencing procedure**:
+native D1 local preservation, idempotence/conflicts and atomic failure rollback passed.
+**No permission to execute it in production** follows from that GO. Authorize target
+checks, the fresh backup/custody window, the guarded import and exact readback before
+referencing the real instrument. Separately authorize the financial intent if recording
+an actual purchase is desired. Neither action needs a new Worker deployment.
+
+**NO-GO for activating collection above 20 now**: private mapping/provider admission,
+current whole-database headroom and other growth, quota/CPU and actual cycle-duration
+qualification remain unresolved. The 24 ceiling and unchanged 30-minute cadence
+stay accepted technical decisions. Hybrid storage stays deferred to early V2.2.
+Main integration/tag/release, any secret/config update and any destructive restore
+require their own future authorization; none is part of this final qualification.

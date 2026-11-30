@@ -106,3 +106,31 @@ only record that local state; they are not production acceptance.
 Temporary dependency links used for validation were removed without deleting or
 changing their original environments. The worktree can be equipped again under
 the project's dependency policy; no dependency or private runtime state is committed.
+
+## Final native qualification — 30 November 2026
+
+Later owner authorization supersedes the initial no-local-D1 boundary for this
+isolated qualification only. **9/9 new native D1 cases passed in 32.06 seconds**
+through official Wrangler local SQL-file imports and independent persisted readback.
+Full method, synthetic isolation, preservation/conflict/late-failure comparisons and
+limits are in [native-d1.md](native-d1.md). No application source fix was needed.
+The previous 26 new cases and 69 regressions, TypeScript compilation and V2/OWASP
+results are reused; none was rerun for this qualification or branch publication.
+
+The installed Wrangler executeLocally source and export/time-travel-info help were
+read to check preparation templates. Help is not a remote administrative operation.
+No account query, real backup, D1 remote write, provider fetch, secret/config update,
+financial proposal or transaction was executed. New native fixtures include only
+identified synthetic catalogue/opening data. The acquisition of this evidence
+closes the native-local gate left open in the historical sections above.
+
+Final documentation includes an identity-only bioMérieux template with public
+reference metadata and placeholders; it includes no real UUID, key, broker amount,
+quantity, date or private input. Collection remains unchanged and independent.
+[English draft release notes](../../../releases/v2.0.1.md) and the
+[delivery/backup/rollback decision](delivery.md) are prepared for scoped publication.
+
+Pre-publication confidentiality review covered all 22 branch candidate files:
+regular-file/path scope, scoped secret/private-environment markers, synthetic fixture
+identity and local documentation links passed. All disposable native D1 directories
+and the temporary dependency link were removed. No private artifact is a candidate.

@@ -102,9 +102,11 @@ receipt unchanged. Verify the canonical input, original snapshot, UUID and immut
 metadata, not only row counts. Confirm no financial-table change. If a comparison
 fails, stop before using the instrument; do not delete rows or replay another key.
 
-The SQL guards have been checked on SQLite in memory. Native D1 execution of the
-new guarded file remains a separate qualification gate; no D1 write is authorized
-by this document or the local maintenance work.
+The SQL guards have passed the [native isolated D1 qualification](native-d1.md),
+including the official local SQL-file import, full snapshot preservation and late
+failure rollback. The original Memory/SQLite evidence is retained. No remote D1
+write is authorized by this document; actual import/readback remains a separately
+approved administrative operation.
 
 Discover the new UUID with the existing `list_instruments`/`get_instrument`, then
 use the existing real financial preparation and independent browser approval before
@@ -127,3 +129,53 @@ and [Euronext listing](https://live.euronext.com/en/product/equities/FR001328028
 The English issuer page has a different ISIN spelling; use independently agreeing
 issuer French/Euronext evidence and the checksum rather than silently copying it.
 No real registration or purchase is authorized or performed by this procedure.
+
+## Prepared operation: referencing only, collection disabled for the new instrument
+
+Use a new private operation generation and the existing verified schema. The
+following is a **public-metadata template with placeholders**, never executable
+financial data or a claim that registration has occurred:
+
+```json
+{
+  "instrument_id": "<FIXED_REVIEWED_UUID_V4>",
+  "instrument": {
+    "name": "bioMérieux",
+    "kind": "stock",
+    "isin": "FR0013280286",
+    "quote_currency": "EUR",
+    "price_unit": "currency_unit",
+    "exchange_mic": "XPAR",
+    "provider_symbol": null,
+    "active": true
+  },
+  "created_at": "<FIXED_UTC_RECORDING_TIMESTAMP>",
+  "idempotency_key": "<NEW_STABLE_OPERATION_KEY>"
+}
+```
+
+Before preparing, verify the exact listing/currency/unit with the cited public
+reference and the owner's private broker document. Replace placeholders privately;
+never publish the real UUID/key or broker data. No quantity, amount, fee, transaction
+date, cash value or opening position belongs in this catalogue input. The original
+instrument/outcome must be reused if that ISIN is already present.
+
+Omit `mapping`. Leave the current collector mapping and every ingestion grant
+unchanged: catalogue membership does not schedule collection. A null provider symbol
+is an explicit immutable metadata choice; if an exact provider symbol is already
+independently evidenced, review it before creation instead. It is not necessary to
+fetch a first quote. Future provider mapping may refer to this UUID without changing
+the stored immutable symbol. Do not copy a Reuters symbol into a Yahoo mapping.
+
+After the backup gates in [delivery](delivery.md), prepare and review the guarded
+file, obtain the remote-import authorization, execute that file once, then read
+back the exact new record, canonical receipt and unchanged baseline. An identical
+retry is allowed only with the same reviewed intent/UUID/key, never as a way to
+resolve ambiguity. The unchanged deployed tools discover the new catalogue row;
+there is no new tool catalogue to refresh and no financial Worker to deploy.
+
+Stop after referencing unless a separate real financial intent authorizes recording
+an already executed purchase. That operation retains preparation, independent browser
+approval and explicit confirmation, with the actual private amounts/date/provenance.
+Until collection is independently admitted, valuation must retain unavailable/partial
+status for this instrument. Do not add a synthetic price to make it look complete.

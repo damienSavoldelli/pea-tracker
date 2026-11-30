@@ -1,5 +1,15 @@
 # Testing
 
+## V2.0.1 final local qualification — 30 November 2026
+
+Nine new native isolated D1 cases passed through official local SQL-file imports:
+populated-catalogue/receipt and historical opening preservation, unchanged schema,
+replay across restarts, conflicts and complete rollback after late failure. The
+acquired 95 cases and compilation were not rerun; no application correction.
+No remote writes, production backup/import or real financial action. The native
+local gate is closed; actual collection admission above 20 remains conditional.
+[Evidence and limits](../tasks/2026_11/2026_11_30_instrument-registration/native-d1.md).
+
 ## V2 production accepted — 25 November 2026
 
 Remote 0008 then 0009 preserved all original rows and exact anchors. Owner confirmed

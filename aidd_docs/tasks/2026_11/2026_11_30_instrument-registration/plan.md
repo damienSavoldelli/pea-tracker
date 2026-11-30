@@ -32,7 +32,7 @@ new provider, purge or hybrid storage implementation. The owner identifies
 rolling intraday, long-lived daily closes and on-demand OHLCV. It was not located
 in the inspected worktrees; that direction is owner-supplied, not a loaded source.
 
-## Validation and delivery
+## Initial validation and delivery scope (historical)
 
 Only new tests and affected regressions; no D1 writes, even for tests. SQLite
 in-memory checks are explicitly not native D1 qualification. No remote admin,
@@ -41,10 +41,19 @@ provider campaign, real transaction, deployment, secret change, push or main mer
 Local commits are authorized. [Evidence](evidence.md) records actual checks;
 production delivery and V2.1 reintegration require separate authorization.
 
-## Local completion
+## Initial local completion (before final qualification)
 
 A: `f39d49e`; B: `c752e52`. Both technical lots are implemented locally and
 committed independently. 26 new cases and 69 affected regression cases passed;
 TypeScript compilation passed. Operational admission and native D1 qualification
 are explicitly outside this completed local phase and remain unperformed.
 No production readiness, financial acceptance or capacity measurement is inferred.
+
+## Final qualification — done
+
+The owner subsequently authorized native isolated D1 writes, final local commit and
+maintenance-branch push. [Nine new native cases](native-d1.md) passed without source
+correction or rerunning the 95 acquired checks. The local-native gate is closed;
+remote administrative/financial operations and collection admission remain separate.
+[English V2.0.1 release notes](../../../releases/v2.0.1.md) are prepared, not a
+published release. [Delivery](delivery.md) defines the backup and rollback scopes.

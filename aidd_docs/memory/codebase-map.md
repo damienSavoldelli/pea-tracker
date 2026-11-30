@@ -4,8 +4,9 @@
 
 The maintenance branch adds guarded offline catalogue additions and a metadata-only
 path, without a runtime admin surface, MCP change or migration. Populated-catalogue
-and approved synthetic V2 purchase checks use Memory/SQLite in memory; native D1
-qualification and real operations remain separately gated. See the
+and approved synthetic V2 purchase checks use Memory/SQLite in memory. Final native
+isolated D1 SQL-file qualification also passed (nine new cases); real operations
+remain separately gated. See the [native proof](../tasks/2026_11/2026_11_30_instrument-registration/native-d1.md),
 [maintenance plan](../tasks/2026_11/2026_11_30_instrument-registration/plan.md) and
 [administrative procedure](../tasks/2026_11/2026_11_30_instrument-registration/administration.md).
 Python mapping/delivery now share a technical ceiling of 24; 21 admission requires
