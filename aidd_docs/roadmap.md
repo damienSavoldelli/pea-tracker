@@ -1,5 +1,59 @@
 # PEA Tracker — Roadmap & vision
 
+## Décisions courantes — 6 décembre 2026
+
+V2.1 source publiée le 30 novembre, Worker financier déployé le 6 décembre ;
+lectures nominales et refus anonyme validés, visibilité des nouvelles descriptions
+sur client frais encore non observée dans cette session malgré l'actualisation
+ChatGPT confirmée par le propriétaire. [Preuves et limites](releases/v2.1.0-validation.md).
+Les sections datées ci-dessous conservent leurs décisions et états historiques.
+
+| Version | Périmètre courant | Décision |
+| --- | --- | --- |
+| V2.1 | MCP Security & Hardening | Source publiée et Worker déployé ; limite de catalogue client explicite ; F1 différé, non développé/testé |
+| V2.2 | Optimisation des données/stockage, OHLCV, watchlists, indicateurs | Publication publique sous la licence actuelle ; qualifier rétention et stockage avant extension de collecte |
+| V2.3 | Trading Lab, journal et simulations | Complément isolé du PEA réel ; aucune opération fictive dans le PEA |
+| V2.4 | Analyses avancées, statistiques, interface éventuelle | Périmètre futur conditionnel |
+
+### Stratégie produit séparée, sans engagement commercial
+
+L'étude **PEA Tracker — Product Strategy & Market Research** est anticipée avant
+V2.2 dans un chantier ChatGPT distinct. Comparer édition Pro, stratégie hybride et
+poursuite publique comme vitrine professionnelle. Aucune édition commerciale
+n'est décidée ; aucun second dépôt, multi-tenant ou développement commercial engagé.
+Ne pas attendre une étude exhaustive pour avancer V2.2. Les anciennes mentions
+de faisabilité commerciale en V2.3 sont remplacées par ce séquencement.
+
+### Fournisseurs et stockage — décisions propriétaire, sans nouvelle étude
+
+- Yahoo Finance reste principal ; EODHD reste en observation, preuves existantes réutilisées.
+- Euronext Web Services : réservé aux clients institutionnels selon la réponse
+  écrite Data Solutions Team à la demande du 21 novembre, rapportée par le
+  propriétaire ; piste écartée pour le projet personnel. Pas de nouvelle vérification distante.
+- Euronext MiFID II Delayed Trade Data : offre distincte, faisabilité conditionnelle,
+  aucun PoC effectué. Message de suivi droits/automatisation/stockage/REST-MCP
+  préparé ; envoi et réponse non confirmés.
+- Alpha Vantage, Twelve Data et Finnhub restent à qualifier ; Morningstar est une
+  piste d'enrichissement. Gratuité technique ne signifie pas droits commerciaux.
+- Étudier en premier la rétention intraday glissante, les clôtures quotidiennes
+  longue durée et OHLCV à la demande, stratégie hybride déjà prévue pour V2.2.
+  Aucun stockage hybride, purge, fournisseur ou collecte supplémentaire mis en œuvre ici.
+- Conserver les études futures de skills métier, évaluations IA et workflows Trading Lab.
+
+### Capitalisation éditoriale — décisions propriétaire
+
+1. DEV.to n°1, publié le 1er décembre 2026 : **From API-First to MCP: Designing an
+   AI-Connected Application** (publication rapportée par le propriétaire).
+2. À préparer : **Beyond OAuth: Securing an MCP-Connected Financial Application
+   with the OWASP MCP Top 10** — V2.0/V2.1, arbitrages, preuves et risques résiduels.
+3. À préparer : **Beyond Vibe Coding: Building Software with AI Agents,
+   Specifications and Evidence** — orchestration supervisée, worktrees,
+   spécifications, contexte, harness, qualité, preuves et maîtrise des coûts.
+
+Aucun article consacré exclusivement à V2.0 ni nouveau guide pédagogique complet
+prévu. Aucun article rédigé dans cette livraison. [RETEX et reprise Codex](tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md).
+
+
 ## Livraison source V2.1.0 — 30 novembre 2026
 
 V2.0.1 livré (`7dbb429`) intégré ; guide et documentations des deux versions conservés.
@@ -8,7 +62,7 @@ F1 différé non bloquant. Worker financier non déployé : activation des nouve
 descriptions MCP soumise à une autorisation distincte. Les états d'attente ci-dessous
 sont historiques. [Preuve finale](releases/v2.1.0-validation.md).
 
-## Séquencement courant — décision du 27 novembre 2026
+## Séquencement historique — décision du 27 novembre 2026
 
 | Version | Périmètre | État |
 | --- | --- | --- |
@@ -325,7 +379,8 @@ fallback after a separate feasibility study. Those slices are not implemented he
 
 ## V2.1 — MCP Security & Hardening
 
-État courant : E poussé à `407efad`,
+Préparation historique du 30 novembre, remplacée par la livraison ci-dessus :
+E poussé à `407efad`,
 [CI 46483827507](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
 réussie avec les six C et trois B explicitement exécutés. GO technique validé,
 V2.1 en attente de livraison derrière V2.0.1. Intégration du correctif uniquement
@@ -371,11 +426,11 @@ aucun fallback, fournisseur ou rythme nouveau activé sans qualification sépar�
 
 **Go/no-go** : historique réellement disponible, droits d’usage, coût de collecte/stockage, précision des indicateurs et délais de réponse acceptables.
 
-## V2.3 — Trading Lab, suivi des décisions et faisabilité commerciale
+## V2.3 — Trading Lab, journal et simulations
 
-Étudier la demande, les usages, les coûts opérationnels, les droits sur les données
-et les obligations de distribution avant toute décision commerciale. Cette étude
-ne livre pas une édition Pro et ne modifie pas la licence actuelle.
+L'étude commerciale est désormais anticipée avant V2.2 dans le chantier ChatGPT
+séparé décrit ci-dessus ; elle ne bloque pas Trading Lab et ne livre pas une
+édition Pro. La licence actuelle reste inchangée.
 
 - journal de trading : hypothèse, date, entrée prévue, exécution, quantité, frais, stop, objectifs, modifications, sortie, résultat, enseignements ;
 - préserver la décision initiale et l’historique des modifications (traçabilité, pas de réécriture rétrospective) ;
@@ -386,13 +441,13 @@ ne livre pas une édition Pro et ne modifie pas la licence actuelle.
 
 **Go/no-go** : vérifier les capacités et limites de TradingView, l’accès éventuel aux données, la nécessité d’une simulation interne et la faisabilité du canal d’alerte.
 
-## V2.4 — Analyses avancées, interface et décision Pro conditionnelle
+## V2.4 — Analyses avancées, statistiques et interface éventuelle
 
 **Statut : prévu, faisabilité à étudier.** L'allocation du portefeuille appartient à cette version. Les notions de capital investi et de gains V1.1 ne constituent pas à elles seules une performance historique.
 
-Étude Pro conditionnée à la faisabilité commerciale V2.3, aux licences de données,
-aux droits logiciels et aux coûts ; aucun engagement, second dépôt ou changement
-de licence dans V2.1.
+Une éventuelle décision commerciale relève de l'étude séparée anticipée avant
+V2.2, des licences de données, droits logiciels et coûts. Aucun engagement Pro,
+second dépôt ou changement de licence dans cette livraison.
 
 ### Performance historique
 

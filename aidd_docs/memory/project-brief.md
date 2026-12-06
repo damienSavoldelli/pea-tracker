@@ -1,5 +1,18 @@
 # Project Brief
 
+## Current handoff — 6 December 2026
+
+V2.1 source was released 30 November; its financial Worker is deployed 6 December.
+[Evidence and client-description visibility limit](../releases/v2.1.0-validation.md).
+V2.2 remains public under the existing license and prioritizes retention/storage
+before more collection, then OHLCV/watchlists/indicators. V2.3 covers isolated
+Trading Lab/journal/simulations; V2.4 advanced statistics and possible UI.
+A separate ChatGPT **PEA Tracker — Product Strategy & Market Research** study is
+anticipated before V2.2, without blocking it on exhaustive research. Pro/hybrid/
+public professional showcase are options, not a commercial decision. No second
+repository, multi-tenancy or commercial implementation is approved.
+[Roadmap and provider/editorial decisions](../roadmap.md); [engineering RETEX](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md).
+
 V2.0.0 license decision: PolyForm Noncommercial 1.0.0 for project-owned new changes;
 prior MIT grants (including published V2 branches) and upstream rights remain.
 [Scope](../../LICENSING.md); [delivery gates](../releases/v2.0.0-delivery.md).

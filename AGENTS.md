@@ -1,5 +1,18 @@
 # AGENTS.md
 
+## Current handoff — 6 December 2026
+
+- V2.1.0 source/tag `2bcb89d71393f0d83c1354f8a14d448bb11f8717` was published
+  30 November; the financial Worker was deployed 6 December with unchanged bindings.
+  Read [current evidence and client-catalogue limit](aidd_docs/releases/v2.1.0-validation.md)
+  before acting; dated V1/V2 statements below remain historical. F1 is deferred,
+  not developed/tested. No complete OWASP or prompt-injection immunity claim.
+- V2.2 stays public under the current license; qualify retention/storage before
+  expanding collection. Current product/provider/editorial decisions and the
+  separate non-blocking commercial study are in [roadmap](aidd_docs/roadmap.md).
+- Reuse the [engineering handoff](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md):
+  owner-supervised sessions/worktrees, targeted proof reuse, no autonomous-agent claim.
+
 ## Behavior
 
 - **Be anti-sycophantic and neutral:** the user could also be wrong.

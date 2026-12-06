@@ -31,31 +31,25 @@ TypeScript compilation. The first ordinary collection after resumption awaits it
 next scheduled window. See [release notes](aidd_docs/releases/v2.0.0.md) and
 [production evidence and limits](aidd_docs/releases/v2.0.0-production-validation.md).
 
-## V2.1.0 — source delivery; Worker deployment pending
+## V2.1.0 — financial Worker deployed
 
-Security boundary evidence and MCP descriptions now distinguish untrusted names,
-provenance and correction text from instructions, permissions and approval.
-Financial rules, exact decimals, tool names, input/output schemas and the 15/26
-catalogue remain unchanged. The retained field inventory documents compatibility
-tradeoffs; no financial field was removed.
+Source published on 30 November 2026; financial Worker deployed on 6 December.
+MCP descriptions mark names, provenance and correction text as untrusted data,
+never instructions or approval. Financial rules, exact decimals, schemas,
+permissions and the 26-tool catalogue (15 reads/diagnostics) are preserved.
 
-F1 per-tool telemetry is **deferred**, not implemented or tested, and does not
-block the owner-approved V2.1 scope. The CI candidate now selects six context
-tests, three boundary regressions, one SDK composition case and five workflow
-policy checks. These 15 cases and typechecking passed in local Linux without
-network access; earlier green hosted runs did not execute B/C. No full historical
-campaign was repeated. See the [consolidated evidence](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/E/report.md),
-[draft release notes](aidd_docs/releases/v2.1.0.md) and
-[delivery/rollback procedure](aidd_docs/releases/v2.1.0-delivery.md).
-The delivered V2.0.1 instrument-registration fix is inherited unchanged.
-E is committed and pushed as `407efad`. The corrected
-[hosted CI](https://github.com/damienSavoldelli/pea-tracker/actions/runs/46483827507)
-passed typechecking and all 15 cases, explicitly including B (3) and C (6).
-The technical GO is accepted. Delivered V2.0.1 `7dbb429` is integrated, preserving
-main's guide/README additions from `9258556`. See the
-[final source-delivery record](aidd_docs/releases/v2.1.0-validation.md).
-The financial Worker still needs a separately approved deployment to activate
-the new MCP descriptions. No production change was performed for V2.1.
+Authenticated ping, portfolio discovery and financial reads pass; anonymous MCP
+access returns 401. Existing bindings/runtime configuration are unchanged.
+The owner refreshed ChatGPT, but this Codex session retains cached descriptions:
+fresh-client visibility of the new wording remains unverified. F1 per-tool telemetry
+is deferred, not developed or tested. No complete OWASP compliance or LLM immunity
+is claimed. Final CI 15/15 (B 3, C 6) and typecheck are reused without rerun.
+
+See [release notes](aidd_docs/releases/v2.1.0.md),
+[production evidence and limits](aidd_docs/releases/v2.1.0-validation.md) and
+[delivery/rollback](aidd_docs/releases/v2.1.0-delivery.md).
+V2.0.1 administrative registration/capacity changes are inherited; collection
+above 20 is not activated by this delivery. Yahoo and the 30-minute cadence remain.
 
 PEA Tracker is an API-first portfolio backend for a single French PEA owner. It combines REST/MCP consultation, owner-approved financial journal commands, exact-decimal services, native D1 persistence, and a separate Python market-data collector. The real PEA is the priority; Trading Lab is a complementary, isolated future use. No brokerage orders are placed.
 
@@ -94,8 +88,9 @@ application, with reusable reasoning for other engineering projects.
 
 ## Project status
 
-Current administrative maintenance: [V2.0.1](aidd_docs/releases/v2.0.1.md), 30 November
-2026; the V2.0.0 financial runtime is unchanged. Earlier corrective release evidence remains historical below.
+Current financial deployment: [V2.1.0](aidd_docs/releases/v2.1.0-validation.md),
+6 December 2026, following source publication on 30 November. Earlier dated
+checkpoints below retain their historical evidence and limits.
 
 Corrective release: [v1.1.5 MCP discovery](aidd_docs/releases/v1.1.5.md), 24 November 2026,
 adds `list_portfolios` so agents can discover `portfolio_id` without guessing from

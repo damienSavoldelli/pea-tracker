@@ -44,3 +44,52 @@
 Pas d'extension vers orchestration autonome, de garantie LLM/OWASP ou de preuve
 production inventée. La revue peut accepter le périmètre technique retenu ;
 publication et déploiement restent des actions distinctes. Aucun worktree supprimé.
+
+
+## Capitalisation V2.0 / V2.0.1 / V2.1 — clôture du 6 décembre 2026
+
+- **Orchestration supervisée** : le propriétaire lance et coordonne les sessions,
+  répartit les lots et arbitre les autorisations. Worktrees et branches isolent
+  les travaux. B traite les frontières de sécurité, C les contrats de contexte,
+  D la CI/l'inventaire avec F1 différé, E l'intégration et les preuves. Ce n'est
+  pas un système multi-agents autonome. Aucun sous-agent ajouté pour la clôture.
+- **Spec-Driven Development** : partir des contrats et critères existants,
+  conserver les règles financières exactes, rattacher chaque décision aux preuves.
+  V2.0.1 sépare référencement administratif et approbation financière ; son correctif
+  est accepté/livré avant intégration V2.1. Source, runtime et opérations de données
+  sont trois livraisons distinctes, pas un unique statut « terminé ».
+- **Context Engineering** : index de mémoire concis, lecture ciblée des contrats,
+  référence de départ et SHA final explicites. Les checkpoints anciens sont datés,
+  jamais réécrits en succès rétrospectifs. Transmettre état réel, limites, autorisations
+  et prochaines actions dans le dépôt plutôt que dépendre des conversations.
+- **Harness Engineering** : contrats SDK, fixtures synthétiques, gates de permissions,
+  commandes CI explicites, imports D1 natifs isolés et lecture de production minimale.
+  Une CI verte ne prouve que les cas réellement sélectionnés : B/C étaient absents
+  des premières commandes vertes. La CI corrigée et finale passe 15/15 avec typecheck.
+- **Preuves sans duplication** : V2.0 conserve ses campagnes ; V2.0.1 réutilise 95 cas
+  puis ajoute neuf D1 natifs ; V2.1 réutilise ces acquis et cible son différentiel.
+  Les cinq contrôles Node recouvrent cinq des quinze Vitest. Aucun retest applicatif,
+  PoC, installation ou déclenchement CI manuel pendant la livraison de décembre.
+- **Contexte/quota** : petites sorties, lectures ciblées, bilan privé expurgé,
+  checkpoint source/runtime et reprise courte économisent le quota. Les validations
+  redondantes et l'attente de CI coûtent du contexte sans ajouter de preuve.
+  Durées globales, gains de productivité et coût par agent ne sont pas mesurés :
+  ne pas inventer d'économies chiffrées ni confondre temps de test et temps de travail.
+- **Production** : identifier la vraie version stable immédiatement avant déploiement,
+  comparer les bindings, vérifier les approbations actives sans les modifier,
+  déployer seulement le Worker concerné. Le refresh utilisateur et les métadonnées
+  mises en cache dans Codex sont distincts ; ne pas inventer une acceptation client.
+- **Suite** : ne pas rouvrir l'audit OWASP, ni F1 par défaut. V2.2 commence par
+  stockage/rétention puis données avancées, sans étendre automatiquement la collecte.
+  La stratégie commerciale séparée et les articles sont des décisions, pas du code.
+
+### Point d'entrée pour une nouvelle session
+
+1. Lire AGENTS.md, [roadmap](../../../roadmap.md), [preuve finale](../../../releases/v2.1.0-validation.md)
+   et [procédure](../../../releases/v2.1.0-delivery.md), puis les seules mémoires utiles.
+2. Distinguer tag source du 30 novembre et runtime du 6 décembre. Ne pas déplacer
+   `v2.1.0` pour les commits documentaires ultérieurs. F1 non développé/testé.
+3. Vérifier la visibilité des nouvelles descriptions dans un client frais si cette
+   limite reste ouverte ; ne pas demander de nouvelles transactions pour la lever.
+4. Ne créer des worktrees V2.2 qu'à la mission suivante. Préserver les preuves privées
+   archivées localement, jamais les publier. Les références publiques restent dans Git.

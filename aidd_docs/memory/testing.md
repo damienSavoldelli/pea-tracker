@@ -1,5 +1,20 @@
 # Testing
 
+## Production read-only acceptance — 6 December 2026
+
+V2.0.1 is integrated in V2.1.0 source `2bcb89d71393f0d83c1354f8a14d448bb11f8717` (published 30 November).
+Financial Worker `8824c868-d8a6-409e-8507-fe8f89115d69` is deployed at 100%; only the three qualified MCP
+description adapters change runtime behavior. All bindings/runtime settings are
+preserved. Ping, discovered-portfolio reads and anonymous 401 pass. Stored values
+and warnings remain stable; evaluation clock/Dietz timing differences are explicit.
+Owner-confirmed ChatGPT refresh does not resolve this session's cached descriptions:
+fresh-client wording visibility remains unverified. Final hosted CI 15/15 and
+typecheck reused; no old campaign rerun. F1 deferred, not developed or tested.
+[Production evidence/rollback](../releases/v2.1.0-validation.md),
+[current sequencing and decisions](../roadmap.md),
+[supervised engineering handoff](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md).
+Dated pending statements below remain historical, not instructions to repeat delivery.
+
 ## V2.1E corrected hosted CI — 30 November 2026
 
 E `407efad` pushed on integration/v2.1;

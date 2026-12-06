@@ -1,5 +1,18 @@
 # Matrice OWASP MCP — V2.1A
 
+## Livraison production — 6 décembre 2026
+
+Source V2.1 publiée le 30 novembre, Worker financier déployé le 6 décembre avec
+bindings/runtime inchangés. Ping, découverte et lectures authentifiées réussis,
+MCP anonyme 401. Catalogue client visible 26 noms dont 15 lectures/diagnostics ;
+actualisation ChatGPT confirmée par le propriétaire, nouvelles descriptions encore
+non observées dans les métadonnées de cette session Codex. [Preuves et limites](../../../releases/v2.1.0-validation.md).
+La CI finale acquise passe B 3/C 6 dans 15/15 et typecheck ; aucun retest ici.
+Les mentions « non publié/non déployé pendant E » ci-dessous sont historiques.
+Aucun statut de risque n'est promu sur ces seules lectures. F1 différé, non développé
+ni testé ; aucune conformité OWASP complète ou immunité aux injections revendiquée.
+
+
 ## Consolidation V2.1E — 30 novembre 2026
 
 Pas de nouvel audit général. Cette synthèse réconcilie les preuves A/B/C/D et la

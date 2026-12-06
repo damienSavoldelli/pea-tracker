@@ -1,5 +1,14 @@
 # INSTALL.md — PEA Tracker
 
+## Current deployment — 6 December 2026
+
+V2.1.0 source published on 30 November is now deployed on the financial Worker,
+with preserved D1, financial reference, authorization and Access/OAuth settings.
+The owner-authorized delivery performs no migration or financial write. Read-only
+compatibility and anonymous refusal pass; client description visibility remains
+an explicit limit. [Authoritative current evidence](releases/v2.1.0-validation.md),
+[roadmap](roadmap.md). Earlier dated preparation gates below are historical.
+
 ## V2.0.0 delivery preparation — 25 November 2026
 
 PolyForm Noncommercial 1.0.0 applies to project-owned new changes prepared for V2.0.0;
