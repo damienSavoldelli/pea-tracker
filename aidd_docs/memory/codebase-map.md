@@ -15,6 +15,15 @@ typecheck reused; no old campaign rerun. F1 deferred, not developed or tested.
 [supervised engineering handoff](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md).
 Dated pending statements below remain historical, not instructions to repeat delivery.
 
+## V2.2 documentary scope — 6 December 2026
+
+[Roadmap A–G3 and development-orchestration axis](../roadmap.md) hold the planned
+scope, provider decisions, Portfolio Review/Portfolio Intelligence Agent studies,
+technology watch and future A outputs. No V2.2 source module, skill/plugin,
+workflow, framework, worktree or implementation artifact is created by this update.
+Use the existing map below to scope later feasibility work; do not infer a new
+runtime path or administration permission from a roadmap entry.
+
 ## V2.1 security artifacts — 30 November 2026
 
 - `src/adapters/mcp/{financial-tools,portfolio-reads,portfolio-financial}.ts`:

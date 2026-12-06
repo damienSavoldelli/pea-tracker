@@ -7,9 +7,19 @@
   Read [current evidence and client-catalogue limit](aidd_docs/releases/v2.1.0-validation.md)
   before acting; dated V1/V2 statements below remain historical. F1 is deferred,
   not developed/tested. No complete OWASP or prompt-injection immunity claim.
+- V2.2 vision: A feasibility; B storage/retention first; C providers; D OHLCV;
+  E watchlists; F deterministic indicators; experimental G1 skills/plugins,
+  G2 evaluation/observability, G3 business workflows/orchestration. None is delivered.
+  Portfolio Review and provisional Portfolio Intelligence Agent start read-only,
+  isolated and synthetic, with no new permission or financial write.
+- Keep business orchestration separate from future development-agent orchestration:
+  investigate native Codex/SDK and existing AIDD first; compare simple baselines,
+  measure coordination/quota costs, preserve human gates and acquired evidence.
+  This decision does not authorize delegation or a new framework.
 - V2.2 stays public under the current license; qualify retention/storage before
-  expanding collection. Current product/provider/editorial decisions and the
-  separate non-blocking commercial study are in [roadmap](aidd_docs/roadmap.md).
+  expanding collection. The authoritative [roadmap](aidd_docs/roadmap.md) records
+  A–G3, technology/provider qualification and the separate non-blocking commercial
+  study. F1 reconsideration depends on demonstrated needs, not automatic activation.
 - Reuse the [engineering handoff](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md):
   owner-supervised sessions/worktrees, targeted proof reuse, no autonomous-agent claim.
 

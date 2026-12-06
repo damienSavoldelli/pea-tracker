@@ -4,9 +4,19 @@
 
 V2.1 source was released 30 November; its financial Worker is deployed 6 December.
 [Evidence and client-description visibility limit](../releases/v2.1.0-validation.md).
-V2.2 remains public under the existing license and prioritizes retention/storage
-before more collection, then OHLCV/watchlists/indicators. V2.3 covers isolated
-Trading Lab/journal/simulations; V2.4 advanced statistics and possible UI.
+V2.2 — Market Data, Technical Analytics, AI Skills & Orchestration — is an
+owner-approved vision, not delivered code: A feasibility; B storage/retention first;
+C providers; D OHLCV; E shared watchlists; F deterministic indicators; experimental
+G1 skills/plugins, G2 evaluation/observability, G3 programmatic business workflows.
+Portfolio Review starts read-only on existing capabilities; Portfolio Intelligence
+Agent is a provisional workflow to compare with prompt/skill/simple baselines.
+Use isolated synthetic data, no financial writes or new permissions. Framework,
+API access, licensing, costs and production integration remain to qualify.
+Development-agent orchestration is a distinct future axis; start with native
+Codex/SDK and AIDD, preserving human gates and measuring coordination/quota costs.
+V2.2 remains public under the existing license. V2.3 retains Trading Lab/journal/
+simulations with conditional agentic workflows; V2.4 retains advanced statistics,
+adds conditional documentary research/enriched orchestration and possible UI.
 A separate ChatGPT **PEA Tracker — Product Strategy & Market Research** study is
 anticipated before V2.2, without blocking it on exhaustive research. Pro/hybrid/
 public professional showcase are options, not a commercial decision. No second

@@ -15,6 +15,20 @@ typecheck reused; no old campaign rerun. F1 deferred, not developed or tested.
 [supervised engineering handoff](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md).
 Dated pending statements below remain historical, not instructions to repeat delivery.
 
+## V2.2 design intentions — approved 6 December, not implemented
+
+The [roadmap A–G3](../roadmap.md#lots-et-dépendances-à-cadrer-en-a) is the source of
+planned scope; it does not change the deployed architecture above. Storage/retention
+and D1 capacity precede more collection. Market data stays shared across portfolios;
+indicators remain deterministic domain calculations, with API-first REST/MCP adapters.
+G1–G3 investigate read-only skills and business workflows on isolated synthetic data,
+not an autonomous financial authority. Simple prompt/skill/workflow baselines precede
+conditional multi-agent integration. No framework/dependency/hosting choice is made.
+Development-agent orchestration is separate from business orchestration and starts
+by studying Codex native/SDK and existing AIDD. Preserve server permissions,
+independent financial approval, provider rights and human operational gates.
+F1 remains deferred, not developed/tested; G2 may establish a need, not imply activation.
+
 ## V2.1E prepared locally — 30 November 2026
 
 Integration base `fb58e66` contains B/C and D's F2/inventory. C changes static MCP

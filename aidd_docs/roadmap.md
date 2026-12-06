@@ -11,9 +11,9 @@ Les sections datées ci-dessous conservent leurs décisions et états historique
 | Version | Périmètre courant | Décision |
 | --- | --- | --- |
 | V2.1 | MCP Security & Hardening | Source publiée et Worker déployé ; limite de catalogue client explicite ; F1 différé, non développé/testé |
-| V2.2 | Optimisation des données/stockage, OHLCV, watchlists, indicateurs | Publication publique sous la licence actuelle ; qualifier rétention et stockage avant extension de collecte |
-| V2.3 | Trading Lab, journal et simulations | Complément isolé du PEA réel ; aucune opération fictive dans le PEA |
-| V2.4 | Analyses avancées, statistiques, interface éventuelle | Périmètre futur conditionnel |
+| V2.2 | Market Data, Technical Analytics, AI Skills & Orchestration | Vision enrichie validée le 6 décembre ; lots A–G3 à qualifier, B prioritaire ; publication publique sous la licence actuelle |
+| V2.3 | Trading Lab, journal, simulations et workflows agentiques conditionnels | Complément isolé du PEA réel ; aucune opération fictive dans le PEA |
+| V2.4 | Analyses avancées, statistiques, recherche documentaire, orchestration enrichie et interface éventuelle | Périmètre futur conditionnel |
 
 ### Stratégie produit séparée, sans engagement commercial
 
@@ -33,8 +33,12 @@ de faisabilité commerciale en V2.3 sont remplacées par ce séquencement.
 - Euronext MiFID II Delayed Trade Data : offre distincte, faisabilité conditionnelle,
   aucun PoC effectué. Message de suivi droits/automatisation/stockage/REST-MCP
   préparé ; envoi et réponse non confirmés.
-- Alpha Vantage, Twelve Data et Finnhub restent à qualifier ; Morningstar est une
-  piste d'enrichissement. Gratuité technique ne signifie pas droits commerciaux.
+- Alpha Vantage, Twelve Data et Finnhub sont prioritaires à qualifier ; Morningstar
+  reste une piste d'enrichissement. Tiingo et Stooq sont secondaires ; les autres
+  fournisseurs professionnels relèvent de la veille et de l'étude commerciale.
+- Réutiliser les campagnes et preuves existantes, sans les rejouer par défaut.
+  Avant intégration, qualifier couverture, quotas, coûts, droits d'usage et de stockage,
+  fraîcheur et sémantique. Gratuité technique ne signifie pas droits commerciaux.
 - Étudier en premier la rétention intraday glissante, les clôtures quotidiennes
   longue durée et OHLCV à la demande, stratégie hybride déjà prévue pour V2.2.
   Aucun stockage hybride, purge, fournisseur ou collecte supplémentaire mis en œuvre ici.
@@ -403,30 +407,95 @@ fusion de ce développement ni du guide documentaire présent sur main.
 [notes anglaises préparées](releases/v2.1.0.md), [procédure](releases/v2.1.0-delivery.md).
 Pas de merge main, tag, release, déploiement ou nettoyage de worktree dans E.
 
-## V2.2 — Données de marché avancées et optimisation (livraisons intermédiaires)
+## V2.2 — Market Data, Technical Analytics, AI Skills & Orchestration
 
-Optimiser mutualisation, quotas, rétention et appels selon les volumes mesurés ;
-aucun fallback, fournisseur ou rythme nouveau activé sans qualification séparée.
+Vision enrichie validée par le propriétaire le **6 décembre 2026**, d'après les
+instructions, la roadmap et l'historique technique fournis. Le découpage A–G3
+remplace l'ancien regroupement V2.2a/b ; il décrit des intentions, pas une
+architecture implémentée ni une faisabilité acquise. Les lots G sont des
+expérimentations dont l'intégration dépendra des résultats et de la faisabilité.
+La réserve de catalogue V2.1 reste documentée, sans nouvel audit ou déploiement.
 
-### V2.2a — Historique OHLCV
+### Lots et dépendances à cadrer en A
 
-- Open / High / Low / Close / Volume ; granularité et profondeur historiques à déterminer ;
-- API REST et outils MCP de consultation ;
-- provenance, ajustements, fraîcheur, calendrier, cache et stratégie de rétention ;
-- évaluer stockage D1, volumes, limites Workers, collecteur Python, GitHub Actions et fournisseurs ;
-- collecte limitée aux instruments utiles et appels regroupés si approprié.
+| Lot | Périmètre | Condition ou priorité |
+| --- | --- | --- |
+| A | Cadrage et faisabilité | Besoins, critères de réussite, acquis réutilisables, inconnues et décisions GO / conditionnel / report / abandon |
+| B | Storage & Data Retention | Priorité au stockage, à la rétention et à la capacité réelle D1 avant extension de collecte |
+| C | Market Data Providers | Qualifier les sources existantes/candidates ; décisions courantes dans la section fournisseurs ci-dessus |
+| D | OHLCV | Historiques, provenance, ajustements, cache, profondeur et granularités ; journalier prioritaire, autres granularités conditionnelles |
+| E | Watchlists | Instruments non détenus, séparation des usages et mutualisation des instruments/cotations entre portefeuilles |
+| F | Technical Indicators | Calculs déterministes fondés sur des données qualifiées et des historiques suffisants |
+| G1 | AI Skills & Plugins | Premier skill Portfolio Review en lecture seule ; portabilité et intérêt des plugins à qualifier |
+| G2 | AI Evaluation & Observability | Scénarios comparables, mesures de qualité/sécurité/coût et observabilité proportionnée |
+| G3 | Programmatic Workflows & Agent Orchestration | Workflow métier avec état et contrôles ; multi-agent seulement si le bénéfice est démontré |
 
-### V2.2b — Watchlists et indicateurs
+B étudie la rétention intraday glissante, les clôtures quotidiennes longue durée,
+OHLCV à la demande et cache. Mesurer l'occupation, les autres données, les marges,
+la croissance, les coûts et les contraintes de conservation. Aucune purge ni
+augmentation de collecte n'est autorisée par cette vision.
+D ne doit pas reconstruire des bougies exactes à partir des observations 30 minutes.
+E conserve l'administration distincte des lectures et de l'ingestion, sans dupliquer
+les cours. F conserve SMA/EMA, MM20/MM50/MM200, RSI, MACD, ATR et volatilité ;
+variations, volumes, force relative, supports/résistances et cassures restent
+conditionnés aux données disponibles. Les calculs de référence restent dans
+PEA Tracker, leur interprétation dans le client IA ; REST/MCP, provenance,
+fraîcheur et états incomplets font partie des contrats à définir.
 
-- watchlists de valeurs non détenues, séparables par usage/portefeuille ; suivi avant achat ; comparaison avec les positions ;
-- moyennes mobiles MM20/MM50/MM200, RSI, MACD, ATR, volatilité ;
-- si données suffisantes : volumes, force relative, supports/résistances, cassures ;
-- calculs déterministes dans PEA Tracker, interprétation dans ChatGPT ;
-- endpoints REST/MCP, tests de cohérence et gestion des historiques incomplets.
+### Expérimentations métier G1–G3
 
-**Go/no-go** : historique réellement disponible, droits d’usage, coût de collecte/stockage, précision des indicateurs et délais de réponse acceptables.
+Capitaliser sur l'étude **Claude for Financial Advisors d'Anthropic** comme
+inspiration à examiner, sans supposer de capacités, droits d'accès ou licence
+transférables. Commencer par **Portfolio Review**, un skill réutilisable en lecture
+seule exploitant les capacités existantes de PEA Tracker.
 
-## V2.3 — Trading Lab, journal et simulations
+Étudier ensuite **Portfolio Intelligence Agent** (nom provisoire) : découverte
+autonome du portefeuille autorisé → récupération des données → contrôle de qualité
+et fraîcheur → analyses spécialisées selon les capacités disponibles → contrôles
+déterministes → synthèse structurée et sourcée. Les analyses techniques/risque
+requièrent leurs données et services qualifiés ; le premier workflow peut utiliser
+les lectures existantes sans attendre les OHLCV. Aucun agent par tâche n'est imposé.
+
+Comparer progressivement sur les mêmes scénarios et fixtures :
+
+1. Prompt classique avec MCP.
+2. Skill métier réutilisable.
+3. Workflow programmatique avec état et contrôles.
+4. Orchestration multi-agent, uniquement si pertinente.
+
+Mesurer exactitude, cohérence, sécurité, provenance, latence, tokens, coût réel,
+nombre d'appels MCP, gestion/reprise des erreurs et maintenabilité. Commencer sur
+données synthétiques dans un environnement isolé, sans écriture financière ni
+permission nouvelle. Aucun transfert de données privées à un nouveau fournisseur
+sans décision spécifique. L'intégration en production n'est pas un résultat imposé.
+**F1 reste différé, non développé et non testé** ; son éventuelle reprise dépendra
+notamment des besoins d'observabilité démontrés, sans activation automatique par G2.
+
+### Veille technologique, sans choix définitif
+
+Étudier ultérieurement Anthropic Skills et Plugins, LangGraph, OpenAI Agents SDK,
+PydanticAI, Google ADK, Microsoft Agent Framework, Cloudflare Agents SDK et
+Workflows, A2A, Langfuse, OpenTelemetry et LiteLLM. RAG hybride seulement si un
+corpus utile existe ; il ne remplace ni cotations ni calculs métier.
+
+Comparer chaque option avec une implémentation simple sans framework. Vérifier
+compatibilité TypeScript/Python/Workers et modes d'hébergement, accès API/SDK,
+licences, sécurité, quotas, latence et coûts réels. Distinguer abonnements
+conversationnels et API facturées ; aucun accès API gratuit n'est présumé.
+Ne pas ajouter une dépendance uniquement pour l'apprentissage ou le CV.
+
+### Sortie attendue du futur lot V2.2-A
+
+Définir un périmètre incrémental et un graphe de dépendances, les critères
+mesurables par lot, les preuves réutilisées et les seules inconnues bloquantes.
+Séparer faits acquis, hypothèses et décisions conditionnelles ; dimensionner B
+avant toute extension de collecte. Distinguer socle marché B–F, expérimentations
+métier G1–G3 et orchestration du développement ci-dessous. Proposer des budgets
+et gates proportionnés, avec alternatives simples et décisions explicites.
+Aucun plan engageant, choix de framework, développement ou PoC n'est réalisé
+par cette synchronisation documentaire.
+
+## V2.3 — Trading Lab, journal, simulations et workflows agentiques conditionnels
 
 L'étude commerciale est désormais anticipée avant V2.2 dans le chantier ChatGPT
 séparé décrit ci-dessus ; elle ne bloque pas Trading Lab et ne livre pas une
@@ -441,13 +510,17 @@ séparé décrit ci-dessus ; elle ne bloque pas Trading Lab et ne livre pas une
 
 **Go/no-go** : vérifier les capacités et limites de TradingView, l’accès éventuel aux données, la nécessité d’une simulation interne et la faisabilité du canal d’alerte.
 
-## V2.4 — Analyses avancées, statistiques et interface éventuelle
+## V2.4 — Analyses avancées, statistiques, recherche documentaire, orchestration enrichie et interface éventuelle
 
 **Statut : prévu, faisabilité à étudier.** L'allocation du portefeuille appartient à cette version. Les notions de capital investi et de gains V1.1 ne constituent pas à elles seules une performance historique.
 
 Une éventuelle décision commerciale relève de l'étude séparée anticipée avant
 V2.2, des licences de données, droits logiciels et coûts. Aucun engagement Pro,
 second dépôt ou changement de licence dans cette livraison.
+
+La recherche documentaire, l'orchestration enrichie et l'interface éventuelle
+restent conditionnelles aux besoins, aux résultats G et aux données disponibles.
+Les fonctions financières, statistiques et limites d'interface ci-dessous sont conservées.
 
 ### Performance historique
 
@@ -494,6 +567,26 @@ subscription/callback lifecycle, authorization, deduplication and compatibility 
 the proposal's five-minute expiry. Late delivery must not extend approval or blindly
 repeat a write. Keep a manual fallback and preserve the separate browser audience.
 See [OpenAI MCP Events documentation](https://developers.openai.com/plugins/build/mcp-events).
+
+## Axe transversal — Orchestration des agents de développement
+
+Cet axe est distinct du workflow métier Portfolio Intelligence Agent. L'existant
+V2.0/V2.1 est une orchestration **manuelle supervisée** par le propriétaire.
+L'objectif futur est une orchestration semi-automatisée ou programmatique, pas une
+capacité déjà développée. Étudier d'abord Codex natif, son SDK et l'existant AIDD,
+puis comparer avec une solution simple avant tout développement spécifique.
+
+Prévoir contrats de mission structurés, graphe de dépendances, isolation Git
+Worktrees, parallélisme maîtrisé, contexte transmis de façon ciblée, budgets
+d'exécution, quality gates, reprise ciblée après échec et consolidation des preuves.
+Conserver la validation humaine des opérations sensibles et les restrictions de
+chaque mission ; une orchestration ne crée aucune autorisation implicite.
+
+Mesurer une référence de coordination manuelle puis comparer temps de coordination,
+consommation des quotas/tokens, coût, reprises et qualité des preuves à périmètre
+équivalent. Aucun gain chiffré n'est acquis. Réutiliser les validations existantes,
+éviter les suites/CI redondantes et le polling. La présente mission ne lance aucun
+agent, ne crée aucun worktree et n'implémente pas ce mécanisme.
 
 ## Axe transversal — Architecture logicielle et ingénierie IA
 

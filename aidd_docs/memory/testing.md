@@ -15,6 +15,25 @@ typecheck reused; no old campaign rerun. F1 deferred, not developed or tested.
 [supervised engineering handoff](../tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md).
 Dated pending statements below remain historical, not instructions to repeat delivery.
 
+## Future V2.2 qualification — intentions, no execution
+
+Reuse V2.0/V2.0.1/V2.1 evidence; do not repeat acquired campaigns without a relevant
+change or new risk. Future A defines acceptance criteria and dependencies; B measures
+actual D1 capacity/retention, C reuses provider proofs before qualifying remaining
+coverage/quotas/costs/rights/storage/freshness/semantics, D–F require qualified data
+and deterministic reference calculations. No qualification is acquired here.
+
+For G1–G3, compare prompt+MCP, reusable skill, stateful controlled workflow and only
+then relevant multi-agent orchestration on the same isolated synthetic fixtures.
+Measure correctness, consistency, security, provenance, latency, tokens, cost,
+MCP calls, error/recovery behavior and maintainability. No financial write or new
+permission; no private data sent to a new provider without a separate decision.
+Assess development-agent orchestration separately against a measured manual
+coordination/quota baseline, including budgets, quality gates and failure recovery.
+F1 is deferred and untested; its reconsideration requires demonstrated observability
+needs. This documentary mission runs no application tests, provider campaign or CI.
+[Authoritative scope and future A outputs](../roadmap.md).
+
 ## V2.1E corrected hosted CI — 30 November 2026
 
 E `407efad` pushed on integration/v2.1;

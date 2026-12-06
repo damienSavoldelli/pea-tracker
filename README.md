@@ -55,6 +55,21 @@ PEA Tracker is an API-first portfolio backend for a single French PEA owner. It 
 
 The source repository is public; tracked fixtures are synthetic. Production portfolio data, credentials and journals remain private and outside Git. The diagnostic Worker and historical PoCs remain separate from the financial reader.
 
+## V2.2 outlook — market data, technical analytics and AI orchestration
+
+The owner-approved scope covers A feasibility, B storage/data retention (first
+priority), C provider qualification, D OHLCV, E shared watchlists, F deterministic
+indicators, and experimental G1 skills/plugins, G2 evaluation/observability and
+G3 programmatic business workflows. Portfolio Review starts read-only; the
+provisional Portfolio Intelligence Agent will be evaluated against simpler MCP
+prompts and skills before any multi-agent choice, using isolated synthetic data.
+
+Development-agent orchestration is a separate future study, building on supervised
+worktrees and existing Codex/AIDD capabilities. These are plans, not implemented
+features or framework selections. V2.2 remains public under the current license;
+the separate commercial study does not commit to Pro or block progress.
+See the [scope, qualification gates and technology watch](aidd_docs/roadmap.md#v22--market-data-technical-analytics-ai-skills--orchestration).
+
 ## Technical guide: API-first, MCP and AI Engineering
 
 *Building an API-First Application Connected to ChatGPT* is a practical engineering
