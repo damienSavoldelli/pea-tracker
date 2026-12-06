@@ -1,6 +1,6 @@
 # V2.2-B — Stockage, rétention et protocole de mesure proposé
 
-6 décembre 2026. **Préparation par A, aucune exécution B.**
+6 décembre 2026. **A clos par validation propriétaire ; B1 non engagé.**
 [Cadrage et statuts](plan.md). Les chiffres ci-dessous réutilisent des preuves ;
 aucune mesure distante, sauvegarde, migration ou suppression n'a été exécutée ici.
 
@@ -205,9 +205,13 @@ appel GraphQL artisanal avec token Wrangler : utiliser le dashboard si CLI insuf
 ## 7. Mission V2.2-B1 prête à validation
 
 **Objectif :** décider une conservation compatible avec les contrats et une capacité
-mesurée, avant extension de collecte. **Base :** commit de cadrage à identifier une
-fois publié ; jusque-là référence `7ae85a4` + fichiers locaux A à relire. Aucune base
-propre publiée n'est inventée. **Responsable :** propriétaire pour accès et décisions,
+mesurée, avant extension de collecte. **Base intégrée :**
+`1a7c8e213bba5b677051ab92faa22d57b334603f`, après squash de la PR #1 ; le cadrage
+initial `e95f5c9` remplace l'ancienne préparation non publiée sur `7ae85a4`.
+Après intégration autorisée de la PR de clôture, relever le SHA final de main et
+transmettre ce protocole avec le [handoff B1](plan.md#handoff-vers-une-nouvelle-session-b1).
+La clôture de A ne vaut ni lancement B1 ni autorisation de lecture D1.
+**Responsable :** propriétaire pour accès et décisions,
 session unique pour analyse. Branche documentaire proposée, non créée.
 
 **Entrées :** ce protocole, preuves V2.0E/V2.0.1, contrat cotations, migrations,

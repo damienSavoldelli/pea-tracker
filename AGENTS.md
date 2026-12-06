@@ -1,5 +1,14 @@
 # AGENTS.md
 
+## V2.2-A closed — owner validation, 6 December 2026
+
+- Scoping/feasibility A is explicitly closed by the owner. Governance PR #1 was
+  squash-merged as `1a7c8e213bba5b677051ab92faa22d57b334603f`; acquired evidence
+  and the [B1 handoff](aidd_docs/tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md#handoff-vers-une-nouvelle-session-b1)
+  are authoritative over earlier preparation statuses. B1 is next, not started or
+  authorized by closure alone. Retention implementation and agentic experiments
+  remain conditional; required CI and F1 remain deferred.
+
 ## Main protection — owner decision, 6 December 2026
 
 - Every contribution to `main`, including documentation, must use an authorized

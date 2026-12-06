@@ -1,8 +1,48 @@
 # V2.2-A — Cadrage et faisabilité
 
-Date : 6 décembre 2026. **Cadrage local préparé, décisions engageantes à valider.**
-Aucun développement V2.2, PoC, sous-agent, installation, test applicatif, CI,
+Date : 6 décembre 2026. **Lot A clos par validation explicite du propriétaire.**
+Périmètre du cadrage initial : aucun développement V2.2, PoC, sous-agent, installation, test applicatif, CI,
 appel fournisseur, accès D1 distant, changement distant ou opération financière.
+
+## Clôture validée et réserves transférées
+
+Le propriétaire valide explicitement la clôture de A après intégration de la
+[PR #1](https://github.com/damienSavoldelli/pea-tracker/pull/1) et vérification distante
+indépendante rapportée dans ChatGPT. Main de référence :
+`1a7c8e213bba5b677051ab92faa22d57b334603f`. La présente contribution formalise cette
+clôture sur `docs/v2.2-a-closure` ; son intégration reste soumise à une nouvelle
+validation du candidat final. Les états de préparation datés ci-dessous restent historiques.
+
+Les neuf livrables sont consolidés dans plan.md, storage.md et orchestration.md.
+Le processus PR supervisé est démontré ; [RETEX acquis](orchestration.md#7-retex-acquis--première-pr-documentaire).
+Capacité D1 réelle, horizon de rétention/rejeu, droits des flux et budgets restent
+des gates des lots suivants, pas des résultats acquis de A. F1 reste différé,
+non développé/testé ; la réserve de descriptions MCP sur client frais est conservée.
+Reviewer agentique indépendant, délégation native, orchestration programmatique
+et CI obligatoire ne sont pas démontrés. Aucun choix de framework ou mise en œuvre
+hybride n'est engagé. Les propositions de durée/marge/budget restent à arbitrer.
+
+### Handoff vers une nouvelle session B1
+
+1. Lire AGENTS, la politique VCS et cette clôture, puis [storage.md §7](storage.md#7-mission-v22-b1-prête-à-validation)
+   et son protocole §5 ; ne pas relire les campagnes complètes ni relancer leurs tests.
+2. Base intégrée vérifiée : `1a7c8e213bba5b677051ab92faa22d57b334603f`. Après merge
+   autorisé de la PR de clôture, utiliser son SHA final de main et cette documentation ;
+   vérifier état Git/branche et préserver tout travail existant. Ne pas traiter le
+   SHA de la branche de clôture comme une référence déjà intégrée.
+3. B1 est prioritaire mais **non commencé**. Obtenir une mission spécifique désignant
+   environnement, relevés autorisés, garde des résultats privés et budget de scans.
+   Aucune lecture D1, export ou instrumentation n'est autorisée par la clôture seule.
+4. Réutiliser les projections synthétiques réconciliées, les invariants d'observations/
+   reçus/ancres et les preuves de reprise. Livrer mesuré/projeté/inconnu, stratégie
+   comparée et proposition de contrat de conservation ; pas de purge/migration ni
+   augmentation de collecte. Budget et seuils proposés dans storage.md à confirmer.
+5. Toute contribution destinée à main passe par branche/PR et validation humaine.
+   Aucune nouvelle CI, review IA, délégation ou orchestration n'est un prérequis B1.
+
+Cette clôture réutilise exclusivement les résultats acquis. Les seuls nouveaux
+contrôles sont documentaires sur son différentiel ; aucune nouvelle campagne,
+expérience ou vérification de production n'est menée.
 
 Ce dossier consolide les neuf livrables demandés en trois documents : ce cadrage,
 [stockage et mission B](storage.md), [orchestration du développement et contrat](orchestration.md).

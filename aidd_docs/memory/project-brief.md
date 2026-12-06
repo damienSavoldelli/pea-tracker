@@ -1,5 +1,14 @@
 # Project Brief
 
+## V2.2-A closure — 6 December 2026
+
+The owner explicitly closed A after governance PR #1, squash-merged as
+`1a7c8e213bba5b677051ab92faa22d57b334603f`. [Closure and B1 handoff](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md)
+supersede the preparation statuses below. B1 is the next priority, not started;
+closure grants no D1 access or implementation authority. Human-supervised PR
+integration is demonstrated; agentic review/delegation/programmatic orchestration
+and required CI are not. No framework selected or quantitative productivity gain.
+
 ## V2.2-A local scoping — 6 December 2026
 
 [Consolidated scoping](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md),
