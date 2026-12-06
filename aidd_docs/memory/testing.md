@@ -1,5 +1,17 @@
 # Testing
 
+## Acquired PR integration evidence / A closure — 6 December 2026
+
+Owner explicitly closed A. PR #1 candidate `49beded9628b4884984256b15671c17835fef7fb`
+was validated against `e95f5c923cb61138059a58512fc102117fcf4cd1`, then squash-merged
+as `1a7c8e213bba5b677051ab92faa22d57b334603f`. Candidate and squash have identical
+tree `8307734bc172d7fa5d856227eb9b24f334bb660d`; their diff was empty. Ruleset active,
+no unresolved review threads/conflict, clean fast-forwarded main and branch cleanup
+were verified in the integration session; no application tests were repeated.
+[RETEX and limits](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md#7-retex-acquis--première-pr-documentaire).
+These proofs are reused for closure, not rerun. Agentic review, delegation,
+programmatic orchestration and required CI remain unqualified; B1 is unstarted.
+
 ## Main protection and proposed PR CI — 6 December 2026
 
 Owner-reported API verification establishes active `main-protection` ruleset

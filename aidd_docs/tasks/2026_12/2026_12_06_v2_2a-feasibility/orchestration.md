@@ -1,6 +1,9 @@
 # V2.2-A — Orchestration du développement
 
 6 décembre 2026. **Étude documentaire et inspection locale uniquement.**
+Statut courant : A clos par validation propriétaire ; le processus de la première
+PR a été exécuté ensuite sous autorisation séparée, avec preuves réutilisées au §7.
+Les procédures « proposées / sans exécution » des §5–6 restent leurs états préparatoires.
 [Cadrage](plan.md), [stockage prioritaire](storage.md).
 Cette étude concerne les agents qui travaillent sur le dépôt ; G1–G3 concernent
 des workflows métier consommateurs de PEA Tracker. Leurs permissions, budgets,
@@ -410,3 +413,39 @@ documentaires en cours restent locales ; pas de commit sur main.
 
 Cette procédure est prête à validation. Elle ne crée aucune branche, PR ou identité
 et n'engage ni CI nouvelle, ni expérience agentique, ni B1.
+
+## 7. RETEX acquis — première PR documentaire
+
+Clôture de A explicitement validée par le propriétaire le 6 décembre 2026.
+Cette section capitalise les opérations déjà achevées ; aucune vérification distante
+ou campagne n'est répétée pour la rédiger.
+
+| Étape démontrée | Preuve et portée |
+| --- | --- |
+| Protection effective de main | Ruleset `main-protection` 28865638 lu via API avant/après intégration : actif, cible branche par défaut, pas de suppression/force push/bypass, PR et conversations résolues, 0 approbation requise, CI obligatoire différée |
+| Contribution isolée | Branche `docs/main-protection-governance` créée sur `e95f5c923cb61138059a58512fc102117fcf4cd1`, six fichiers préservés, commit `49beded9628b4884984256b15671c17835fef7fb`, push de cette seule branche, [PR #1](https://github.com/damienSavoldelli/pea-tracker/pull/1) |
+| Revue et décision humaine | Revue documentaire externe favorable dans ChatGPT rapportée par le propriétaire ; validation explicite liée au candidat et à la base, [consignée dans la PR](https://github.com/damienSavoldelli/pea-tracker/pull/1#issuecomment-7457527095) ; aucune seconde approbation GitHub indépendante revendiquée |
+| Préconditions et intégration | PR ouverte, SHA conformes, mergeable=true/clean, aucun fil de review ; squash explicitement autorisé et protégé par contrôle du SHA head, sans auto-merge ni contournement |
+| Équivalence du contenu | Squash `1a7c8e213bba5b677051ab92faa22d57b334603f`, parent = base examinée ; arbre identique au candidat : `8307734bc172d7fa5d856227eb9b24f334bb660d` ; diff candidat/intégré vide |
+| Nettoyage | Main local synchronisé par fast-forward, arbre/index propres, un worktree ; suppression distante vérifiée puis suppression locale conditionnée au SHA attendu ; aucune option de force, autres références conservées |
+
+**Incident borné :** la suppression de la ref locale a échoué avec
+`Operation not permitted` lors de la création du verrou Git dans la sandbox.
+Après preuve d'équivalence et absence de travail non intégré, l'escalade requise
+a permis `git update-ref -d refs/heads/docs/main-protection-governance` avec l'ancien
+SHA complet attendu `49beded9628b4884984256b15671c17835fef7fb`. Ce contrôle compare
+la ref avant suppression ; aucune utilisation de `-D`, aucun changement de permissions
+ou de Ruleset. Un squash ne rend pas nécessairement le commit source ancêtre de main :
+la preuve de contenu est distincte du test d'ascendance. Ce cas ne vaut pas autorisation
+générale d'effacer des refs ; revue, autorisation et ancien SHA restent nécessaires.
+
+**Démontré :** workflow documentaire supervisé branche/PR, revue externe rapportée,
+validation humaine exacte, squash avec contrôle du candidat, équivalence et nettoyage.
+**Non démontré :** reviewer agentique indépendant, délégation native,
+orchestration programmatique, CI obligatoire et gains quantitatifs. La reprise AIDD
+reste une observation qualitative. Aucun test applicatif redondant, accès D1,
+déploiement ou nouvelle permission financière pendant ce cycle.
+
+Les inconnues techniques sont transmises à B1/C et aux expérimentations ultérieures.
+La prochaine session B1 suit le [handoff](plan.md#handoff-vers-une-nouvelle-session-b1)
+et storage.md ; aucun lancement B1 ni nouveau framework n'est autorisé par cette clôture.

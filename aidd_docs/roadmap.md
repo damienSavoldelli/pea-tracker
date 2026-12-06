@@ -8,10 +8,19 @@ sur client frais encore non observée dans cette session malgré l'actualisation
 ChatGPT confirmée par le propriétaire. [Preuves et limites](releases/v2.1.0-validation.md).
 Les sections datées ci-dessous conservent leurs décisions et états historiques.
 
+**Clôture V2.2-A validée explicitement par le propriétaire le 6 décembre 2026.**
+Le [cadrage et handoff B1](tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md)
+réutilisent les preuves acquises. La PR de gouvernance [#1](https://github.com/damienSavoldelli/pea-tracker/pull/1)
+est intégrée par squash au commit `1a7c8e213bba5b677051ab92faa22d57b334603f`.
+B1 stockage/rétention est le prochain chantier, non engagé ; son lancement et ses
+lectures distantes nécessitent une mission autorisée. Reviewer agentique indépendant,
+délégation native, orchestration programmatique et CI obligatoire restent à expérimenter
+ou différés. Les anciens « futur lot A » décrivent le cadrage antérieur à sa clôture.
+
 | Version | Périmètre courant | Décision |
 | --- | --- | --- |
 | V2.1 | MCP Security & Hardening | Source publiée et Worker déployé ; limite de catalogue client explicite ; F1 différé, non développé/testé |
-| V2.2 | Market Data, Technical Analytics, AI Skills & Orchestration | Vision enrichie validée le 6 décembre ; lots A–G3 à qualifier, B prioritaire ; publication publique sous la licence actuelle |
+| V2.2 | Market Data, Technical Analytics, AI Skills & Orchestration | A clos par validation propriétaire ; B1 prioritaire, non engagé ; B–G3 conditionnels ; publication publique sous la licence actuelle |
 | V2.3 | Trading Lab, journal, simulations et workflows agentiques conditionnels | Complément isolé du PEA réel ; aucune opération fictive dans le PEA |
 | V2.4 | Analyses avancées, statistiques, recherche documentaire, orchestration enrichie et interface éventuelle | Périmètre futur conditionnel |
 

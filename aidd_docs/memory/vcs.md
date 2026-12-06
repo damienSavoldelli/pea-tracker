@@ -1,5 +1,15 @@
 # VCS
 
+## First protected-main PR integrated — 6 December 2026
+
+[PR #1](https://github.com/damienSavoldelli/pea-tracker/pull/1) was explicitly
+owner-validated and squash-merged as `1a7c8e213bba5b677051ab92faa22d57b334603f`.
+The integration session independently read the active ruleset before/after merge,
+proved candidate/tree equivalence, fast-forwarded local main and removed the work
+branch locally/remotely. The following owner-reported configuration snapshot is
+retained historically; [acquired evidence and cleanup caveat](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md#7-retex-acquis--première-pr-documentaire)
+record the later verification. No approval or merge permission carries into another PR.
+
 ## Active main protection — 6 December 2026
 
 Owner decision: all contributions to `main`, including documentation, go through

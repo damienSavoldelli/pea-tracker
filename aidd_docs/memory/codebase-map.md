@@ -1,5 +1,13 @@
 # Codebase Map
 
+## V2.2-A closed — 6 December 2026
+
+Owner closure is recorded in [plan and concise B1 handoff](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md).
+The same three artifacts remain authoritative; [orchestration](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md)
+also carries the first-PR RETEX, and storage.md carries the updated B1 base.
+Earlier pending-validation entries below are dated preparation snapshots.
+No B1 measurement, runtime module or new workflow was delivered.
+
 ## V2.2-A scoping artifacts — 6 December 2026
 
 - [Consolidated plan](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md): baseline,
