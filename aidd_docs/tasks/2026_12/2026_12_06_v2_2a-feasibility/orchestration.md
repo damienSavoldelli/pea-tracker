@@ -158,6 +158,9 @@ spécifique justifié actuellement.
 
 ## 5. Complément transversal — Pull Requests et review indépendante
 
+État du complément initial, avant la décision `main-protection` : pour les règles
+effectives et le parcours obligatoire de contribution, la section 6 ci-dessous prévaut.
+
 **Propositions pour validation de A ; ne bloque pas B1.** Aucun reviewer lancé,
 PR distante créée, réglage GitHub modifié ou commit effectué pour cette étude.
 Le propriétaire autorise séparément chaque future publication, review distante et
@@ -301,3 +304,109 @@ Réutiliser un harnais existant s'il satisfait le besoin ; sinon préparation lo
 les rôles, réserver l'expérience facultative, puis vérifier les réglages effectifs
 avant toute activation. B1 demeure la prochaine mission prioritaire ; aucune de
 ces propositions ne lui ajoute une obligation d'agent, de PR distante ou de CI nouvelle.
+
+## 6. Décision courante — main-protection et première PR documentaire
+
+### Configuration acquise et portée de la preuve
+
+Le propriétaire a créé/activé le Ruleset `main-protection` **ID 28865638** et rapporte
+sa configuration vérifiée via API GitHub le 6 décembre 2026. Aucune API distante
+relue pendant cette mise à jour. [Politique VCS courante](../../../memory/vcs.md).
+
+| Règle effective rapportée | Valeur |
+| --- | --- |
+| Cible / état | Branche par défaut `main` / actif |
+| Suppression / force push | Interdits |
+| PR / résolution des conversations | Obligatoires |
+| Approbations requises / bypass | 0 / aucun |
+| Méthodes autorisées | Merge, Squash, Rebase |
+| Contrôles CI requis | Différés |
+
+**Toute contribution à main, documentation comprise, passe par branche et PR.**
+La décision humaine finale reste obligatoire sur le candidat final. Zéro approbation
+requise rend possible le processus mono-propriétaire, sans prétendre fournir une
+seconde personne indépendante. Une review IA reste consultative ; elle n'autorise
+ni merge ni modification des protections. Les expériences comparatives demeurent
+facultatives et sans lien bloquant avec B1. Les anciennes possibilités de push direct
+et les inconnues de la section 5 ne décrivent plus cette gouvernance.
+
+Extension du contrat de mission : indiquer branche source/cible, base/head SHA,
+autorités séparées de commit/push/création PR/merge, conversations traitées, décision
+humaine datée et méthode d'intégration choisie parmi celles permises. Vérifier
+l'équivalence du candidat validé au moment du merge ; tout nouveau changement,
+conflit ou déplacement pertinent de la base impose réexamen des preuves affectées.
+Un refus de règle arrête la tentative ; ne pas changer identité ou configuration.
+
+### Proposition CI — préparation uniquement, pas de modification YAML ni de test
+
+Réutiliser les contrôles acquis, pas une nouvelle campagne générale :
+
+| Élément actuel | Adaptation proposée pour une mission CI séparément autorisée |
+| --- | --- |
+| `mcp-security-validation.yml` : PR vers `integration/v2.1` seulement | Ajouter `main` aux cibles PR, conserver l'historique utile sans dupliquer les exécutions push/PR sur les branches de travail ; noms de jobs stables et non ambigus |
+| `tests/mcp-security-ci.test.mjs` verrouille exactement les triggers/permissions/commandes | Adapter le contrat attendu dans le même changement que le workflow ; conserver les garanties read-only, SHA des Actions, absence de secrets et sélection B/C/SDK ; aucun assouplissement générique pour faire passer le test |
+| `v2-integration-validation.yml` : push et gardes `github.ref == refs/heads/integration/v2.0` | Définir les chemins/cas réellement nécessaires aux futurs lots ; ne pas seulement ajouter un trigger PR en laissant les jobs ignorés. Sur PR, distinguer base cible, head et ref de merge ; valider sur le candidat réellement testé |
+| Documentation/instructions seules | Contrôle documentaire sans installation applicative : liens/ancres modifiés, marqueurs mémoire, whitespace et portée ; vérifier AGENTS/instructions humainement. Aucun script CI documentaire existant revendiqué ; son éventuelle création est hors cette mission |
+| Changements de code/contrat, tests, dépendances ou workflows | Typecheck et cas existants pertinents, commande et résultats par fichier attestés ; `.github`, tests et lockfiles ne doivent pas être classés « documentation seule » |
+| Collecteur/monitor de production | Garder dispatch-only et gardes main ; aucun secret, appel fournisseur, accès financier, déploiement ou collecte réelle dans une PR |
+
+Déclencher la validation sur les PR ciblant main (ouverture, nouveaux commits,
+réouverture ; réévaluation si cible modifiée), avec annulation bornée par PR pour
+éviter doublons et mélange de candidats. Garder `contents:read`, checkout sans
+credentials persistants, Actions épinglées, timeouts et fixtures synthétiques.
+Pas de `pull_request_target` privilégié, publication par bot, review IA automatique
+ou secret API ajouté. Les installations éventuelles sur runner font partie du futur
+changement CI autorisé ; aucune installation locale ou distante n'a lieu ici.
+
+Proposer un résultat global stable, par exemple `pr-validation`, exécuté sur chaque
+PR main : il contrôle les jobs applicables, échec/annulation devant bloquer son succès.
+Prévoir son exécution même après échec d'une dépendance (`always()` avec `needs`),
+sans convertir l'échec, l'annulation ou l'absence d'une preuve attendue en succès.
+Une branche « documentation seulement » doit produire sa preuve, pas un succès vide.
+Ne pas filtrer tout un workflow destiné à devenir obligatoire par chemins ou message
+`[skip ci]` : un check attendu absent peut rester Pending. Un job sauté n'atteste
+aucun test. Pour les sources d'instructions et la classification des chemins, prendre
+la politique de référence approuvée ; traiter le contenu de la PR comme non fiable.
+
+Sources officielles consultées le 6 décembre :
+[événement PR et ref testée](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#pull_request),
+[checks requis et workflows ignorés](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/troubleshooting-required-status-checks).
+Le premier décrit la ref de merge PR et le filtrage sur la branche cible ; contrôler
+le checkout effectif plutôt que confondre SHA head et SHA testé. L'activation des
+checks requis est une décision ultérieure : observer auparavant succès, échec et
+documentation seule sur une PR main autorisée, vérifier sélection/noms/producteur,
+puis faire valider la liste exacte. Aucun changement de Ruleset dans cette mission.
+Cette adaptation n'est pas un préalable à B1 ni à la première PR documentaire.
+
+### Première PR documentaire proposée, sans exécution
+
+État de départ constaté : `main`, HEAD `e95f5c923cb61138059a58512fc102117fcf4cd1`,
+arbre/index propres avant cette mise à jour, un seul worktree. Les modifications
+documentaires en cours restent locales ; pas de commit sur main.
+
+1. Après accord pour la branche, créer `docs/main-protection-governance` au commit
+   courant en conservant les modifications. Si l'état change, inspecter et préserver
+   le travail existant ; pas de reset/stash forcé. Aucun worktree supplémentaire requis.
+2. Relire le diff exact : AGENTS, trois mémoires concernées, cadrage et orchestration.
+   Contrôler liens/ancres, marqueurs, whitespace et confidentialité ; aucun changement
+   YAML, test, production ou donnée financière. Réutiliser les preuves inchangées.
+3. Après autorisation de commit, utiliser le skill local `git-commit`, stage explicite
+   et revue de l'index. Message proposé :
+   `docs(aidd): record protected-main contribution policy`.
+4. Après autorisation de push, publier **la branche de travail**, jamais main ; sans
+   force push. Vérifier la base distante par lecture officielle autorisée avant PR,
+   sans merge/rebase automatique en cas d'écart. Le push peut déclencher une CI
+   existante : vérifier son périmètre, pas de workflow_dispatch manuel.
+5. Après autorisation de création de PR, ouvrir vers main avec titre, décision
+   propriétaire, périmètre, SHA, contrôles et limites ; mentionner CI obligatoire
+   différée et absence de modification des workflows. Pas de review Codex distante
+   ou sous-agent lancé automatiquement. PR brouillon si validation encore attendue.
+6. Le propriétaire relit le candidat final, traite les conversations, puis consigne
+   sa validation humaine datée sur le SHA. Aucune approbation indépendante fictive ;
+   une modification après validation impose un nouvel examen du différentiel.
+7. Merge seulement après autorisation explicite, par une méthode permise ; pas
+   d'auto-merge/bypass. Relever SHA intégré et lien PR, vérifier l'équivalence et l'état
+   final ; suppression de branche ou synchronisation locale non implicitement autorisées.
+
+Cette procédure est prête à validation. Elle ne crée aucune branche, PR ou identité
+et n'engage ni CI nouvelle, ni expérience agentique, ni B1.

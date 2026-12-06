@@ -2,6 +2,12 @@
 
 ## Current checks
 
+- Every contribution to `main`, including documentation, must use an authorized
+  working branch and PR under active `main-protection` ruleset `28865638`.
+  Resolve conversations and obtain final human validation on the final candidate;
+  zero required GitHub approvals does not waive this process gate. Required CI is
+  deferred; no direct push, bypass or automatic merge. See [VCS](vcs.md).
+
 - MCP agent usability: every required parameter must have an authorized discovery
   path without manual IDs or guessing. Verify discovery → dependent read starting
   without the ID, explain entity versus snapshot/revision identifiers, and retain

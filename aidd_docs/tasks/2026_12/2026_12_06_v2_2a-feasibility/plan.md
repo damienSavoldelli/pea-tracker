@@ -8,6 +8,25 @@ Ce dossier consolide les neuf livrables demandés en trois documents : ce cadrag
 [stockage et mission B](storage.md), [orchestration du développement et contrat](orchestration.md).
 Il ne remplace ni les contrats acquis ni les sources du projet ChatGPT.
 
+## Décision de gouvernance postérieure au cadrage initial — 6 décembre 2026
+
+Le propriétaire rapporte la vérification API du Ruleset actif `main-protection`
+(`28865638`) : branche par défaut main, PR et conversations résolues obligatoires,
+suppression/force push interdits, zéro approbation requise, aucun bypass ; méthodes
+Merge/Squash/Rebase autorisées, CI obligatoire différée. **Décision acquise**, distincte
+des propositions d'automatisation/review IA. Validation humaine finale obligatoire.
+Toute contribution, y compris B1 documentaire, passe désormais par branche et PR.
+Les réserves antérieures sur la configuration effective sont remplacées pour ces
+seuls réglages ; aucun contrôle CI PR main nouveau n'est acquis.
+
+Le cadrage initial et son complément ont été publiés au commit
+`e95f5c923cb61138059a58512fc102117fcf4cd1`. Cette nouvelle mise à jour commence sur
+ce HEAD, `main`, un worktree, index/arbre propres ; elle ne réécrit pas les snapshots
+Git des sections antérieures. Aucune inspection API indépendante effectuée ici.
+La [procédure de première PR et proposition CI](orchestration.md#6-décision-courante--main-protection-et-première-pr-documentaire)
+reste sans exécution : aucune branche créée, aucun commit/push/PR/merge ni workflow
+modifié. B1 demeure prioritaire ; aucun reviewer ou CI nouveau n'est un prérequis.
+
 ## 1. Baseline et méthode
 
 État Git initial : `main`, HEAD `7ae85a46ae8a24d4dba1c9144fbe0cf5f2161fc8`,

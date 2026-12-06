@@ -1,5 +1,42 @@
 # VCS
 
+## Active main protection — 6 December 2026
+
+Owner decision: all contributions to `main`, including documentation, go through
+an authorized working branch and PR. No direct push, bypass or automatic merge.
+The owner reports API verification of active ruleset `main-protection`, ID
+`28865638`; this session did not independently query GitHub. Earlier direct-push
+permissions and observations are historical and do not override this decision.
+
+| Effective setting reported by the owner | Value |
+| --- | --- |
+| Target | Default branch, currently `main` |
+| Enforcement | Active |
+| Deletion / force push | Prohibited |
+| Pull Request / conversation resolution | Required |
+| Required approving reviews | 0 |
+| Bypass actors | None |
+| Allowed merge methods | Merge, Squash, Rebase |
+| Required CI checks | Deferred, not configured by this decision |
+
+Final human validation remains a process gate on the exact candidate SHA and target
+base, despite zero GitHub-required approvals. An AI verdict is advisory. If the owner
+is also the PR author, record the human decision explicitly in the PR; do not claim
+a second independent person's approval or manufacture one through a bot. Resolve
+conversations only after their findings are handled or explicitly arbitrated.
+New commits or conflict resolutions require renewed validation of the affected diff.
+
+Creating branches, staging/committing, pushing a working branch, creating a remote
+PR and merging each require explicit authority covering the action. Do not retry a
+rule-rejected push by changing identity, permissions or configuration. Documentation
+prepared in a working tree on `main` must move to an authorized working branch
+before committing; preserve existing changes, without reset/stash/discard by default.
+No branch, commit or PR is created merely to document this rule.
+
+[First documentary PR and proposed CI adaptation](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md#6-décision-courante--main-protection-et-première-pr-documentaire).
+B1 remains first; its documentation follows the branch/PR path without requiring
+new agents, new CI or an extra independent approver at this stage.
+
 ## Setup
 
 - GitHub repository: `damienSavoldelli/pea-tracker`; main branch: `main`.
