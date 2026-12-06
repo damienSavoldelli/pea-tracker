@@ -1,5 +1,17 @@
 # Testing
 
+## Main protection and proposed PR CI — 6 December 2026
+
+Owner-reported API verification establishes active `main-protection` ruleset
+`28865638`: PR/conversation resolution required, zero required approvals, no bypass,
+deletion/force push prohibited; required CI deferred. Final human validation remains
+mandatory. This updates the earlier scoping uncertainty below, not the CI files.
+Current workflows still do not establish general PR-to-main coverage. The
+[CI proposal and first documentary PR](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md#6-décision-courante--main-protection-et-première-pr-documentaire)
+reuse acquired checks and separate documentary validation from affected code tests.
+No workflow/test/configuration was changed or executed for this decision; no remote
+API inspection, PR creation or integration proof is claimed by this session.
+
 ## V2.2-A documentary evidence — 6 December 2026
 
 [Local scoping](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md) reuses the

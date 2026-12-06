@@ -1,5 +1,21 @@
 # AGENTS.md
 
+## Main protection — owner decision, 6 December 2026
+
+- Every contribution to `main`, including documentation, must use an authorized
+  working branch and Pull Request. Never push directly to `main` or bypass rules.
+- Active GitHub ruleset `main-protection` (ID `28865638`) targets the default branch:
+  deletion and force pushes prohibited, PR and conversation resolution required,
+  zero required approvals, no bypass; Merge/Squash/Rebase allowed. Required CI checks
+  are deferred. Configuration was verified via API according to the owner; this
+  session does not claim an independent API inspection. [Current VCS policy](aidd_docs/memory/vcs.md).
+- Final human validation of the final candidate remains mandatory, independently
+  of GitHub's approval count or an AI review. Branch creation, staging/commit,
+  push, remote PR creation and merge require their applicable explicit authorization.
+  Prior direct-push authorizations are historical, not permission to repeat them.
+- CI adaptation is a proposal only; no ruleset/workflow change or automatic merge.
+  B1 remains the priority; PR governance does not authorize extra agents or tests.
+
 ## Current handoff — 6 December 2026
 
 - V2.1.0 source/tag `2bcb89d71393f0d83c1354f8a14d448bb11f8717` was published
