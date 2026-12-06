@@ -1,5 +1,20 @@
 # Testing
 
+## V2.2-A documentary evidence — 6 December 2026
+
+[Local scoping](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md) reuses the
+acquired V2.0E/V2.0.1/V2.1 proofs without rerunning tests or campaigns. Native Codex
+CLI version/help were inspected; no agent/SDK execution or new capability test.
+Storage measurements and synthetic G1–G3/development-orchestration comparisons are
+proposed protocols, not results. The historical 397 MB projection uses 252 days;
+20 instruments over 261/264 weekdays project 411.587/416.317 decimal MB from the
+same local sample. None is current production usage. Fresh-client wording and F1
+limits remain open. Documentary checks do not qualify retention or orchestration.
+The PR/review supplement inspects native review help and current CI branch filters;
+it proposes self-review versus independent-review trials with a hidden defect oracle.
+No review was executed, no seeded defects created, and no active branch protection
+or PR-to-main CI coverage was established. Human final validation remains separate.
+
 ## Production read-only acceptance — 6 December 2026
 
 V2.0.1 is integrated in V2.1.0 source `2bcb89d71393f0d83c1354f8a14d448bb11f8717` (published 30 November).

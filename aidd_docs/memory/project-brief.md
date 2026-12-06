@@ -1,5 +1,17 @@
 # Project Brief
 
+## V2.2-A local scoping — 6 December 2026
+
+[Consolidated scoping](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md),
+[storage/B1 proposal](../tasks/2026_12/2026_12_06_v2_2a-feasibility/storage.md) and
+[development orchestration](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md)
+are prepared locally for owner validation, not approved implementation decisions.
+B remains first: actual capacity and retention/replay contracts before collection
+growth. Codex native precedes conditional SDK experimentation; no custom orchestrator
+selected. AIDD session resumption is a qualitative observation, without measured
+productivity gains. No subagent, installation, functional change or remote action.
+Only objective technical licensing/data-use constraints belong in these artifacts.
+
 ## Current handoff — 6 December 2026
 
 V2.1 source was released 30 November; its financial Worker is deployed 6 December.

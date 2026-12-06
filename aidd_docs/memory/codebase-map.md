@@ -1,5 +1,18 @@
 # Codebase Map
 
+## V2.2-A scoping artifacts — 6 December 2026
+
+- [Consolidated plan](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md): baseline,
+  feasibility/status matrix, dependencies, provider and G1–G3 qualification gates.
+- [Storage](../tasks/2026_12/2026_12_06_v2_2a-feasibility/storage.md): immutable
+  observations/receipts, sizing formulas, future read-only protocol and B1 mission.
+- [Development orchestration](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md):
+  native/SDK/AIDD inspection, mission contract and proposed synthetic experiment.
+- Documentation only, pending owner validation; no V2.2 runtime module or framework.
+- Development-orchestration scoping also includes proposed PR/reviewer/integrator
+  roles, SHA-bound evidence and a known-defect synthetic review comparison;
+  no GitHub configuration or remote PR change, no extra dependency for B1.
+
 ## Current delivery entry points — 6 December 2026
 
 V2.0.1 is integrated in V2.1.0 source `2bcb89d71393f0d83c1354f8a14d448bb11f8717` (published 30 November).

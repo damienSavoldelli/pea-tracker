@@ -1,5 +1,15 @@
 # Architecture
 
+## V2.2-A retention constraints — 6 December 2026
+
+The [local scoping proposal](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md)
+changes no architecture. Observations and ingestion receipts both prohibit update/
+delete; exact replay retains the original result. Latest quote/attempt/success are
+selected from history, not separate durable latest tables. Rolling retention needs
+an approved contract for replay, history and anchors, including the existing
+12-month quotation requirement. Hybrid storage is conditional, not implemented.
+[Schema consequences, projections and future measurement](../tasks/2026_12/2026_12_06_v2_2a-feasibility/storage.md).
+
 ## Production baseline — 6 December 2026
 
 V2.0.1 is integrated in V2.1.0 source `2bcb89d71393f0d83c1354f8a14d448bb11f8717` (published 30 November).
