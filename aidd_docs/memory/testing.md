@@ -1,5 +1,41 @@
 # Testing
 
+## B2.3 owner-validated closure — 20 December 2026
+
+The owner accepted the acquired local and Cloud evidence and explicitly authorized
+commit, push, PR and protected squash integration of the fifteen-file candidate.
+B2.3 is closed. Native local-binding contention, server crash, Worker/Turso-link
+failure during COMMIT and hosted-runtime qualification remain explicit
+[B2.4/B2.5 cutover/recovery criteria](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.3-cloud.md#critères-à-reprendre-en-b24b25).
+No new test, audit, agent, Turso access or manual CI trigger; B2.4 not started.
+Later preparation/validation-pending statements below are historical.
+
+## B2.3 authorized Cloud qualification — 20 December 2026
+
+[Cloud evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.3-cloud.md):
+15 targeted groups passed via local Workers and client/web on experimental
+pea-tracker-poc, including nine unchanged migrations on SQLite 3.47.0. Real
+concurrent requests, late rollback, held-writer recovery, interrupted HTTP
+responses, durable replays and one-time financial approval transitions passed.
+Existing PoC schema/data fingerprint unchanged, FK/integrity checks clean. No
+application defect/fix, deployment or acquired-suite rerun. Native file contention
+remains uncorrected; Cloud target recovered after bounded contention. Server crash
+and Worker/Turso-link failure during COMMIT remain unexercised. Recommend scoped
+B2.3 closure pending human validation; B2.4 not started. Earlier statuses below
+are historical.
+
+## B2.3 local residual-risk evidence — 20 December 2026
+
+[B2.3 qualification](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.3-qualification.md):
+22 new libSQL tests pass, one explicit todo for write availability after native
+lock contention; integrated typecheck passes. Synthetic local files only. Atomic
+rollback, CAS, receipt replay and one-time financial approval boundaries are
+exercised; no adapter defect demonstrated or application source changed. B2.1/B2.2
+evidence reused without reruns. Native SQLITE_BUSY persists after rollback/reconnect
+in the diagnostic scenario; precise cause and Workers/Turso transport recovery
+remain unqualified. Human validation pending; no Cloud authority or B2.4 start.
+Earlier preparation-only statuses below remain historical.
+
 ## Acquired DATA/SDLC results — 20 December 2026
 
 [B1 consolidation and B2 acceptance plan](../tasks/2026_12/2026_12_20_v2_2b-migration/plan.md)

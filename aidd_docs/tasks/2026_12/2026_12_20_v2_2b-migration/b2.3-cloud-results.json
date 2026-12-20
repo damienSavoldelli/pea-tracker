@@ -1,0 +1,110 @@
+{
+  "destination": "pea-tracker-poc",
+  "runtime": "local Workers",
+  "stages": [
+    {
+      "name": "nine unchanged Cloud migrations via Worker",
+      "completed": [
+        "0001_instruments.sql",
+        "0002_instrument_create_outcomes.sql",
+        "0003_opening_portfolio.sql",
+        "0004_quotations.sql",
+        "0005_transactions.sql",
+        "0006_financial_approvals.sql",
+        "0007_operational_opening.sql",
+        "0008_portfolio_registry.sql",
+        "0009_portfolio_writes.sql"
+      ],
+      "hashes": [
+        {
+          "name": "0001_instruments.sql",
+          "sha256": "046e9626f9195a5644e4bc784c2eb55297bc1bc33b7287cf5aa1b6471eed1271"
+        },
+        {
+          "name": "0002_instrument_create_outcomes.sql",
+          "sha256": "54a95831004ea5c0a25cb976789eb4a2d94b12fe5fab17a69b29431a1f96f71a"
+        },
+        {
+          "name": "0003_opening_portfolio.sql",
+          "sha256": "750dd0ac4ed8c9450a00334314266a5bc6bd5649c665b76050e8e195d8a04f1c"
+        },
+        {
+          "name": "0004_quotations.sql",
+          "sha256": "17344beb9395070ca6b14121f07d8f91471f300f0120a24298104c7a5114c5d5"
+        },
+        {
+          "name": "0005_transactions.sql",
+          "sha256": "3c82890f48cee9a650aff919012a330c5ca7f30da40620f103d4fc801c24ef27"
+        },
+        {
+          "name": "0006_financial_approvals.sql",
+          "sha256": "57c9cb091613b91803c06513aa7c07e8044d11742f10b40b72a13dadefd0c681"
+        },
+        {
+          "name": "0007_operational_opening.sql",
+          "sha256": "71f118150af3d7d030651c09df2bdccd21c64eb8fed4d8b67458f40375b86576"
+        },
+        {
+          "name": "0008_portfolio_registry.sql",
+          "sha256": "a606b08ac5374abb57284e78ea6c58ee2eb4ffe5762bccfc6a4c1b2313d01d35"
+        },
+        {
+          "name": "0009_portfolio_writes.sql",
+          "sha256": "3a69ffaefce3a66836d424b9a776319446977b84856bd95102a54de9859b406d"
+        }
+      ]
+    },
+    {
+      "name": "real concurrent identical receipt and changed intent"
+    },
+    {
+      "name": "real concurrent journal CAS"
+    },
+    {
+      "name": "late receipt failure rolls back journal event and version"
+    },
+    {
+      "name": "real held writer contention and fresh-request recovery",
+      "held_ms": 1800,
+      "contender_elapsed_ms": 2043,
+      "contender_ok": true,
+      "contender_code": null
+    },
+    {
+      "name": "actual interrupted HTTP response after commit and durable replay"
+    },
+    {
+      "name": "real concurrent financial confirmation single durable event"
+    },
+    {
+      "name": "real concurrent approval consumption without receipt stays closed"
+    },
+    {
+      "name": "financial before-submission/commit uncertainty through Cloud storage"
+    },
+    {
+      "name": "financial after-submission/commit uncertainty through Cloud storage"
+    },
+    {
+      "name": "actual financial response loss returns consumed original receipt"
+    },
+    {
+      "name": "archive versus append and denial of subsequent financial writes"
+    },
+    {
+      "name": "catalogue and opening concurrent CAS on Cloud"
+    },
+    {
+      "name": "read snapshot coherent during concurrent quotation batch"
+    },
+    {
+      "name": "real concurrent approval transition has one winner"
+    }
+  ],
+  "sqlite": "3.47.0",
+  "originalFingerprint": "c379e404e85250eaf452f26ffa5133f06cfb32c31e1815832fd6f4157f278160",
+  "checkpoint_note": "First four PASS stages recovered from tool transcript after preflight-reload failure overwrote the local checkpoint; no test rerun.",
+  "existing_preserved": true,
+  "foreign_keys": "ok",
+  "integrity": "ok"
+}
