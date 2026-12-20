@@ -1,5 +1,13 @@
 # V2.2-A — Cadrage et faisabilité
 
+## Suite du handoff — 20 décembre 2026
+
+B1 est désormais clos ; le propriétaire valide l'orientation Turso/libSQL.
+La [consolidation et préparation B2](../2026_12_20_v2_2b-migration/plan.md) remplace
+les statuts « B1 non commencé » et le handoff ci-dessous, conservés historiquement.
+La rétention reste ouverte ; B2 est préparé, non démarré. Aucun PoC ni étude acquis
+n'est à rejouer. D1 reste en production jusqu'à B2.5 explicitement autorisé.
+
 Date : 6 décembre 2026. **Lot A clos par validation explicite du propriétaire.**
 Périmètre du cadrage initial : aucun développement V2.2, PoC, sous-agent, installation, test applicatif, CI,
 appel fournisseur, accès D1 distant, changement distant ou opération financière.

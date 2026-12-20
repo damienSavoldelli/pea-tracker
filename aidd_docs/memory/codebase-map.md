@@ -1,5 +1,13 @@
 # Codebase Map
 
+## B1 closure / B2 handoff — 20 December 2026
+
+[Consolidated B1 results and B2 plan](../tasks/2026_12/2026_12_20_v2_2b-migration/plan.md)
+record the owner-validated Turso direction, B2.1–B2.5 dependencies, residual risks
+and bounded future Codex/AIDD organization. Roadmap, storage and A handoff point
+to this current state. Earlier B1-unstarted entries are historical; no runtime,
+migration, test, workflow or dependency is changed by this preparation.
+
 ## V2.2-A closed — 6 December 2026
 
 Owner closure is recorded in [plan and concise B1 handoff](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md).

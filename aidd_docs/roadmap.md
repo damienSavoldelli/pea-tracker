@@ -1,6 +1,32 @@
 # PEA Tracker — Roadmap & vision
 
-## Décisions courantes — 6 décembre 2026
+## Décisions courantes — 20 décembre 2026
+
+**B1 clos ; orientation Turso/libSQL validée par le propriétaire le 20 décembre.**
+[Résultats acquis, réserves et plan B2](tasks/2026_12/2026_12_20_v2_2b-migration/plan.md).
+B2 est préparé, non démarré ; le candidat documentaire reste à valider avant intégration.
+D1 reste en production jusqu'à B2.5. La rétention reste distincte du moteur et doit
+être traitée avant extension de collecte ; aucune double écriture permanente.
+
+| Étape | Dépendance / résultat attendu |
+| --- | --- |
+| B2.1 | Qualification des neuf migrations SQL à partir de la compatibilité déjà examinée |
+| B2.2 | Après B2.1 : développement des adaptateurs libSQL pour les sept dépôts |
+| B2.3 | Après B2.2 : validation métier, concurrence, transactions, sécurité et idempotence |
+| B2.4 | Après B2.3 : préparation migration, sauvegarde, comparaison et retour arrière |
+| B2.5 | Après B2.4 et autorisation explicite : migration réelle et validation de bascule |
+| C et suivants | Développement sur Turso après validation de la bascule |
+
+Préparer Codex natif avec AIDD : un orchestrateur et deux spécialistes simultanés
+au maximum, missions indépendantes, worktrees développeurs isolés, aucune délégation
+récursive, revue indépendante d'un candidat identifié et validation humaine finale.
+SDLC 01/02 ont confirmé la délégation parallèle/séquentielle synthétique ; les deux
+reviewers ont trouvé les six défauts connus, sans supériorité démontrée de la revue
+indépendante. L'isolation effective par worktrees reste à démontrer. Mesurer quotas,
+temps, interventions humaines et résultats ; réutiliser les tests acquis.
+Cette préparation n'autorise ni exécution B2, ni agent, ni nouveau PoC.
+
+## Décisions antérieures — 6 décembre 2026
 
 V2.1 source publiée le 30 novembre, Worker financier déployé le 6 décembre ;
 lectures nominales et refus anonyme validés, visibilité des nouvelles descriptions
@@ -20,7 +46,7 @@ ou différés. Les anciens « futur lot A » décrivent le cadrage antérieur à
 | Version | Périmètre courant | Décision |
 | --- | --- | --- |
 | V2.1 | MCP Security & Hardening | Source publiée et Worker déployé ; limite de catalogue client explicite ; F1 différé, non développé/testé |
-| V2.2 | Market Data, Technical Analytics, AI Skills & Orchestration | A clos par validation propriétaire ; B1 prioritaire, non engagé ; B–G3 conditionnels ; publication publique sous la licence actuelle |
+| V2.2 | Market Data, Technical Analytics, AI Skills & Orchestration | A et B1 clos ; orientation Turso validée le 20 décembre ; B2 préparé, non démarré ; C–G3 conditionnels ; publication publique sous la licence actuelle |
 | V2.3 | Trading Lab, journal, simulations et workflows agentiques conditionnels | Complément isolé du PEA réel ; aucune opération fictive dans le PEA |
 | V2.4 | Analyses avancées, statistiques, recherche documentaire, orchestration enrichie et interface éventuelle | Périmètre futur conditionnel |
 
@@ -430,8 +456,8 @@ La réserve de catalogue V2.1 reste documentée, sans nouvel audit ou déploieme
 | Lot | Périmètre | Condition ou priorité |
 | --- | --- | --- |
 | A | Cadrage et faisabilité | Besoins, critères de réussite, acquis réutilisables, inconnues et décisions GO / conditionnel / report / abandon |
-| B | Storage & Data Retention | Priorité au stockage, à la rétention et à la capacité réelle D1 avant extension de collecte |
-| C | Market Data Providers | Qualifier les sources existantes/candidates ; décisions courantes dans la section fournisseurs ci-dessus |
+| B | Storage & Data Retention | B1 clos ; B2.1–B2.5 vers Turso préparés ci-dessus ; rétention distincte, avant extension de collecte |
+| C | Market Data Providers | Développement sur Turso après bascule validée ; qualifier les sources selon les décisions fournisseurs |
 | D | OHLCV | Historiques, provenance, ajustements, cache, profondeur et granularités ; journalier prioritaire, autres granularités conditionnelles |
 | E | Watchlists | Instruments non détenus, séparation des usages et mutualisation des instruments/cotations entre portefeuilles |
 | F | Technical Indicators | Calculs déterministes fondés sur des données qualifiées et des historiques suffisants |

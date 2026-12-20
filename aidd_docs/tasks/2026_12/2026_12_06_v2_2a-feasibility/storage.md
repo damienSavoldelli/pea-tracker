@@ -1,5 +1,17 @@
 # V2.2-B — Stockage, rétention et protocole de mesure proposé
 
+## Mise à jour — 20 décembre 2026
+
+B1 clos sur les mesures et PoC acquis transmis ; orientation Turso/libSQL validée
+par le propriétaire. [Consolidation B1 et missions B2.1–B2.5](../2026_12_20_v2_2b-migration/plan.md).
+D1 : 24 969 216 octets le 6 décembre, 28,77 Mo le 8, 43,39 Mo le 18 ;
+environ +73,8 % sur 12 jours calendaires, sans extrapolation certaine à long terme.
+Dernier relevé glissant 24 h : environ 4 120 lignes lues et 2 650 écrites.
+Limite D1 Free : 500 Mo/base ; seuil opérationnel proposé : 450 Mo.
+La rétention reste distincte du moteur et non implémentée ; D1 reste en production
+jusqu'à B2.5 explicitement autorisé. Le protocole et les états du 6 décembre ci-dessous
+sont historiques : aucune nouvelle campagne B1 n'est requise par cette clôture.
+
 6 décembre 2026. **A clos par validation propriétaire ; B1 non engagé.**
 [Cadrage et statuts](plan.md). Les chiffres ci-dessous réutilisent des preuves ;
 aucune mesure distante, sauvegarde, migration ou suppression n'a été exécutée ici.

@@ -1,5 +1,14 @@
 # Project Brief
 
+## V2.2-B1 closed / B2 prepared — 20 December 2026
+
+Owner closes B1 and validates the Turso/libSQL direction. [Acquired results and
+B2 plan](../tasks/2026_12/2026_12_20_v2_2b-migration/plan.md) supersede earlier B1
+pending statuses. B2.1 migrations → B2.2 adapters → B2.3 validation → B2.4 recovery/
+cutover preparation → B2.5 explicitly authorized real migration. C onward develop
+on Turso after accepted cutover. D1 stays in production until B2.5; retention remains
+separate and unresolved. Preparation only: no implementation or operational authority.
+
 ## V2.2-A closure — 6 December 2026
 
 The owner explicitly closed A after governance PR #1, squash-merged as
