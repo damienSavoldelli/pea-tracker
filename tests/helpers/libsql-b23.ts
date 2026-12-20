@@ -86,4 +86,3 @@ export function interrupted(db: LibsqlDatabase, point: 'before' | 'after', opera
     },
   };
 }
-
