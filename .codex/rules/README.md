@@ -1,5 +1,15 @@
 # Local execution rules
 
+## OPT-01 V2
+
+The current .rules files are authoritative. Older launcher examples below
+are historical where they differ from V2.
+
+Use the installed Node invocations for Vitest, TypeScript, Vite and Wrangler.
+Actual remote dev deployment no longer has a dedicated allow rule.
+Normal authorized pushes use the protected agentic-push launcher.
+Direct pushes retain system approval. Mission authorization remains mandatory.
+
 ## Git
 
 By explicit owner decision, `git.rules` permits direct `git add` and `git commit`

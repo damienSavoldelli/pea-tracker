@@ -48,6 +48,21 @@
 - Reuse the [engineering handoff](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md):
   owner-supervised sessions/worktrees, targeted proof reuse, no autonomous-agent claim.
 
+## Mission authorization — OPT-01
+
+An explicit mission contract may authorize branch/worktree creation, scoped
+staging and commits, normal pushes and PR creation together. Do not request
+the same authorization again within the approved scope.
+
+For authorized normal pushes, use
+\`/Library/AgenticEngineering/opt01/agentic-push\` without arguments from the
+working branch root. If refused, request specific approval for direct Git
+execution; do not bypass the refusal.
+
+Force pushes, history rewriting, deletions, final PR merge, deployments
+and security changes retain their specific authorization requirements.
+Never push directly to main.
+
 ## Behavior
 
 - **Be anti-sycophantic and neutral:** the user could also be wrong.

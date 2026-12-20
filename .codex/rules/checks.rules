@@ -1,4 +1,5 @@
-# Scoped local tools only; never allow arbitrary node/npm/script execution.
+# Canonical installed Node invocations only; never allow arbitrary node/npm/script execution.
+# npm scripts remain usable inside the sandbox; this is not a broad external allow.
 # Tests/builds execute repository code: review that code and config first.
 root = "/Users/damiensavodelli/Documents/www-dev/pea-tracker"
 
@@ -18,8 +19,6 @@ test_files = [
 ]
 for executable in [
     ["node", "node_modules/vitest/vitest.mjs"],
-    ["npx", "--no-install", "vitest"],
-    ["vitest"],
 ]:
     prefix_rule(
         pattern = executable + ["run", "--"],
@@ -41,8 +40,6 @@ for executable in [
 # prefix permits trailing compiler options; it is not a no-output guarantee.
 for executable in [
     ["node", "node_modules/typescript/bin/tsc"],
-    ["npx", "--no-install", "tsc"],
-    ["tsc"],
 ]:
     prefix_rule(
         pattern = executable + ["--noEmit"],
@@ -54,8 +51,6 @@ for executable in [
 # Keep build output local and disable automatic output-directory deletion.
 for executable in [
     ["node", "node_modules/vite/bin/vite.js"],
-    ["npx", "--no-install", "vite"],
-    ["vite"],
 ]:
     for command in [
         ["build", root, "--outDir", root + "/dist/vite", "--emptyOutDir", "false", "--"],

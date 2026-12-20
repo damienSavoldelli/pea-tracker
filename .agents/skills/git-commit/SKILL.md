@@ -10,6 +10,11 @@ allowed-tools: shell(git:*)
 
 Make Git commits that follow the [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) specification. Get the type, the scope, and the summary from the diff.
 
+An explicit mission contract authorizing scoped staging and commits
+constitutes an explicit commit request. Do not request authorization again
+unless the scope changes or ownership is ambiguous. This skill remains
+limited to commits; it does not perform pushes or create PRs.
+
 Reviewing changes, editing this skill, implementing code or requesting a commit
 message does not authorize staging or committing. Create a local commit only when
 the user explicitly requests it, within the authorized change scope. An explicit
