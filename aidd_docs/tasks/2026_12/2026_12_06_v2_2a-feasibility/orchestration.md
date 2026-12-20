@@ -1,5 +1,23 @@
 # V2.2-A — Orchestration du développement
 
+## État acquis et préparation B2 — 20 décembre 2026
+
+Les PoC SDLC 01/02 sont terminés : délégation native parallèle et séquentielle
+confirmée sur données synthétiques ; les deux reviewers ont trouvé les six défauts
+connus, sans supériorité démontrée de la revue indépendante. L'isolation effective
+par worktrees avec délégation native reste à démontrer. Les propositions d'expérience
+ci-dessous sont historiques, pas une demande de nouveau PoC ni de retest.
+
+La [préparation B2](../2026_12_20_v2_2b-migration/plan.md) prévoit Codex natif avec
+AIDD : un orchestrateur et deux spécialistes maximum simultanément, missions
+indépendantes, développeurs sur worktrees isolés, aucune délégation récursive,
+revue indépendante sur candidat identifié et validation humaine avant intégration.
+Mesurer quotas, temps, interventions humaines et résultats ; réutiliser les preuves
+acquises. Aucun agent ni worktree supplémentaire n'est lancé ici. La procédure
+interne détaillée de revue et les informations commerciales privées ne sont pas
+publiées. B1 est clos ; B2 est préparé, non démarré. Les états du 6 décembre restent
+historiques.
+
 6 décembre 2026. **Étude documentaire et inspection locale uniquement.**
 Statut courant : A clos par validation propriétaire ; le processus de la première
 PR a été exécuté ensuite sous autorisation séparée, avec preuves réutilisées au §7.

@@ -1,5 +1,20 @@
 # Testing
 
+## Acquired DATA/SDLC results — 20 December 2026
+
+[B1 consolidation and B2 acceptance plan](../tasks/2026_12/2026_12_20_v2_2b-migration/plan.md)
+reuse the owner-supplied results and compatibility summary, without reruns. DATA-01:
+seven synthetic SQL cases, Node 22.14.0 connection, local Wrangler 4.158.0 Worker
+with `@libsql/client/web`, 32 KiB export/integrity/remote restore, data and four
+triggers preserved. Delete refusal observed; exact SQL cause unconfirmed. Nine
+migrations/seven repositories examined without proven SQL blocker; actual migrations,
+repository contracts and production Workers runtime remain unvalidated.
+SDLC 01/02 confirmed native parallel/sequential delegation on synthetic data; both
+reviewers detected six known defects, without demonstrated independent-review superiority.
+Effective native-delegation worktree isolation remains unproven. B1 is now closed;
+earlier unstarted/unqualified statuses below are historical. No application test,
+new PoC, agent or remote check runs in this documentary preparation.
+
 ## Acquired PR integration evidence / A closure — 6 December 2026
 
 Owner explicitly closed A. PR #1 candidate `49beded9628b4884984256b15671c17835fef7fb`

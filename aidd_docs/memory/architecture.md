@@ -1,5 +1,15 @@
 # Architecture
 
+## Turso direction, production unchanged — 20 December 2026
+
+Owner validates D1 → Turso/libSQL as the B2 direction, not an implemented migration.
+[B1 closure and B2 gates](../tasks/2026_12/2026_12_20_v2_2b-migration/plan.md).
+Keep D1 in production until explicitly authorized B2.5; preserve ports, domain,
+REST/MCP/OAuth, exact decimals and financial approval boundaries. No permanent dual
+writes. Retention remains an independent contract; additional capacity does not
+authorize deletion or collection growth. Production Workers runtime, real migration
+execution and repository contracts remain to validate; synthetic/local proof is narrower.
+
 ## V2.2-A retention constraints — 6 December 2026
 
 The [local scoping proposal](../tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md)

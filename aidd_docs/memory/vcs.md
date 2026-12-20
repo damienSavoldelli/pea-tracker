@@ -1,5 +1,15 @@
 # VCS
 
+## B1 closure documentary scope — 20 December 2026
+
+B1 is closed and B2 prepared; earlier B1-priority statuses below are historical.
+The owner authorizes local Git inspection, dedicated documentary branch creation
+and scoped AIDD/roadmap edits only. Base verified locally:
+`759c7ac03a7c47e758d2833bf2eae0515cdda3ef`, clean main at start; branch
+`docs/v2.2-b1-closure-b2-plan`. No staging, commit, push, remote access or PR creation
+is authorized at this stage. Final human validation and protected-main PR policy
+remain mandatory. [Current preparation](../tasks/2026_12/2026_12_20_v2_2b-migration/plan.md).
+
 ## First protected-main PR integrated — 6 December 2026
 
 [PR #1](https://github.com/damienSavoldelli/pea-tracker/pull/1) was explicitly
