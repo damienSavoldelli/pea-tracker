@@ -1,7 +1,7 @@
 # Owner-approved system execution permissions, including commit --amend.
 # Execution permission does not authorize staging, committing or amending. Follow
 # AGENTS.md, aidd_docs/memory/vcs.md and the git-commit skill for task authorization.
-# Use direct commands from the repository root, with explicit reviewed paths.
+# Use direct commands from the authorized worktree root, with explicit reviewed paths.
 prefix_rule(
     pattern = ["git", ["add", "commit"]],
     decision = "allow",
@@ -24,7 +24,7 @@ prefix_rule(
 prefix_rule(
     pattern = ["git", ["push", "reset", "rebase", "clean", "restore", "rm"]],
     decision = "prompt",
-    justification = "Require approval for remote writes and destructive Git operations",
+    justification = "Require approval for direct pushes and sensitive Git operations",
     match = [
         "git push origin main",
         "git reset --hard HEAD",
@@ -34,4 +34,22 @@ prefix_rule(
         "git rm README.md",
     ],
     not_match = ["git add -- README.md", "git commit -m example", "git commit --amend --no-edit", "git status"],
+)
+
+# Preserve independent system confirmation for the standard PR merge form,
+# even if a historical saved approval is still present.
+prefix_rule(
+    pattern = ["gh", "pr", "merge"],
+    decision = "prompt",
+    justification = "Final owner validation and approval required before merge",
+)
+
+# Owner-installed immutable entrypoint. Arbitrary suffixes match the prefix
+# but are rejected by the executable before any Git operation.
+prefix_rule(
+    pattern = ["/Library/AgenticEngineering/opt01/agentic-push"],
+    decision = "allow",
+    justification = "Controlled normal push of current authorized work branch only",
+    match = ["/Library/AgenticEngineering/opt01/agentic-push"],
+    not_match = ["git push origin HEAD", "git push origin HEAD --force"],
 )
