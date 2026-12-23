@@ -2,11 +2,12 @@
 
 ## B2.4 local synthetic runner checkpoint — 23 December 2026
 
-[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#deliver--runner-synthétique-local):
+[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#check--runner-synthétique-local):
 authenticated local recovery evidence (30/30) reused unchanged. A test-only runner
 publishes validated SQLite data and one execution-history row together; 21 new
 targeted tests and typecheck pass. Refusals, partial failure, two actual child
 SIGKILLs, idempotent cross-process recovery and bounded publication races covered.
+Candidate `65f0d8c` independently validated; Reviewer found no actionable defect.
 No acquired suites rerun. Operational export/runner, independent custody, volume,
 Cloud/runtime, fsync/machine-loss durability and post-write rollback remain
 unqualified; B2.4 incomplete, B2.5 unauthorized. Earlier statuses are dated history.
