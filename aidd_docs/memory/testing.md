@@ -1,14 +1,15 @@
 # Testing
 
-## B2.4 first documentary checkpoint — 23 December 2026
+## B2.4 local synthetic recovery checkpoint — 23 December 2026
 
-[Local checkpoint and exact candidate](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#check--checkpoint-local):
-backup/freeze/recovery protocol and exact comparison contract delivered locally.
-Independent Validator accepted the documentary lot; Reviewer found no actionable
-defect. Links, schema inventory and whitespace checked; no application test or
-acquired B2.1–B2.3 evidence rerun. B2.4 remains incomplete: runner, restoration,
-comparison and operational gates unqualified; B2.5 not authorized. Earlier
-not-started statements below describe their dated missions.
+[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#deliver--qualification-locale-synthétique):
+documentary contract accepted, then D1-local logical snapshot → authenticated
+artifact → isolated libSQL restore qualified on synthetic data. New targeted
+suite: 30/30 and typecheck pass; exact schema/typed rows, projections, isolation,
+approvals/receipts and discrepancy/failure detection covered. No B2.1–B2.3 suite
+rerun. Operational export, independent custody, volume, Cloud/runtime, migration
+runner/recovery and post-write rollback remain unqualified; B2.4 incomplete and
+B2.5 unauthorized. Earlier not-started statements are dated history.
 
 ## B2.3 owner-validated closure — 20 December 2026
 

@@ -1,0 +1,10 @@
+export function randomBytes(length: number): Uint8Array;
+export function mkdtemp(prefix: string): Promise<string>;
+export function readFile(path: string): Promise<Uint8Array>;
+export function readdir(path: string): Promise<string[]>;
+export function rm(path: string, options: { recursive: boolean; force: boolean }): Promise<void>;
+export function stat(path: string): Promise<{ mode: number }>;
+export function writeFile(path: string, data: Uint8Array, options: { flag: 'wx'; mode: number }): Promise<void>;
+export function tmpdir(): string;
+export function join(...parts: string[]): string;
+export function fileUrl(path: string): string;
