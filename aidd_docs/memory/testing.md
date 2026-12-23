@@ -1,5 +1,25 @@
 # Testing
 
+## OPT-02 / OPT-03 P0 prospective closure — 23 December 2026
+
+[Targeted qualification](../tasks/2026_12/2026_12_23_opt02-opt03-telemetry/qualification.md):
+six synthetic Node tests passed in one execution for the opt-in local Codex context
+extension: verified thread identity, prospective explicit declarations, child and
+worktree isolation, Claude ledger pass-through, ambiguity and idempotent counting.
+The owner closes P0 as qualified within its prospective scope: 8/8 P0.5 responses
+collected, 6/6 post-declaration calls correctly attributed to explicit task/worktree,
+two earlier child calls correctly unknown, eight unique identities and no double
+counting. Native ingestion initially lagged; after the agent's EPERM-blocked attempt,
+the owner's manual ingestion exited 0 and the targeted report confirmed collection.
+The child timestamp comparison established the declaration boundary exactly.
+
+Limits: native ingestion required; enriched local report distinct from unchanged
+native AIDD reports; declared context remains a snapshot requiring redeclaration
+after a switch. Full subagent lifecycle coverage, including pre-declaration calls,
+is a future improvement without implementation or implicit inheritance. Claude
+pass-through has synthetic coverage only. No historical reassignment, new test,
+report, ingestion or global package change for closure; B2.4 remains separate.
+
 ## B2.3 owner-validated closure — 20 December 2026
 
 The owner accepted the acquired local and Cloud evidence and explicitly authorized
