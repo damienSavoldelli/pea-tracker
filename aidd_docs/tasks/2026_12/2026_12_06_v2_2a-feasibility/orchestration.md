@@ -1,5 +1,63 @@
 # V2.2-A — Orchestration du développement
 
+## OPT-02 / OPT-03 P1.2 — instructions locales, 23 décembre 2026
+
+Base autorisée : checkpoint P0 `5411ca5a357dc8e9be28492848d1e33397ead72b` ;
+branche dédiée `docs/opt02-opt03-orchestrator-efficiency`, sans commit ni publication.
+Les trois optimisations P1.1 sont inscrites dans les
+[instructions natives AIDD SDLC](../../../../AGENTS.md#native-aidd-sdlc), source
+unique des règles applicables. Aucun nouveau framework, skill, script ou format
+d'artefact séparé ; les sorties structurées des rôles existants sont conservées.
+Frame/Deliver/Check, les contrôles indépendants et les autorisations sont inchangés.
+
+### Preuves réutilisées et faisabilité
+
+P1.1 porte exclusivement sur B2.4, le 23 décembre entre 12h33 et 12h41 Paris :
+principal à 21/58 appels, environ 6,19 M/7,86 M tokens totaux, entrées de 283–303 k
+tokens par appel, 99,3 % des entrées en cache. Sa lecture de trois fichiers a
+restitué 9 549 caractères ; ces fichiers ont ensuite été examinés indépendamment.
+Une attente de 10 s puis un sommeil de 20 s et trois commits successifs, dont un
+correctif rédactionnel final, motivent les deux autres optimisations. Ces preuves
+sont réutilisées sans nouvelle extraction ni diagnostic ; elles ne chiffrent pas
+un gain réalisable ou un coût financier.
+
+La signature native disponible de `collaboration.wait_agent` attend une mise à
+jour de la boîte de réception ; elle peut aussi rendre la main sur interruption
+utilisateur ou expiration. Son délai est paramétrable (minimum 10 s, défaut 30 s).
+Le retour annonce une mise à jour : il ne remplace pas le contenu du résultat.
+Une attente bornée à 60 s au plus permet de supprimer la succession wait/sleep
+pour le même événement, sans SDK ni mécanisme additionnel. Cette capacité est
+vérifiée dans le contrat d'outil exposé, sans lancer d'agent ou d'attente de test.
+
+Les règles réduisent les lectures et restitutions choisies par le principal ;
+elles ne suppriment pas les instructions imposées par l'hôte et ne compactent pas
+automatiquement l'historique déjà chargé. Aucun gain ni comportement en nouvelle
+mission réelle n'est encore qualifié. Un hôte dépourvu d'attente événementielle
+reste une limite explicite, sans chantier de remplacement.
+
+### Mesure lors de la prochaine mission réelle autorisée
+
+Réutiliser son contrat et sa clôture pour consigner, sans créer un autre rapport :
+
+| Optimisation | Mesure ciblée | Critère de qualification |
+| --- | --- | --- |
+| Contexte du principal | Appels, tokens entrée/cache/sortie, lectures détaillées répétées et volume restitué | Moins de lectures répétées et de contexte ajouté à périmètre comparable ; chaque décision reste liée au candidat et à une preuve ; aucune gate omise |
+| Coordination | Attentes/sommeils pour un même résultat, tours modèle d'attente, délai de remontée des blocages | Aucune succession wait/sleep inutile ; pas de blocage perdu, délai conforme à l'urgence du contrat et messages de progression conservés |
+| Clôture | Reprises rédactionnelles évitables, preuves/limites manquantes, mesures indisponibles | Une restitution consolidée sans reprise évitable ; aucun zéro inventé, résultat des contrôles indépendants conservé et validation humaine maintenue |
+
+Comparer à P1.1 uniquement si périmètre, candidat et conditions sont comparables ;
+sinon donner les valeurs observées sans annoncer un gain causal ou financier.
+Mesurer les états réellement disponibles ; P0 reste prospectif et ses rapports
+enrichis nécessitent l'ingestion native. Tout manque de mesure reste indisponible.
+Cette consigne ne déclenche ni nouvelle mission, ni ingestion, ni délégation.
+
+### Contrôles de cette modification
+
+Modifications documentaires uniquement : revue ciblée du différentiel, contrôle
+des liens ajoutés et des espaces. Aucun audit, test applicatif, retest B2.4,
+rapport télémétrique, sous-agent, changement de modèle/effort ou opération distante.
+Les états historiques ci-dessous ne décrivent pas la qualification de P1.2.
+
 ## État acquis et préparation B2 — 20 décembre 2026
 
 Les PoC SDLC 01/02 sont terminés : délégation native parallèle et séquentielle
