@@ -1,50 +1,39 @@
 # AGENTS.md
 
-## V2.2-A closed — owner validation, 6 December 2026
-
-- Scoping/feasibility A is explicitly closed by the owner. Governance PR #1 was
-  squash-merged as `1a7c8e213bba5b677051ab92faa22d57b334603f`; acquired evidence
-  and the [B1 handoff](aidd_docs/tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md#handoff-vers-une-nouvelle-session-b1)
-  are authoritative over earlier preparation statuses. B1 is next, not started or
-  authorized by closure alone. Retention implementation and agentic experiments
-  remain conditional; required CI and F1 remain deferred.
-
-## Main protection — owner decision, 6 December 2026
+## Main protection
 
 - Every contribution to `main`, including documentation, must use an authorized
   working branch and Pull Request. Never push directly to `main` or bypass rules.
 - Active GitHub ruleset `main-protection` (ID `28865638`) targets the default branch:
   deletion and force pushes prohibited, PR and conversation resolution required,
   zero required approvals, no bypass; Merge/Squash/Rebase allowed. Required CI checks
-  are deferred. Configuration was verified via API according to the owner; this
-  session does not claim an independent API inspection. [Current VCS policy](aidd_docs/memory/vcs.md).
+  are deferred. Read the [VCS policy](aidd_docs/memory/vcs.md) for recorded
+  verification and governance history; do not claim a fresh API inspection.
 - Final human validation of the final candidate remains mandatory, independently
   of GitHub's approval count or an AI review. Branch creation, staging/commit,
   push, remote PR creation and merge require their applicable explicit authorization.
   Prior direct-push authorizations are historical, not permission to repeat them.
 - CI adaptation is a proposal only; no ruleset/workflow change or automatic merge.
-  B1 remains the priority; PR governance does not authorize extra agents or tests.
+  Follow current roadmap priorities; PR governance does not authorize extra agents or tests.
 
-## Current handoff — 6 December 2026
+## Scope and handoff
 
-- V2.1.0 source/tag `2bcb89d71393f0d83c1354f8a14d448bb11f8717` was published
-  30 November; the financial Worker was deployed 6 December with unchanged bindings.
-  Read [current evidence and client-catalogue limit](aidd_docs/releases/v2.1.0-validation.md)
-  before acting; dated V1/V2 statements below remain historical. F1 is deferred,
-  not developed/tested. No complete OWASP or prompt-injection immunity claim.
-- V2.2 vision: A feasibility; B storage/retention first; C providers; D OHLCV;
-  E watchlists; F deterministic indicators; experimental G1 skills/plugins,
-  G2 evaluation/observability, G3 business workflows/orchestration. None is delivered.
-  Portfolio Review and provisional Portfolio Intelligence Agent start read-only,
+- Read [release evidence and client-catalogue limits](aidd_docs/releases/v2.1.0-validation.md)
+  before acting on release boundaries. F1 remains deferred, not developed/tested;
+  no complete OWASP or prompt-injection immunity claim.
+- Use the [roadmap](aidd_docs/roadmap.md) for current priorities and A–G3 scope,
+  and the [feasibility closure/handoff](aidd_docs/tasks/2026_12/2026_12_06_v2_2a-feasibility/plan.md)
+  for acquired evidence; dated preparation statuses are historical. Closure alone
+  authorizes no next phase. Retention implementation and agentic experiments remain conditional.
+- Portfolio Review and provisional Portfolio Intelligence Agent start read-only,
   isolated and synthetic, with no new permission or financial write.
 - Keep business orchestration separate from future development-agent orchestration:
   investigate native Codex/SDK and existing AIDD first; compare simple baselines,
   measure coordination/quota costs, preserve human gates and acquired evidence.
   This decision does not authorize delegation or a new framework.
 - V2.2 stays public under the current license; qualify retention/storage before
-  expanding collection. The authoritative [roadmap](aidd_docs/roadmap.md) records
-  A–G3, technology/provider qualification and the separate non-blocking commercial
-  study. F1 reconsideration depends on demonstrated needs, not automatic activation.
+  expanding collection. Keep the commercial study separate and non-blocking.
+  F1 reconsideration depends on demonstrated needs, not automatic activation.
 - Reuse the [engineering handoff](aidd_docs/tasks/2026_11/2026_11_27_v2_1a-mcp-security/retex.md):
   owner-supervised sessions/worktrees, targeted proof reuse, no autonomous-agent claim.
 
@@ -129,6 +118,10 @@ into main. All existing protections and permissions remain in force.
 - **Verify APIs, signatures, flags, and behavior against source or docs.**
 - **Ask one sharp question when ambiguity materially changes the scope or outcome.**
 - **Batch independent operations when it saves time or context.**
+- **Keep sensitive operations direct and scoped.** Run commands separately from
+  modification scripts, with explicit targets and existing authorization checks.
+  Do not hide them in wrappers or split operations artificially to avoid approval.
+  Group by logical responsibility; preserve Guardians, sandbox and permission rules.
 - **Fan out genuinely independent subtasks when coordination costs less than serial work.**
 - **Name by intention, scope by responsibility** ; not mechanism.
 
@@ -143,11 +136,11 @@ into main. All existing protections and permissions remain in force.
 
 ## Project Boundaries
 
-- Architecture baseline: [aidd_docs/INSTALL.md](aidd_docs/INSTALL.md); current scope: [aidd_docs/roadmap.md](aidd_docs/roadmap.md). V1 financial reads and ingestion are functional according to prior operational evidence; the diagnostic Worker is a separate composition. Protect the real PEA first.
+- Architecture baseline: [aidd_docs/INSTALL.md](aidd_docs/INSTALL.md); scope: [roadmap](aidd_docs/roadmap.md). Keep the diagnostic Worker separate from financial reads/ingestion. Protect the real PEA first.
 - Use synthetic data for technical MCP ping; it does not require portfolio infrastructure or satisfy production gates.
 - Real-data use remains subject to mandatory production security and applicable release gates. Existing authorized V1 operation does not prove every gate passed or authorize new data loading, deployments or scope extensions.
 - Owner MCP uses Cloudflare Access/Managed OAuth; financial browser approval uses a distinct Access audience and permission. Ingestion uses separate Access Service Auth. The earlier Provider/Auth0 comparison is historical, not a reason to reopen these paths. Follow the approved financial contracts; never invent accounting or performance rules.
-- Distinguish developed, locally tested, deployed, validated in operation, planned and under study. [V1.1.0](aidd_docs/releases/v1.1.0.md) was published on 21 November 2026: financial journal/cash/fees/dividends/PRU/gains, separate operational and broker market-value references at the 20 November close, estimated Modified Dietz and protected MCP writes are deployed. The 18 tools comprise 11 reads/diagnostics, six preparations and one confirmation; browser approval is independent. Full-day closures are enabled for 19 XPAR instruments; individual continuous/fixing modes, intraday phases and ALXP remain unknown. Closing monitoring was observed successful on 20 November. On 24 November, the owner reported the first successful real nominal browser-approved write and portfolio/journal rereads after corrective deployments; production replay, concurrency and negative/failure scenarios remain unvalidated. Follow the [consolidated evidence and limits](aidd_docs/releases/v1.1.0-validation.md) and [roadmap](aidd_docs/roadmap.md); retain [V1 evidence](aidd_docs/releases/v1.0.0-validation.md) as history. Earlier approvals authorize no new remote change.
+- Distinguish developed, locally tested, deployed, validated in operation, planned and under study. Read the [financial release contract](aidd_docs/releases/v1.1.0.md) and [consolidated evidence/limits](aidd_docs/releases/v1.1.0-validation.md) before acting on financial or market-calendar behavior; retain [V1 evidence](aidd_docs/releases/v1.0.0-validation.md) as history. Do not extrapolate nominal operation to replay, concurrency or failure validation. Earlier approvals authorize no new remote change.
 - Reference financial calculations belong in the PEA Tracker domain. ChatGPT interprets results and may offer separate, explicitly indicative simulations. Trading Lab is complementary and isolated; future multi-portfolio work must preserve V1 compatibility.
 - Preserve exact decimals and historical V1 read contracts. MCP journal writes require explicit `portfolio:write` and exact-intent server approval from the independent browser channel (`portfolio:approve`); client flags/annotations never authorize them. Keep technical administration, quotation ingestion and financial permissions distinct. Never create fictitious real-PEA transactions for tests.
 - No dependency installation, cloud resources, deployment or paid-service activation without explicit authorization.
@@ -168,8 +161,15 @@ into main. All existing protections and permissions remain in force.
 
 Project docs, memory, specs, and plans live in `aidd_docs/`.
 
+Reuse injected AGENTS.md for principal and child agents without a full reread only
+when matching content or revision/fingerprint evidence establishes currency,
+including pending edits. A branch name or availability alone is not proof.
+Read necessary sections and discover/follow applicable nested AGENTS.md rules when
+uncertain, changed or scope-specific. Preserve required evidence and independent
+candidate inspection; native Codex instructions and skill catalogues are unchanged.
+
 In Codex, the Markdown links below are an index, not automatic imports. Explicitly
-open and read task-relevant memory files before making decisions or editing files.
+read task-relevant memory not already loaded and established current before decisions or edits.
 Follow their relevant links to authoritative documents; read `aidd_docs/INSTALL.md`
 when architecture or release boundaries matter and `aidd_docs/memory/vcs.md` before
 Git operations. Do not claim a document was loaded merely because it is linked.
