@@ -1,5 +1,20 @@
 # Testing
 
+## B2.4 bounded typed-transfer volume — 23 December 2026
+
+[Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--gate-volume-et-mémoire-23-décembre-2026):
+three profiles pass, 20 instruments × 26 cycles × 1/5/22 weekdays with receipts:
+520/2,600/11,440 observations. Transfer 0.349/1.323/13.091 s, process-lifetime
+Node RSS 357/500/891 MiB, SQL 2.42/11.95/52.44 MiB. Fixed local budgets respected;
+exact source inventory, direct typed reads and source invariance verified. RSS
+includes setup/extra verification, excludes workerd/parent; heap samples are not
+peak heap. Physical D1 size unavailable. 3/3 tests and typecheck pass; Validator yes,
+Reviewer no actionable findings on frozen hashes/results. Original 66 cases/helpers
+unchanged, reused without rerun. Bounded P2: 39 unique report rows, 28 declared,
+11 unknown, zero ambiguous; no savings or exhaustive coverage claimed. No transfer
+refactor, Cloud or annual-volume qualification. Next proposed gate: synthetic source
+coherence and writer stop/resume; B2.4 open, no B2.5. Earlier statuses are history.
+
 ## B2.4 standalone SQLite file gate — 23 December 2026
 
 [Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--gate-fichier-autonome-local-23-décembre-2026):

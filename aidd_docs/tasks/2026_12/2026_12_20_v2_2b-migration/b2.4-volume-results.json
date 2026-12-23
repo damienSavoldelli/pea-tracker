@@ -1,0 +1,205 @@
+{
+  "base": "0870c11d91a945592a8ee17d552106a33cd7febf",
+  "scope": "Synthetic local D1 to typed SQL to isolated libSQL; process-lifetime Node RSS excludes workerd and parent",
+  "command": "node node_modules/vitest/vitest.mjs run tests/libsql.b24.volume.test.ts --silent=false --reporter=verbose",
+  "profiles": [
+    {
+      "days": 1,
+      "counts": {
+        "instruments": 20,
+        "observations": 520,
+        "receipts": 26
+      },
+      "logicalJsonBytes": 1052376,
+      "sqlBytes": 2538784,
+      "setupMs": 2599.659208,
+      "transferMs": 349.2347500000001,
+      "timings": {
+        "sourceInventory": 130.75874999999996,
+        "typedExport": 137.48354199999994,
+        "qualifyImport": 80.75133400000004,
+        "sourceRecheck": 161.01925000000028
+      },
+      "peakRssBytes": 374587392,
+      "phases": [
+        {
+          "name": "seeded",
+          "rssBytes": 347258880,
+          "heapUsedBytes": 131467744,
+          "externalBytes": 6191948
+        },
+        {
+          "name": "sourceInventory",
+          "rssBytes": 325484544,
+          "heapUsedBytes": 135374016,
+          "externalBytes": 6285105
+        },
+        {
+          "name": "typedExport",
+          "rssBytes": 335577088,
+          "heapUsedBytes": 140957672,
+          "externalBytes": 8923845
+        },
+        {
+          "name": "qualifyImport",
+          "rssBytes": 363266048,
+          "heapUsedBytes": 150013696,
+          "externalBytes": 9282098
+        },
+        {
+          "name": "sourceRecheck",
+          "rssBytes": 370376704,
+          "heapUsedBytes": 159747584,
+          "externalBytes": 16365901
+        },
+        {
+          "name": "verified",
+          "rssBytes": 372768768,
+          "heapUsedBytes": 146415304,
+          "externalBytes": 9381045
+        }
+      ],
+      "budget": {
+        "transferMs": 90000,
+        "rssBytes": 1610612736,
+        "sqlBytes": 134217728
+      },
+      "fidelity": "exact-inventory-and-direct-reads",
+      "node": "v22.14.0",
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "days": 5,
+      "counts": {
+        "instruments": 20,
+        "observations": 2600,
+        "receipts": 130
+      },
+      "logicalJsonBytes": 5261880,
+      "sqlBytes": 12528356,
+      "setupMs": 4494.9225,
+      "transferMs": 1322.5392080000001,
+      "timings": {
+        "sourceInventory": 313.7464170000003,
+        "typedExport": 315.00716699999975,
+        "qualifyImport": 693.5194580000007,
+        "sourceRecheck": 301.84920800000054
+      },
+      "peakRssBytes": 524320768,
+      "phases": [
+        {
+          "name": "seeded",
+          "rssBytes": 340262912,
+          "heapUsedBytes": 142948800,
+          "externalBytes": 6314231
+        },
+        {
+          "name": "sourceInventory",
+          "rssBytes": 381485056,
+          "heapUsedBytes": 165260032,
+          "externalBytes": 6216750
+        },
+        {
+          "name": "typedExport",
+          "rssBytes": 435404800,
+          "heapUsedBytes": 209744848,
+          "externalBytes": 18750106
+        },
+        {
+          "name": "qualifyImport",
+          "rssBytes": 481443840,
+          "heapUsedBytes": 169298712,
+          "externalBytes": 6213056
+        },
+        {
+          "name": "sourceRecheck",
+          "rssBytes": 497942528,
+          "heapUsedBytes": 162351944,
+          "externalBytes": 6227729
+        },
+        {
+          "name": "verified",
+          "rssBytes": 497942528,
+          "heapUsedBytes": 162363304,
+          "externalBytes": 6227929
+        }
+      ],
+      "budget": {
+        "transferMs": 90000,
+        "rssBytes": 1610612736,
+        "sqlBytes": 134217728
+      },
+      "fidelity": "exact-inventory-and-direct-reads",
+      "node": "v22.14.0",
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "days": 22,
+      "counts": {
+        "instruments": 20,
+        "observations": 11440,
+        "receipts": 572
+      },
+      "logicalJsonBytes": 23152272,
+      "sqlBytes": 54984666,
+      "setupMs": 11512.758999999998,
+      "transferMs": 13090.511917,
+      "timings": {
+        "sourceInventory": 1106.9755000000005,
+        "typedExport": 1196.7421670000003,
+        "qualifyImport": 10786.473124999999,
+        "sourceRecheck": 1369.2760410000046
+      },
+      "peakRssBytes": 934395904,
+      "phases": [
+        {
+          "name": "seeded",
+          "rssBytes": 329383936,
+          "heapUsedBytes": 149327792,
+          "externalBytes": 6432650
+        },
+        {
+          "name": "sourceInventory",
+          "rssBytes": 503644160,
+          "heapUsedBytes": 263454760,
+          "externalBytes": 6222806
+        },
+        {
+          "name": "typedExport",
+          "rssBytes": 595951616,
+          "heapUsedBytes": 295394776,
+          "externalBytes": 61207791
+        },
+        {
+          "name": "qualifyImport",
+          "rssBytes": 766492672,
+          "heapUsedBytes": 325860232,
+          "externalBytes": 6206261
+        },
+        {
+          "name": "sourceRecheck",
+          "rssBytes": 763527168,
+          "heapUsedBytes": 328073000,
+          "externalBytes": 6238241
+        },
+        {
+          "name": "verified",
+          "rssBytes": 763559936,
+          "heapUsedBytes": 312844016,
+          "externalBytes": 6238441
+        }
+      ],
+      "budget": {
+        "transferMs": 90000,
+        "rssBytes": 1610612736,
+        "sqlBytes": 134217728
+      },
+      "fidelity": "exact-inventory-and-direct-reads",
+      "node": "v22.14.0",
+      "platform": "darwin",
+      "arch": "arm64"
+    }
+  ]
+}
