@@ -71,6 +71,33 @@ Without push authorization, stop before pushing and report the remaining
 workflow phase. Create a PR only when authorized; never merge automatically
 into main. All existing protections and permissions remain in force.
 
+- **Frame / principal context:** keep the agreed outcome, criteria, permissions
+  and evidence references in the existing mission contract. During Deliver, prefer
+  the Executor's structured result: status, changed paths, frozen candidate
+  (commit or immutable manifest covering uncommitted changes), checks and evidence
+  references, limits and blockers. The principal reads detailed files when needed
+  to resolve a consequential uncertainty, contradiction or missing proof; avoid
+  routinely repeating the specialists' full reads. A summary is not a substitute
+  for independent Validator/Reviewer inspection of the actual frozen candidate.
+  Reuse evidence only while its covered candidate is unchanged.
+- **Deliver / coordination:** when delegation is explicitly authorized and no
+  independent work remains, prefer native `wait_agent` for mailbox updates, with
+  a timeout suited to urgency and no longer than 60 seconds. It may return on an
+  update, user interruption or timeout; consume the actual result before deciding
+  what comes next. A timeout is not completion. Do not follow a wait with a sleep
+  merely to await the same result. Continue useful independent work when available;
+  preserve progress updates and immediate escalation of material blockers. If the
+  host lacks event-driven waiting, state that limit; do not build a replacement.
+- **Check / closure:** consolidate result/verdict, frozen candidate, check and
+  independent-control evidence, remaining limits and unavailable measurements in
+  the existing mission artifact before writing the final account. Distinguish
+  measured zero, unavailable and not applicable; never infer consumption from an
+  empty report. Reuse this consolidated record for memory and final restitution
+  instead of copying full logs or producing successive editorial checkpoints.
+  Keep technical checks, independent controls and final human validation intact;
+  changed candidate content requires the applicable renewed checks. Consolidation
+  grants no commit, push, PR, merge or other permission.
+
 ## Behavior
 
 - **Be anti-sycophantic and neutral:** the user could also be wrong.

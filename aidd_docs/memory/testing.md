@@ -1,5 +1,14 @@
 # Testing
 
+## OPT-02 / OPT-03 P1.2 instructions — 23 December 2026
+
+[Existing orchestration record](../tasks/2026_12/2026_12_06_v2_2a-feasibility/orchestration.md#opt-02--opt-03-p12--instructions-locales-23-décembre-2026):
+local AGENTS instructions now prefer candidate-bound summaries, native event-driven
+waiting and consolidated closure. Native wait feasibility checked against the
+exposed tool contract; only documentary checks performed. P1.1 evidence reused,
+no new runtime qualification or claimed savings. Measure on the next authorized
+real mission; independent controls, permissions and prospective P0 limits remain.
+
 ## OPT-02 / OPT-03 P0 prospective closure — 23 December 2026
 
 [Targeted qualification](../tasks/2026_12/2026_12_23_opt02-opt03-telemetry/qualification.md):
