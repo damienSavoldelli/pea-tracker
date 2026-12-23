@@ -1,0 +1,88 @@
+{
+  "base": "70345e7546c7571ca72e3d013adba773f83a59bb",
+  "scope": "Synthetic local D1 cooperative writer only; not production fencing or all interleavings",
+  "command": "B24_WRITER_RESULTS=<private-exclusive-json> node node_modules/vitest/vitest.mjs run tests/libsql.b24.source-writers.test.ts --silent=false --reporter=verbose --reporter=json --outputFile.json=<private-vitest-json>",
+  "vitest": {
+    "passed": 7,
+    "failed": 0,
+    "durationSeconds": 4.99
+  },
+  "node": "v22.14.0",
+  "scenarios": [
+    {
+      "name": "concurrent-batches",
+      "status": "passed",
+      "details": {
+        "acceptedWrites": 2,
+        "coherentCapturedEvents": 1,
+        "finalEvents": 2,
+        "outstandingOverlap": true
+      },
+      "durationMs": 377.89570900000035
+    },
+    {
+      "name": "row-drift",
+      "status": "passed",
+      "details": {
+        "rejectedCaptures": 1,
+        "preservedCommittedEvents": 1
+      },
+      "durationMs": 207.35024999999996
+    },
+    {
+      "name": "schema-drift",
+      "status": "passed",
+      "details": {
+        "rejectedCaptures": 1,
+        "sourceSchemaMutationPreserved": true
+      },
+      "durationMs": 180.19987500000025
+    },
+    {
+      "name": "torn-reader-injection",
+      "status": "passed",
+      "details": {
+        "rejectedCaptures": 1,
+        "injectedNonAtomicReader": true,
+        "finalEvents": 1
+      },
+      "durationMs": 283.48241700000017
+    },
+    {
+      "name": "stop-stabilize-resume",
+      "status": "passed",
+      "details": {
+        "admittedCalls": 25,
+        "uniqueCommittedOperations": 24,
+        "replayCalls": 1,
+        "refusedCalls": 2,
+        "stablePrefixEvents": 12,
+        "finalEvents": 24,
+        "finalReceipts": 24,
+        "lost": 0,
+        "duplicates": 0
+      },
+      "durationMs": 750.4138750000002
+    },
+    {
+      "name": "bypass-and-unpaused",
+      "status": "passed",
+      "details": {
+        "rejectedCaptures": 2,
+        "bypassCommittedEventsPreserved": 1
+      },
+      "durationMs": 236.1095409999998
+    },
+    {
+      "name": "drain-failure",
+      "status": "passed",
+      "details": {
+        "failedAtomicWrites": 1,
+        "committedEvents": 0,
+        "committedReceipts": 0,
+        "pauseRefused": true
+      },
+      "durationMs": 13.372124999999869
+    }
+  ]
+}

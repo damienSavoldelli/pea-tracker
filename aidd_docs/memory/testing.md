@@ -1,5 +1,21 @@
 # Testing
 
+## B2.4 source coherence and synthetic writer lifecycle — 23 December 2026
+
+[Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--cohérence-source-et-writers-synthétiques-23-décembre-2026):
+seven scenarios pass on first execution (4.99 s), typecheck passes; metrics and
+Vitest JSON persisted before restitution. Real D1 concurrent batches yield a
+coherent pre-write snapshot; row/schema drift and injected torn reader refused.
+Cooperative admission stop/drain/stability/capture/resume preserves 24 operations
+and receipts, one replay, two explicit refusals, zero loss/duplication in scope.
+Bypass write detected within rechecked window; failed batch rolls back and blocks
+pause ACK. Validator yes, Reviewer no actionable findings on frozen hashes/results.
+69 previous cases/helpers unchanged, reused without rerun. Bounded P2: 18 unique
+report rows, 11 declared, seven unknown, zero ambiguous; no causal gain claimed.
+No distributed fence, all-interleaving or real-writer claim. Next proposed gate:
+process interruption/recovery of the source cycle, distinct from acquired runner
+SIGKILL evidence. B2.4 open, no B2.5. Earlier statuses remain historical.
+
 ## B2.4 bounded typed-transfer volume — 23 December 2026
 
 [Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--gate-volume-et-mémoire-23-décembre-2026):
