@@ -1,5 +1,20 @@
 # Testing
 
+## B2.4 faithful typed SQL transfer — 23 December 2026
+
+[Consolidated current checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md):
+main/OPT integrated locally at `8695e6c`, B2.4 and OPT evidence preserved. Six new
+targeted tests and typecheck pass for typed D1 inventory → exclusive SQL artifact
+→ isolated SQLite/libSQL import → exact independent-source comparison. Int64 and
+typed bytes preserved; drift, corruption, partial SQL and occupied paths refused;
+no target published. Validator yes, Reviewer no actionable findings on frozen hashes.
+Existing 30 recovery + 21 runner + 5 lossy-Wrangler cases/helpers unchanged, no rerun.
+One bounded P2 report: 24 unique responses, 16 prospectively attributed, eight
+unknown; no duplicate report count, all 23 declared-thread response IDs present.
+No causal performance gain claimed; pre-declaration child calls remain unknown.
+Wrangler raw SQL stays NO-GO. Production/Cloud/volume/WAL/concurrency and operational
+gates remain unqualified; B2.4 open, no B2.5. Historical statuses below are retained.
+
 ## B2.4 official SQL export fidelity gate — 23 December 2026
 
 [Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#deliver--gate-de-fidélité-de-lexport-sql):
