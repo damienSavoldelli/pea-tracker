@@ -1,16 +1,15 @@
 # Testing
 
-## B2.4 local synthetic recovery checkpoint — 23 December 2026
+## B2.4 local synthetic runner checkpoint — 23 December 2026
 
-[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#check--qualification-synthétique):
-documentary contract accepted, then D1-local logical snapshot → authenticated
-artifact → isolated libSQL restore qualified on synthetic data. New targeted
-suite: 30/30 and typecheck pass; exact schema/typed rows, projections, isolation,
-approvals/receipts and discrepancy/failure detection covered. Validator accepted
-candidate `01ca13c`; independent Reviewer found no actionable defect. No B2.1–B2.3 suite
-rerun. Operational export, independent custody, volume, Cloud/runtime, migration
-runner/recovery and post-write rollback remain unqualified; B2.4 incomplete and
-B2.5 unauthorized. Earlier not-started statements are dated history.
+[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#deliver--runner-synthétique-local):
+authenticated local recovery evidence (30/30) reused unchanged. A test-only runner
+publishes validated SQLite data and one execution-history row together; 21 new
+targeted tests and typecheck pass. Refusals, partial failure, two actual child
+SIGKILLs, idempotent cross-process recovery and bounded publication races covered.
+No acquired suites rerun. Operational export/runner, independent custody, volume,
+Cloud/runtime, fsync/machine-loss durability and post-write rollback remain
+unqualified; B2.4 incomplete, B2.5 unauthorized. Earlier statuses are dated history.
 
 ## B2.3 owner-validated closure — 20 December 2026
 
