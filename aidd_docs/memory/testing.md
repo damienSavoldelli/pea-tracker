@@ -1,5 +1,15 @@
 # Testing
 
+## B2.4 first documentary checkpoint — 23 December 2026
+
+[Local checkpoint and exact candidate](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#check--checkpoint-local):
+backup/freeze/recovery protocol and exact comparison contract delivered locally.
+Independent Validator accepted the documentary lot; Reviewer found no actionable
+defect. Links, schema inventory and whitespace checked; no application test or
+acquired B2.1–B2.3 evidence rerun. B2.4 remains incomplete: runner, restoration,
+comparison and operational gates unqualified; B2.5 not authorized. Earlier
+not-started statements below describe their dated missions.
+
 ## B2.3 owner-validated closure — 20 December 2026
 
 The owner accepted the acquired local and Cloud evidence and explicitly authorized
