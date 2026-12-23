@@ -1,5 +1,19 @@
 # Testing
 
+## B2.4 standalone SQLite file gate — 23 December 2026
+
+[Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--gate-fichier-autonome-local-23-décembre-2026):
+four new synthetic tests pass (3.50 s), typecheck passes. Real WAL frames,
+checked TRUNCATE checkpoint, client closure, exclusive main-only copy and new
+client preserve the complete independent D1 typed inventory. Premature copy is
+intact but incomplete; pinned reader blocks checkpoint; occupied copy is preserved.
+Validator yes, Reviewer no actionable findings on unchanged SHA-256 candidate.
+Previous 62 cases/helpers unchanged, evidence reused without rerun. Bounded P2:
+28 unique report rows, 19 declared, nine unknown, zero ambiguous; no causal gain
+or exhaustive collection claimed. Local synthetic gate only, no machine durability,
+operational writer stop or Cloud qualification. Next proposed gate: synthetic
+volume/memory bounds; B2.4 open, no B2.5. Earlier statuses below remain historical.
+
 ## B2.4 faithful typed SQL transfer — 23 December 2026
 
 [Consolidated current checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md):
