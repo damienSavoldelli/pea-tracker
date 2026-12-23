@@ -2,11 +2,12 @@
 
 ## B2.4 local synthetic recovery checkpoint — 23 December 2026
 
-[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#deliver--qualification-locale-synthétique):
+[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#check--qualification-synthétique):
 documentary contract accepted, then D1-local logical snapshot → authenticated
 artifact → isolated libSQL restore qualified on synthetic data. New targeted
 suite: 30/30 and typecheck pass; exact schema/typed rows, projections, isolation,
-approvals/receipts and discrepancy/failure detection covered. No B2.1–B2.3 suite
+approvals/receipts and discrepancy/failure detection covered. Validator accepted
+candidate `01ca13c`; independent Reviewer found no actionable defect. No B2.1–B2.3 suite
 rerun. Operational export, independent custody, volume, Cloud/runtime, migration
 runner/recovery and post-write rollback remain unqualified; B2.4 incomplete and
 B2.5 unauthorized. Earlier not-started statements are dated history.
