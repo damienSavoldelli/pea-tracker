@@ -50,7 +50,7 @@
 
 ## Mission authorization — OPT-01
 
-An explicit mission contract may authorize branch/worktree creation, scoped
+An explicit initial mission contract may authorize branch/worktree creation, scoped
 staging and commits, normal pushes and PR creation together. Do not request
 the same authorization again within the approved scope.
 
@@ -62,6 +62,14 @@ execution; do not bypass the refusal.
 Force pushes, history rewriting, deletions, final PR merge, deployments
 and security changes retain their specific authorization requirements.
 Never push directly to main.
+
+### Native AIDD SDLC
+
+Preserve the native AIDD workflow: Frame, Deliver, Check. Define Git
+authorizations in the initial mission contract under the rules above.
+Without push authorization, stop before pushing and report the remaining
+workflow phase. Create a PR only when authorized; never merge automatically
+into main. All existing protections and permissions remain in force.
 
 ## Behavior
 

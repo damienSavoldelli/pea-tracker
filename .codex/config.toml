@@ -11,3 +11,6 @@ network_access = false
 # Prevent secrets from being inherited by subprocesses
 [shell_environment_policy]
 ignore_default_excludes = false
+
+[features]
+hooks = true
