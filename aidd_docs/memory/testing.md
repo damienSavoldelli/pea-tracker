@@ -1,16 +1,15 @@
 # Testing
 
-## B2.4 local synthetic runner checkpoint — 23 December 2026
+## B2.4 official SQL export fidelity gate — 23 December 2026
 
-[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#check--runner-synthétique-local):
-authenticated local recovery evidence (30/30) reused unchanged. A test-only runner
-publishes validated SQLite data and one execution-history row together; 21 new
-targeted tests and typecheck pass. Refusals, partial failure, two actual child
-SIGKILLs, idempotent cross-process recovery and bounded publication races covered.
-Candidate `65f0d8c` independently validated; Reviewer found no actionable defect.
-No acquired suites rerun. Operational export/runner, independent custody, volume,
-Cloud/runtime, fsync/machine-loss durability and post-write rollback remain
-unqualified; B2.4 incomplete, B2.5 unauthorized. Earlier statuses are dated history.
+[Checkpoint and evidence](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#deliver--gate-de-fidélité-de-lexport-sql):
+actual Wrangler 4.158 local SQL export rounds synthetic int64 boundaries, restored
+as REAL. Exact inventory rejects despite integrity/FK success. Five negative
+qualification tests and typecheck pass; no faithful transfer/Cloud import claimed.
+Detection is post-import in private staging, not a production preflight. Existing
+30 recovery + 21 runner cases/helpers unchanged and reused without rerun. Capacity,
+residency and runtime gates retained; operational extraction must be selected and
+qualified separately. B2.4 open, B2.5 unauthorized. Earlier statuses are history.
 
 ## B2.3 owner-validated closure — 20 December 2026
 
