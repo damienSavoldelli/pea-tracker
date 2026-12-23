@@ -6,9 +6,9 @@
 actual Wrangler 4.158 local SQL export rounds synthetic int64 boundaries, restored
 as REAL. Exact inventory rejects despite integrity/FK success. Five negative
 qualification tests and typecheck pass; no faithful transfer/Cloud import claimed.
-Detection is post-import in private staging, not a production preflight. Existing
+Detection is post-import in private staging, not a production preflight.
 Validator confirms compatibility NO-GO at `212bb4a`; Reviewer found no false PASS.
-30 recovery + 21 runner cases/helpers unchanged and reused without rerun. Capacity,
+Existing 30 recovery + 21 runner cases/helpers unchanged and reused without rerun. Capacity,
 residency and runtime gates retained; operational extraction must be selected and
 qualified separately. B2.4 open, B2.5 unauthorized. Earlier statuses are history.
 
