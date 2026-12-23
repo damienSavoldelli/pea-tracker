@@ -1,5 +1,21 @@
 # Testing
 
+## B2.4 source coordinator interruption/recovery — 23 December 2026
+
+[Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--interruption-et-reprise-du-cycle-source-23-décembre-2026):
+nine cases pass on first execution (31.62 s), typecheck passes; metrics/Vitest JSON
+persisted. Six actual SIGKILLs of synthetic coordinators, parent local D1 survives.
+Five recovery boundaries: fresh processes reconcile persisted state/intents/receipts,
+repeat recovery unchanged, keep admissions closed, recapture abandoned SQL or
+revalidate qualified SQL, then explicitly resume to six events/receipts without
+loss/duplication. Incompatible identity/done intent/cutoff and damaged SQL refuse
+recovery/resume without mutations. Validator yes, Reviewer no actionable findings
+on frozen hashes/results. Original 76 cases/helpers unchanged, reused without rerun.
+Bounded P2: 20 unique report rows, 13 declared, seven unknown, zero ambiguous; no
+causal gain claimed. No D1 engine crash, RPC-in-flight or machine durability claim.
+Next proposed gate: local D1 service closure/reopening and source-cycle recovery
+from persistence. B2.4 open, no B2.5. Earlier statuses remain historical.
+
 ## B2.4 source coherence and synthetic writer lifecycle — 23 December 2026
 
 [Consolidated checkpoint](../tasks/2026_12/2026_12_20_v2_2b-migration/b2.4-checkpoint.md#reprise--cohérence-source-et-writers-synthétiques-23-décembre-2026):

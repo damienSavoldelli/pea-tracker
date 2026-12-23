@@ -1,0 +1,152 @@
+{
+  "base": "21645e046f42dffa35c60bb68e0aed2db1f7ebf6",
+  "scope": "SIGKILL of synthetic source coordinator; parent local D1 service survives; not engine/machine failure",
+  "command": "B24_WRITER_RESULTS=<private-exclusive-json> node node_modules/vitest/vitest.mjs run tests/libsql.b24.source-process.test.ts --silent=false --reporter=verbose --reporter=json --outputFile.json=<private-vitest-json>",
+  "vitest": {
+    "passed": 9,
+    "failed": 0,
+    "durationSeconds": 31.62
+  },
+  "node": "v22.14.0",
+  "scenarios": [
+    {
+      "name": "admitted-before-commit",
+      "status": "passed",
+      "details": {
+        "signal": "SIGKILL",
+        "interruptedPhase": "stopping",
+        "recoveryPhase": "paused",
+        "distinctCoordinatorProcesses": true,
+        "stableRecoveryRetry": true,
+        "refusedAutomaticAppend": true,
+        "finalEvents": 6,
+        "finalReceipts": 6,
+        "resolvedAdmittedOperation": 5,
+        "replayedOperation": 5,
+        "lost": 0,
+        "duplicates": 0
+      },
+      "durationMs": 4466.200832999999
+    },
+    {
+      "name": "committed-before-ack",
+      "status": "passed",
+      "details": {
+        "signal": "SIGKILL",
+        "interruptedPhase": "stopping",
+        "recoveryPhase": "paused",
+        "distinctCoordinatorProcesses": true,
+        "stableRecoveryRetry": true,
+        "refusedAutomaticAppend": true,
+        "finalEvents": 6,
+        "finalReceipts": 6,
+        "resolvedAdmittedOperation": 5,
+        "replayedOperation": 5,
+        "lost": 0,
+        "duplicates": 0
+      },
+      "durationMs": 4203.703957999999
+    },
+    {
+      "name": "paused",
+      "status": "passed",
+      "details": {
+        "signal": "SIGKILL",
+        "interruptedPhase": "paused",
+        "recoveryPhase": "paused",
+        "distinctCoordinatorProcesses": true,
+        "stableRecoveryRetry": true,
+        "refusedAutomaticAppend": true,
+        "finalEvents": 6,
+        "finalReceipts": 6,
+        "resolvedAdmittedOperation": 5,
+        "replayedOperation": 5,
+        "lost": 0,
+        "duplicates": 0
+      },
+      "durationMs": 4119.7569159999985
+    },
+    {
+      "name": "capture-written",
+      "status": "passed",
+      "details": {
+        "signal": "SIGKILL",
+        "interruptedPhase": "capturing",
+        "recoveryPhase": "paused",
+        "distinctCoordinatorProcesses": true,
+        "stableRecoveryRetry": true,
+        "refusedAutomaticAppend": true,
+        "finalEvents": 6,
+        "finalReceipts": 6,
+        "resolvedAdmittedOperation": 5,
+        "replayedOperation": 5,
+        "lost": 0,
+        "duplicates": 0
+      },
+      "durationMs": 4366.872792
+    },
+    {
+      "name": "qualified-before-ack",
+      "status": "passed",
+      "details": {
+        "signal": "SIGKILL",
+        "interruptedPhase": "qualified",
+        "recoveryPhase": "qualified",
+        "distinctCoordinatorProcesses": true,
+        "stableRecoveryRetry": true,
+        "refusedAutomaticAppend": true,
+        "finalEvents": 6,
+        "finalReceipts": 6,
+        "resolvedAdmittedOperation": 5,
+        "replayedOperation": 5,
+        "lost": 0,
+        "duplicates": 0
+      },
+      "durationMs": 3899.0603330000013
+    },
+    {
+      "name": "incompatible-identity",
+      "status": "passed",
+      "details": {
+        "recoveryRefused": true,
+        "resumeRefused": true,
+        "persistedSourceUnchanged": true,
+        "finalEvents": 4
+      },
+      "durationMs": 1594.723208000003
+    },
+    {
+      "name": "incompatible-done-without-receipt",
+      "status": "passed",
+      "details": {
+        "recoveryRefused": true,
+        "resumeRefused": true,
+        "persistedSourceUnchanged": true,
+        "finalEvents": 4
+      },
+      "durationMs": 1593.2887499999997
+    },
+    {
+      "name": "incompatible-cutoff",
+      "status": "passed",
+      "details": {
+        "recoveryRefused": true,
+        "resumeRefused": true,
+        "persistedSourceUnchanged": true,
+        "finalEvents": 4
+      },
+      "durationMs": 1572.8221250000024
+    },
+    {
+      "name": "qualified-artifact-tampered",
+      "status": "passed",
+      "details": {
+        "signal": "SIGKILL",
+        "recoveryRefused": true,
+        "resumeRefused": true,
+        "sourceAndDamagedArtifactUnchanged": true
+      },
+      "durationMs": 2849.529624999999
+    }
+  ]
+}
