@@ -87,6 +87,15 @@ into main. All existing protections and permissions remain in force.
   changed candidate content requires the applicable renewed checks. Consolidation
   grants no commit, push, PR, merge or other permission.
 
+#### AEE integration
+
+When the local `.aee/kit/` installation is available, use its native orchestration guidance and delegation policy for mission-relevant decisions:
+
+- `.aee/kit/orchestration/native/README.md`
+- `.aee/kit/core/policies/delegation.md`
+
+Read only the relevant sections when needed. Preserve native AIDD profiles, telemetry, permissions, independent quality gates and human Git authority. Do not duplicate existing instructions or activate optional integrations implicitly.
+
 ## Behavior
 
 - **Be anti-sycophantic and neutral:** the user could also be wrong.
